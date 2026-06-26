@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://expath.org/ns/pkg" 
+    name="Adelson e Salvini Demo Edition" 
+    abbrev="adelson_edition_demo" version="0.1" spec="1.0">
+    <title>Adelson e Salvini Demo Edition</title>
+    <dependency package="http://exist-db.org/apps/shared"/>
+</package>

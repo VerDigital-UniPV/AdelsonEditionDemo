@@ -1,0 +1,8 @@
+*.xpr
+build/
+
+*.DS_Store
+.existdb.json
+dist/*
+resources/*
+.vscode/

@@ -1,0 +1,6 @@
+<files>
+    <file target="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/edition/numero03.xml">
+    </file>
+    <file target="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/edition/numero05_vApp1.xml">
+    </file>
+</files>

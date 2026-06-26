@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1+CMN">
+   <meiHead xml:id="mt6uihp">
+      <fileDesc xml:id="fqk2hyx">
+         <titleStmt xml:id="t590egg">
+            <title>No. 5bis: Romanza di Nelly</title>
+            <respStmt>
+               <persName role="composer">Vincenzo Bellini</persName>
+               <persName role="arranger">Marco Uvietta</persName>
+               <!-- placeholder for editor additions @resp -->
+               <persName role="editors" xml:id="eds">Editors</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt xml:id="p8aejys">
+            <date isodate="2025-07-22" type="encoding-date">2025-07-22</date>
+            <availability>
+               <distributor>Casa Ricordi Srl - 2014</distributor>
+            </availability>
+         </pubStmt>
+      </fileDesc>
+      <encodingDesc xml:id="ecwkfj1">
+         <appInfo xml:id="al6eezs">
+            <application xml:id="a1yv38ab" isodate="2025-07-27T22:53:23" version="5.4.0-d051892">
+               <name xml:id="nr0cxi9">Verovio</name>
+               <p xml:id="pflgban">Transcoded from MusicXML</p>
+               <p>Using MEI-Friend 1.2.6</p>
+            </application>
+         </appInfo>
+      </encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <changeDesc>
+               <p>Apply XSLT "RemoveAttributes.xsl":</p>
+               <p>Remove unwanted attributes from SIBMEI export;</p>
+               <p>Remove unwanted attributes from MuseScore export</p>
+            </changeDesc>
+            <date isodate="2025-08-29"/>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv xml:id="y3qz1ke" n="5">
+            <score xml:id="zksp0sx">
+               <scoreDef xml:id="a1avaiq1">
+                  <pgHead xml:id="i1t3w3im">
+                     <rend xml:id="gbdqw11" halign="center" valign="top">Appendice 2b
+[N. 5bis] Romanza Nelly</rend>
+                     <rend xml:id="j1h119mb" valign="top">466</rend>
+                  </pgHead>
+                  <pgFoot xml:id="fxwmpck">
+                     <rend xml:id="d17a3ir7" valign="top">139714</rend>
+                  </pgFoot>
+                  <staffGrp xml:id="l1w9rkkl">
+                     <staffGrp xml:id="mtqszfw" bar.thru="true">
+                        <grpSym xml:id="nil6yeu" symbol="bracket"/>
+                        <staffGrp xml:id="o1rqjk8p" bar.thru="true">
+                           <grpSym xml:id="ps711hl" symbol="bracket"/>
+                           <staffDef xml:id="P1" n="1" lines="5">
+                              <label xml:id="q13wvdux">Ottavino</label>
+                              <labelAbbr xml:id="s8eowel">Ott.</labelAbbr>
+                              <clef xml:id="d85nlsg" shape="G" line="2"/>
+                              <keySig xml:id="efzlgge" mode="minor" sig="4f"/>
+                              <meterSig xml:id="f1e7fiir" count="4" sym="common" unit="4"/>
+                           </staffDef>
+                           <staffDef xml:id="P2" n="2" lines="5">
+                              <label xml:id="c16ymzus">Flauto</label>
+                              <labelAbbr xml:id="e1yep68d">Fl.</labelAbbr>
+                              <clef xml:id="p342edn" shape="G" line="2"/>
+                              <keySig xml:id="q1whcv50" mode="minor" sig="4f"/>
+                              <meterSig xml:id="r1h0xuge" count="4" sym="common" unit="4"/>
+                           </staffDef>
+                        </staffGrp>
+                        <staffDef xml:id="P3" n="3" lines="5">
+                           <label xml:id="fcnanrj">2 Oboi</label>
+                           <labelAbbr xml:id="h1rkni3h">Ob.</labelAbbr>
+                           <clef xml:id="se7n6pg" shape="G" line="2"/>
+                           <keySig xml:id="t1gzqlyw" mode="minor" sig="4f"/>
+                           <meterSig xml:id="ufd2hhv" count="4" sym="common" unit="4"/>
+                        </staffDef>
+                        <staffDef xml:id="P4" n="4" lines="5" trans.diat="-1" trans.semi="-2">
+                           <label xml:id="hd5n4p8">2 Clarinetti
+in Si♭</label>
+                           <labelAbbr xml:id="j1xcy25g">Cl. Si♭</labelAbbr>
+                           <clef xml:id="u1qj0g37" shape="G" line="2"/>
+                           <keySig xml:id="v1y2emn7" mode="minor" sig="2f"/>
+                           <meterSig xml:id="w1456vyk" count="4" sym="common" unit="4"/>
+                        </staffDef>
+                        <staffDef xml:id="P5" n="5" lines="5">
+                           <label xml:id="j3p760m">2 Fagotti</label>
+                           <labelAbbr xml:id="l1pkxedf">Fg.</labelAbbr>
+                           <clef xml:id="w1psa1ap" shape="F" line="4"/>
+                           <keySig xml:id="x1jngp6v" mode="minor" sig="4f"/>
+                           <meterSig xml:id="y1t28x0w" count="4" sym="common" unit="4"/>
+                        </staffDef>
+                     </staffGrp>
+                     <staffGrp xml:id="n1u4fxxe" bar.thru="true">
+                        <grpSym xml:id="okm9p8a" symbol="bracket"/>
+                        <staffDef xml:id="P6" n="6" lines="5">
+                           <label xml:id="p17hh4q1">2 Corni
+in Fa</label>
+                           <labelAbbr xml:id="rwo2i59">Cor. Fa</labelAbbr>
+                           <clef xml:id="c14m7rkl" shape="G" line="2"/>
+                           <keySig xml:id="d1q6d8uu" mode="major" sig="0"/>
+                           <meterSig xml:id="etu9onf" count="4" sym="common" unit="4"/>
+                        </staffDef>
+                     </staffGrp>
+                     <staffDef xml:id="P7" n="7" lines="5">
+                        <label xml:id="h111mofz">Nelly</label>
+                        <labelAbbr xml:id="j3z40tj">Nel.</labelAbbr>
+                        <clef xml:id="u1jxfogh" shape="G" line="2"/>
+                        <keySig xml:id="v1l5xlmy" mode="minor" sig="4f"/>
+                        <meterSig xml:id="w1byvxpt" count="4" sym="common" unit="4"/>
+                     </staffDef>
+                     <staffGrp xml:id="g9u1ffq" bar.thru="true">
+                        <grpSym xml:id="hzplql3" symbol="bracket"/>
+                        <staffGrp xml:id="i13vfjy0" bar.thru="true">
+                           <grpSym xml:id="j1mkat9n" symbol="bracket"/>
+                           <label xml:id="kfcmfqm">Violini</label>
+                           <labelAbbr xml:id="mp050ws">Vni</labelAbbr>
+                           <staffDef xml:id="P8" n="8" lines="5">
+                              <label xml:id="ov3o0rt">I</label>
+                              <labelAbbr xml:id="qu49zof">I</labelAbbr>
+                              <clef xml:id="b1b9v6sf" shape="G" line="2"/>
+                              <keySig xml:id="cn2kixh" mode="minor" sig="4f"/>
+                              <meterSig xml:id="d69ind9" count="4" sym="common" unit="4"/>
+                           </staffDef>
+                           <staffDef xml:id="P9" n="9" lines="5">
+                              <label xml:id="l1a8o67r">II</label>
+                              <labelAbbr xml:id="n1tgkig3">II</labelAbbr>
+                              <clef xml:id="y81rnt9" shape="G" line="2"/>
+                              <keySig xml:id="zxddm50" mode="minor" sig="4f"/>
+                              <meterSig xml:id="agiblpm" count="4" sym="common" unit="4"/>
+                           </staffDef>
+                        </staffGrp>
+                        <staffDef xml:id="P10" n="10" lines="5">
+                           <label xml:id="avbvt27">Viole</label>
+                           <labelAbbr xml:id="c1ubfhei">Vle</labelAbbr>
+                           <clef xml:id="n1qfy5xa" shape="C" line="3"/>
+                           <keySig xml:id="o1xr32s4" mode="minor" sig="4f"/>
+                           <meterSig xml:id="p887adm" count="4" sym="common" unit="4"/>
+                        </staffDef>
+                        <staffGrp xml:id="boo9twg" bar.thru="true">
+                           <grpSym xml:id="c1omuw02" symbol="bracket"/>
+                           <staffDef xml:id="P11" n="11" lines="5">
+                              <label xml:id="dgfja50">Violoncelli</label>
+                              <labelAbbr xml:id="fvje5ww">Vc.</labelAbbr>
+                              <clef xml:id="q16m7c54" shape="F" line="4"/>
+                              <keySig xml:id="r1qdk590" mode="minor" sig="4f"/>
+                              <meterSig xml:id="s8mdlby" count="4" sym="common" unit="4"/>
+                           </staffDef>
+                           <staffDef xml:id="P12" n="12" lines="5">
+                              <label xml:id="w1bd2jua">Contrabbassi</label>
+                              <labelAbbr xml:id="y1sjfmxp">Cb.</labelAbbr>
+                              <clef xml:id="j5l2lpf" shape="F" line="4"/>
+                              <keySig xml:id="k1oi5mei" mode="minor" sig="4f"/>
+                              <meterSig xml:id="l1ij0us2" count="4" sym="common" unit="4"/>
+                           </staffDef>
+                        </staffGrp>
+                     </staffGrp>
+                  </staffGrp>
+               </scoreDef>
+               <section xml:id="b1og4kar">
+                  <pb xml:id="c1pdqldz"/>
+                  <measure xml:id="g1s82hop" n="1">
+                     <staff xml:id="plhdqv1" n="1">
+                        <layer xml:id="tbxg3ru" n="1">
+                           <mRest xml:id="uy207n2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="b5bm1sg" n="2">
+                        <layer xml:id="c2dp62t" n="1">
+                           <rest xml:id="d8wxzi3" dur="2"/>
+                           <beam xml:id="h1l8ge93">
+                              <tuplet xml:id="i23dc3" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="j14200qb" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="lymbtkh" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="n1ym16p0" dur="8" oct="5" pname="b" stem.dir="down">
+                                    <accid xml:id="o73tkrx" accid="n"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <beam xml:id="p7kphog">
+                              <tuplet xml:id="q4bvwf2" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="r153j73i" dur="8" oct="6" pname="c" stem.dir="down"/>
+                                 <note xml:id="ss3wycx" dur="8" oct="6" pname="d" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="u1vtrnto" dur="8" oct="6" pname="c" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="e1nng5tl" n="3">
+                        <layer xml:id="f16m8pr9" n="1">
+                           <mRest xml:id="g1ybx2bk"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="gp0s9hs" n="4">
+                        <layer xml:id="hhzh2m6" n="1">
+                           <rest xml:id="izi575b" dur="4"/>
+                           <beam xml:id="jfrv6bu">
+                              <tuplet xml:id="kg8rcwu" num="3" numbase="2" num.place="above" bracket.place="above">
+                                 <note xml:id="l191nrt6" dur="8" oct="4" pname="g" stem.dir="up"/>
+                                 <note xml:id="u17ym3vn" dur="8" oct="4" pname="b" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="w1sfqwbk" dur="8" oct="5" pname="c" stem.dir="up">
+                                    <accid xml:id="x3xe5vh" accid="s"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="yljjszs" dur="4" oct="5" pname="d" stem.dir="down"/>
+                           <rest xml:id="zs71vuj" dur="4"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="i3h5oia" n="5">
+                        <layer xml:id="o128slxy" n="1">
+                           <beam xml:id="pv4e311">
+                              <tuplet xml:id="q15vnzmf" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="rro4ww7" dur="8" oct="3" pname="f" stem.dir="down"/>
+                                 <note xml:id="t1h4hbfw" dur="8" oct="3" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="v19pwztj" dur="8" oct="3" pname="b" stem.dir="down">
+                                    <accid xml:id="w19qwunm" accid="n"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="xlwxl7f" dur="8" oct="4" pname="c" stem.dir="down"/>
+                           <rest xml:id="y12nj620" dur="8"/>
+                           <rest xml:id="zf87te5" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="o176hgjk" n="6">
+                        <layer xml:id="p1diwhpi" n="1">
+                           <mRest xml:id="qrdha2k"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="g1ah0pum" n="7">
+                        <layer xml:id="hwpf2ow" n="1">
+                           <mRest xml:id="i1f4q5q7"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="n715r4v" n="8">
+                        <layer xml:id="r64gz3j" n="1">
+                           <rest xml:id="sxo4c8s" dur="2"/>
+                           <beam xml:id="wwyyx23">
+                              <tuplet xml:id="x9lw8l3" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="y18yi4uo" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="a1ai1h9b" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="c17dkw0j" dur="8" oct="5" pname="b" stem.dir="down">
+                                    <accid xml:id="d1egvr41" accid="n"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <beam xml:id="e11dtd4p">
+                              <tuplet xml:id="f18u9hnf" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="gxma9bh" dur="8" oct="6" pname="c" stem.dir="down"/>
+                                 <note xml:id="hddepx6" dur="8" oct="6" pname="d" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="j1kh1b1u" dur="8" oct="6" pname="c" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="k6rlvi7" n="9">
+                        <layer xml:id="lmclhp2" n="1">
+                           <rest xml:id="m1m9rl0e" dur="4"/>
+                           <beam xml:id="n1oozg93">
+                              <tuplet xml:id="oiacawx" num="3" numbase="2" num.place="above" bracket.place="above">
+                                 <note xml:id="pzft1od" dur="8" oct="4" pname="f" stem.dir="up"/>
+                                 <note xml:id="ukspgo0" dur="8" oct="4" pname="a" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="w1t4s4re" dur="8" oct="4" pname="b" stem.dir="up">
+                                    <accid xml:id="xcowr6b" accid="n"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="ycde8cc" dur="4" oct="5" pname="c" stem.dir="down"/>
+                           <tuplet xml:id="z176vjgg" num="3" numbase="2" num.place="below" bracket.place="below" bracket.visible="false">
+                              <note xml:id="a19fi3n6" dur="4" oct="4" pname="a" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1sn59np" dur="8" oct="4" pname="g" stem.dir="up"/>
+                           </tuplet>
+                        </layer>
+                     </staff>
+                     <staff xml:id="z1l09pv1" n="10">
+                        <layer xml:id="aik7sdm" n="1">
+                           <rest xml:id="bnx9nfi" dur="2"/>
+                           <rest xml:id="c1rz820l" dur="4"/>
+                           <beam xml:id="l11pvs2u">
+                              <tuplet xml:id="m110uchw" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="n1w3zedn" dur="8" oct="5" pname="c" stem.dir="down"/>
+                                 <note xml:id="p1eqm0lk" dur="8" oct="5" pname="d" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="r1pvwd2r" dur="8" oct="5" pname="c" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="c1xi2fp3" n="11">
+                        <layer xml:id="g198htjp" n="1">
+                           <beam xml:id="h1okrt5">
+                              <tuplet xml:id="ivpctk2" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="j1kyxuub" dur="8" oct="3" pname="f" stem.dir="down"/>
+                                 <note xml:id="lhvhlzp" dur="8" oct="3" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="n1pgaubu" dur="8" oct="3" pname="b" stem.dir="down">
+                                    <accid xml:id="o1lx9qxx" accid="n"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="p1m2ch45" dur="8" oct="4" pname="c" stem.dir="down"/>
+                           <rest xml:id="qgkh4r9" dur="8"/>
+                           <rest xml:id="rf5ycdz" dur="4"/>
+                           <tuplet xml:id="s4vledo" num="3" numbase="2" num.place="above" bracket.place="above" bracket.visible="false">
+                              <note xml:id="tk8qt7t" dur="4" oct="4" pname="f" stem.dir="down"/>
+                              <note xml:id="vcllngu" dur="8" oct="4" pname="e" stem.dir="down" accid.ges="f"/>
+                           </tuplet>
+                        </layer>
+                     </staff>
+                     <staff xml:id="v1mjjsxr" n="12">
+                        <layer xml:id="z7tevs8" n="1">
+                           <beam xml:id="a1vpxjxe">
+                              <tuplet xml:id="bws5vc4" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="d11bf182" dur="8" oct="3" pname="f" stem.dir="down"/>
+                                 <note xml:id="f1hm5yzk" dur="8" oct="3" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="h1tv5qoh" dur="8" oct="3" pname="b" stem.dir="down">
+                                    <accid xml:id="i1fgxdac" accid="n"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="j1rqnw3c" dur="8" oct="4" pname="c" stem.dir="down"/>
+                           <rest xml:id="k1e4lopj" dur="8"/>
+                           <rest xml:id="l1twp2ld" dur="2"/>
+                        </layer>
+                     </staff>
+                     <tempo xml:id="qd1aeoa" place="above" staff="1" tstamp="1" xml:lang="it" midi.bpm="80">
+                        <rend xml:id="r5hmq6d">Andante flebile</rend>
+                     </tempo>
+                     <dynam xml:id="eg9wr51" place="below" staff="2" tstamp="3" val="36" vgrp="680">
+                        <rend xml:id="fgr0g9n">pp</rend>
+                     </dynam>
+                     <slur xml:id="k17cck32" startid="#j14200qb" endid="#u1vtrnto" curvedir="above"/>
+                     <dynam xml:id="mqw4qko" place="below" staff="4" tstamp="2" val="36" vgrp="650">
+                        <rend xml:id="n1rl8xjg">pp</rend>
+                     </dynam>
+                     <dir xml:id="pt908ru" place="above" staff="4" tstamp="2" vgrp="2120" resp="#eds">[Solo]</dir>
+                     <dynam xml:id="jc2sumi" place="below" staff="5" tstamp="1" val="36" vgrp="650">
+                        <rend xml:id="kz9ebkv">pp</rend>
+                     </dynam>
+                     <dir xml:id="m19o8gi5" place="above" staff="5" tstamp="1" vgrp="2170" resp="#eds">[Solo]</dir>
+                     <slur xml:id="s2rf97p" startid="#rro4ww7" endid="#xlwxl7f" curvedir="above"/>
+                     <tempo xml:id="o161qxp" place="above" staff="8" tstamp="1" xml:lang="it" midi.bpm="80">
+                        <rend xml:id="pcmqr3s">Andante flebile</rend>
+                     </tempo>
+                     <dynam xml:id="tsprela" place="below" staff="8" tstamp="3" val="36" vgrp="650">
+                        <rend xml:id="u1tbgeza">pp</rend>
+                     </dynam>
+                     <slur xml:id="zx0dxs" startid="#y18yi4uo" endid="#j1kh1b1u" curvedir="above"/>
+                     <slur xml:id="qll1k4h" startid="#pzft1od" endid="#ycde8cc" curvedir="below"/>
+                     <dynam xml:id="r1wtjnj8" place="below" staff="9" tstamp="2" val="36" vgrp="650">
+                        <rend xml:id="syxi3i7">pp</rend>
+                     </dynam>
+                     <slur xml:id="cil7p4k" startid="#a19fi3n6" endid="#d1sn59np" curvedir="below"/>
+                     <dynam xml:id="diqijsv" place="below" staff="10" tstamp="4" val="49" vgrp="650" resp="#eds">[ <rend xml:id="gsyf2sn">pp</rend>
+                        <rend xml:id="i1hc0fzb"> </rend>]</dynam>
+                     <slur xml:id="o1onjofh" startid="#n1w3zedn" endid="#r1pvwd2r" curvedir="above"/>
+                     <dynam xml:id="d17n386e" place="below" staff="11" tstamp="1" val="36" vgrp="650">
+                        <rend xml:id="ewu5k01">pp</rend>
+                     </dynam>
+                     <slur xml:id="k1kqzqr4" startid="#j1kyxuub" endid="#p1m2ch45" curvedir="above"/>
+                     <slur xml:id="uvp0f8w" startid="#tk8qt7t" endid="#vcllngu" curvedir="above"/>
+                     <dynam xml:id="w1jutocu" place="below" staff="12" tstamp="1" val="36" vgrp="650">
+                        <rend xml:id="xsl9i3z">pp</rend>
+                     </dynam>
+                     <slur xml:id="ebm91k5" startid="#d11bf182" endid="#j1rqnw3c" curvedir="above"/>
+                  </measure>
+                  <measure xml:id="v1eplhne" n="2">
+                     <staff xml:id="ez1riw2" n="1">
+                        <layer xml:id="f1gefnf0" n="1">
+                           <rest xml:id="g1ypcr01" dur="2"/>
+                           <note xml:id="h1m9tym3" dur="16" oct="5" pname="b" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="rt1p3y7">
+                              <tuplet xml:id="s1skeeez" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="t6dhgeo" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="w18sh2lb" dur="8" oct="5" pname="g" stem.dir="down"/>
+                                 <note xml:id="yb5o4td" dur="8" oct="5" pname="g" stem.dir="down">
+                                    <accid xml:id="zg5hy5" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="aulbiiu" dur="16" oct="5" pname="a" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="cew7qyu">
+                              <tuplet xml:id="dvfsvjk" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="e1ymwrr1" dur="8" oct="5" pname="g" stem.dir="down"/>
+                                 <note xml:id="g1a6sbj5" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="hgxokdg" dur="8" oct="5" pname="f" stem.dir="down">
+                                    <accid xml:id="imtrbwe" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="e17qaycs" n="2">
+                        <layer xml:id="f312ghc" n="1">
+                           <beam xml:id="g1us3kjt">
+                              <tuplet xml:id="h17rarxr" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="i126xy3v" dur="8" oct="6" pname="c" stem.dir="down"/>
+                                 <note xml:id="k9vc53v" dur="8" oct="5" pname="b" stem.dir="down">
+                                    <accid xml:id="l8tgoz0" accid="f"/>
+                                 </note>
+                                 <note xml:id="m1d464tu" dur="8" oct="5" pname="b" stem.dir="down">
+                                    <accid xml:id="n1naqze3" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="o1rxhx82" dur="16" oct="6" pname="c" grace="unacc" stem.dir="up" stem.mod="1slash"/>
+                           <beam xml:id="q6ny99t">
+                              <tuplet xml:id="r1npwh6o" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="srplkor" dur="8" oct="5" pname="b" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="vq9uraw" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="x523wgn" dur="8" oct="5" pname="a" stem.dir="down">
+                                    <accid xml:id="y11a9c8r" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="z1epi49x" dur="16" oct="5" pname="b" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="bzb7k4l">
+                              <tuplet xml:id="cy828f8" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="d1niwlsi" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="gtewf2o" dur="8" oct="5" pname="g" stem.dir="down"/>
+                                 <note xml:id="h1fpuwss" dur="8" oct="5" pname="g" stem.dir="down">
+                                    <accid xml:id="iduj4ja" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="j1thl6ll" dur="16" oct="5" pname="a" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="l1f5cxkf">
+                              <tuplet xml:id="m9554g3" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="ncwannh" dur="8" oct="5" pname="g" stem.dir="down"/>
+                                 <note xml:id="pcs23zg" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="q10p10xx" dur="8" oct="5" pname="f" stem.dir="down">
+                                    <accid xml:id="rtmbqrs" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="q19ofx24" n="3">
+                        <layer xml:id="r15qzkmn" n="1">
+                           <mRest xml:id="s3one9c"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="jcctsru" n="4">
+                        <layer xml:id="k11ciwfz" n="1">
+                           <mRest xml:id="ld42z9e"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="jchsr5o" n="5">
+                        <layer xml:id="kpz9g9a" n="1">
+                           <chord xml:id="n1mh3dw" dur="4" stem.dir="down">
+                              <note xml:id="lhk0vj8" oct="4" pname="d" accid.ges="f"/>
+                              <note xml:id="o13jbu1z" oct="4" pname="f"/>
+                           </chord>
+                           <chord xml:id="r1t3aqmk" dur="4" stem.dir="down">
+                              <note xml:id="qd55new" oct="4" pname="c"/>
+                              <note xml:id="s11zmu9k" oct="4" pname="e" accid.ges="f"/>
+                           </chord>
+                           <chord xml:id="w1st2yim" dur="4" stem.dir="down">
+                              <note xml:id="uij1kfk" oct="3" pname="b">
+                                 <accid xml:id="v1x5upgf" accid="f"/>
+                              </note>
+                              <note xml:id="xphzfi4" oct="4" pname="d" accid.ges="f"/>
+                           </chord>
+                           <chord xml:id="bm60ocg" dur="4" stem.dir="down">
+                              <note xml:id="z4d092m" oct="3" pname="b">
+                                 <accid xml:id="a3dfgm9" accid="n"/>
+                              </note>
+                              <note xml:id="cdf6njd" oct="4" pname="d">
+                                 <accid xml:id="d17vxhdj" accid="n"/>
+                              </note>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="a9eq1it" n="6">
+                        <layer xml:id="b10rgqdh" n="1">
+                           <mRest xml:id="c1n856bc"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="s1rd0xic" n="7">
+                        <layer xml:id="t5dnv38" n="1">
+                           <mRest xml:id="u10gpo3n"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="t11zi7po" n="8">
+                        <layer xml:id="u6pu94i" n="1">
+                           <beam xml:id="v1v7994w">
+                              <tuplet xml:id="w3ysk8e" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="xbld9oh" dur="8" oct="6" pname="c" stem.dir="down"/>
+                                 <note xml:id="zj2ha05" dur="8" oct="5" pname="b" stem.dir="down">
+                                    <accid xml:id="a1ubwwqs" accid="f"/>
+                                 </note>
+                                 <note xml:id="b1jndn84" dur="8" oct="5" pname="b" stem.dir="down">
+                                    <accid xml:id="c7l9f7k" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="dw3yxl8" dur="16" oct="6" pname="c" grace="unacc" stem.dir="up" stem.mod="1slash"/>
+                           <beam xml:id="f1fjiigo">
+                              <tuplet xml:id="g1q3q2b3" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="h1as806x" dur="8" oct="5" pname="b" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="k1t24glg" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="mqsig84" dur="8" oct="5" pname="a" stem.dir="down">
+                                    <accid xml:id="nsu8o53" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="o1wrpc6a" dur="16" oct="5" pname="b" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="qxndgr3">
+                              <tuplet xml:id="rho7nur" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="shbmcaz" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="v1bdbwxd" dur="8" oct="5" pname="g" stem.dir="down"/>
+                                 <note xml:id="ww2fb2k" dur="8" oct="5" pname="g" stem.dir="down">
+                                    <accid xml:id="x7w2zdz" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="ygcu7sz" dur="16" oct="5" pname="a" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="a1kvvqp0">
+                              <tuplet xml:id="b1v65mw7" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="c1lwsa3j" dur="8" oct="5" pname="g" stem.dir="down"/>
+                                 <note xml:id="e1fcrhtk" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="f1flxviw" dur="8" oct="5" pname="f" stem.dir="down">
+                                    <accid xml:id="g1we543d" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="n5b16s0" n="9">
+                        <layer xml:id="o1pzs0ta" n="1">
+                           <note xml:id="perb4t" dur="4" oct="4" pname="f" stem.dir="up"/>
+                           <note xml:id="r1taw6az" dur="4" oct="4" pname="e" stem.dir="up" accid.ges="f"/>
+                           <note xml:id="t105buui" dur="4" oct="4" pname="d" stem.dir="up" accid.ges="f"/>
+                           <note xml:id="vd970ml" dur="4" oct="4" pname="d" stem.dir="up">
+                              <accid xml:id="wagay7n" accid="n"/>
+                           </note>
+                        </layer>
+                     </staff>
+                     <staff xml:id="bqogsea" n="10">
+                        <layer xml:id="c1cu5au6" n="1">
+                           <beam xml:id="d1ogo18t">
+                              <tuplet xml:id="eb9zds6" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="f53adn1" dur="8" oct="5" pname="c" stem.dir="down"/>
+                                 <note xml:id="h16h42ke" dur="8" oct="4" pname="b" stem.dir="down">
+                                    <accid xml:id="i1vx2kms" accid="f"/>
+                                 </note>
+                                 <note xml:id="j17zgp0a" dur="8" oct="4" pname="b" stem.dir="down">
+                                    <accid xml:id="kog5l97" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="l1wi8u30" dur="16" oct="5" pname="c" grace="unacc" stem.dir="up" stem.mod="1slash"/>
+                           <beam xml:id="n4p6o8b">
+                              <tuplet xml:id="o1gdyo0z" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="pnvblbd" dur="8" oct="4" pname="b" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="smvp39" dur="8" oct="4" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="uo2mqbe" dur="8" oct="4" pname="a" stem.dir="down">
+                                    <accid xml:id="vrum2p9" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="w8zb6uz" dur="16" oct="4" pname="b" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="yqwciaz">
+                              <tuplet xml:id="z1eedk57" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="a1xgbxfc" dur="8" oct="4" pname="a" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="d14i7d6d" dur="8" oct="4" pname="g" stem.dir="down"/>
+                                 <note xml:id="en1x7jk" dur="8" oct="4" pname="g" stem.dir="down">
+                                    <accid xml:id="f1uu6jxv" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="g18bugt0" dur="16" oct="4" pname="a" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="f"/>
+                           <beam xml:id="i33w9v6">
+                              <tuplet xml:id="jnoz55g" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="k1yn0jio" dur="8" oct="4" pname="g" stem.dir="down"/>
+                                 <note xml:id="maqt0wu" dur="8" oct="4" pname="f" stem.dir="down"/>
+                                 <note xml:id="n1uk8g17" dur="8" oct="4" pname="f" stem.dir="down">
+                                    <accid xml:id="o1yh6jux" accid="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="g9jf8id" n="11">
+                        <layer xml:id="h1ih4mac" n="1">
+                           <note xml:id="iyvdkej" dur="4" oct="4" pname="d" stem.dir="down" accid.ges="f"/>
+                           <note xml:id="lkaj2pw" dur="4" oct="4" pname="c" stem.dir="down"/>
+                           <note xml:id="m1e6hl7f" dur="4" oct="3" pname="b" stem.dir="down">
+                              <accid xml:id="n1800u4h" accid="f"/>
+                           </note>
+                           <note xml:id="o1gurzfn" dur="4" oct="3" pname="b" stem.dir="down">
+                              <accid xml:id="p1ue7vry" accid="n"/>
+                           </note>
+                        </layer>
+                     </staff>
+                     <staff xml:id="v1g11zjy" n="12">
+                        <layer xml:id="wirnwh" n="1">
+                           <mRest xml:id="x14qpay8"/>
+                        </layer>
+                     </staff>
+                     <dynam xml:id="jxcm45c" place="below" staff="1" tstamp="3" val="49" vgrp="730" resp="#eds">[ <rend xml:id="m1yjw8gs">pp</rend> ]</dynam>
+                     <slur xml:id="v16ks2fq" startid="#t6dhgeo" endid="#w18sh2lb" curvedir="above"/>
+                     <hairpin xml:id="xhre3g2" staff="1" tstamp="3.375" tstamp2="0m+5" form="cres" opening="2.4vu" place="below" vgrp="690"/>
+                     <slur xml:id="fqickw3" startid="#e1ymwrr1" endid="#g1a6sbj5" curvedir="above"/>
+                     <slur xml:id="j1kbm4ir" startid="#i126xy3v" endid="#k9vc53v" curvedir="above"/>
+                     <hairpin xml:id="pym0e7q" staff="2" tstamp="2" tstamp2="0m+5" form="cres" opening="2.4vu" place="below" vgrp="630"/>
+                     <slur xml:id="usnpifg" startid="#srplkor" endid="#vq9uraw" curvedir="above"/>
+                     <slur xml:id="f1vthxt5" startid="#d1niwlsi" endid="#gtewf2o" curvedir="above"/>
+                     <slur xml:id="o4itj0l" startid="#ncwannh" endid="#pcs23zg" curvedir="above"/>
+                     <hairpin xml:id="p1018p5j" staff="5" tstamp="2" tstamp2="0m+5" form="cres" opening="2.4vu" place="below" vgrp="600"/>
+                     <slur xml:id="yevl513" startid="#xbld9oh" endid="#zj2ha05" curvedir="above"/>
+                     <hairpin xml:id="e15w141h" staff="8" tstamp="2" tstamp2="0m+5" form="cres" opening="2.4vu" place="below" vgrp="630"/>
+                     <slur xml:id="j1vgnfpm" startid="#h1as806x" endid="#k1t24glg" curvedir="above"/>
+                     <slur xml:id="uefs8oj" startid="#shbmcaz" endid="#v1bdbwxd" curvedir="above"/>
+                     <slur xml:id="d1cr0zti" startid="#c1lwsa3j" endid="#e1fcrhtk" curvedir="above"/>
+                     <hairpin xml:id="q1gka9e9" staff="9" tstamp="2" tstamp2="0m+5" form="cres" opening="2.4vu" place="below" vgrp="1010"/>
+                     <slur xml:id="gbje2kd" startid="#f53adn1" endid="#h16h42ke" curvedir="above"/>
+                     <hairpin xml:id="muqeen0" staff="10" tstamp="2" tstamp2="0m+5" form="cres" opening="2.4vu" place="below" vgrp="680"/>
+                     <slur xml:id="r1bmwppr" startid="#pnvblbd" endid="#smvp39" curvedir="above"/>
+                     <slur xml:id="c18d2r9a" startid="#a1xgbxfc" endid="#d14i7d6d" curvedir="above"/>
+                     <slur xml:id="lqs3ht0" startid="#k1yn0jio" endid="#maqt0wu" curvedir="above"/>
+                     <hairpin xml:id="kxdlzlj" staff="11" tstamp="2" tstamp2="0m+5" form="cres" opening="2.4vu" place="below" vgrp="600"/>
+                  </measure>
+                  <measure xml:id="j3mzlfa" n="3">
+                     <staff xml:id="s1cqzj6d" n="1">
+                        <layer xml:id="u1eesdrn" n="1">
+                           <note xml:id="vamgmf4" dur="2" oct="5" pname="c" stem.dir="down"/>
+                           <beam xml:id="x1myu303">
+                              <tuplet xml:id="ym5e37p" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="z1gk3daw" dur="8" oct="5" pname="c" stem.dir="down"/>
+                                 <note xml:id="aazrfg0" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="caqwgjc" dur="8" oct="5" pname="g" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                           <beam xml:id="d1ipn2ks">
+                              <tuplet xml:id="exlyd6t" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="f4mi3s8" dur="8" oct="5" pname="a" stem.dir="down">
+                                    <accid xml:id="gp1hkno" accid="s" accid.ges="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                                 <note xml:id="h1dxttip" dur="8" oct="5" pname="b" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="j13ra36j" dur="8" oct="5" pname="g" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="bzaf162" n="2">
+                        <layer xml:id="ccgh77r" n="1">
+                           <note xml:id="d10fvs4u" dur="8" oct="5" pname="c" stem.dir="down"/>
+                           <rest xml:id="emk8m1z" dur="8"/>
+                           <note xml:id="f1qkajjn" dur="2" oct="6" pname="c" stem.dir="down"/>
+                           <tuplet xml:id="hhb8egu" num="3" numbase="2" num.place="above" bracket.place="above" bracket.visible="true">
+                              <note xml:id="i1d3iupf" dur="4" oct="6" pname="c" stem.dir="down"/>
+                              <note xml:id="j1xn6iti" dur="8" oct="5" pname="e" stem.dir="down">
+                                 <accid xml:id="k1mv66tl" accid="n"/>
+                              </note>
+                           </tuplet>
+                        </layer>
+                     </staff>
+                     <staff xml:id="c1xw0owo" n="3">
+                        <layer xml:id="f1vo3bgx" n="1">
+                           <beam xml:id="g6g9g8v">
+                              <tuplet xml:id="hfjz1vx" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="i98yvkg" dur="8" oct="5" pname="c" stem.dir="down"/>
+                                 <note xml:id="k1dqz7fx" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="lck3d1a" dur="8" oct="5" pname="a" stem.dir="down" accid.ges="f"/>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="v1ccck7u" dur="8" oct="6" pname="c" stem.dir="down"/>
+                           <rest xml:id="wo1tm3z" dur="8"/>
+                           <rest xml:id="xm39max" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="vbyjipr" n="4">
+                        <layer xml:id="wrsj1o7" n="1">
+                           <rest xml:id="x1coedw0" dur="4"/>
+                           <beam xml:id="ymu5k89">
+                              <tuplet xml:id="z17q4j0n" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="a16o1btd" dur="8" oct="5" pname="d" stem.dir="down"/>
+                                 <note xml:id="b14fnig0" dur="8" oct="5" pname="g" stem.dir="down"/>
+                                 <note xml:id="cplm36z" dur="8" oct="5" pname="a" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                           <note xml:id="lsnwgrp" dur="8" oct="5" pname="b" stem.dir="down" accid.ges="f"/>
+                           <rest xml:id="nxxg7sq" dur="8"/>
+                           <chord xml:id="tqnj7qj" dur="4" stem.dir="up">
+                              <note xml:id="ri84vu4" oct="4" pname="f">
+                                 <accid xml:id="s15i10r8" accid="s"/>
+                              </note>
+                              <note xml:id="u1bi6aaf" oct="5" pname="c"/>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="nmi26k4" n="5">
+                        <layer xml:id="pe7iega" n="1">
+                           <note xml:id="qda73ys" dots="1" dur="2" oct="4" pname="c"/>
+                           <chord xml:id="t19r75j1" dur="4" stem.dir="down">
+                              <note xml:id="r1n8kwm1" oct="3" pname="b">
+                                 <accid xml:id="s1ad8huo" accid="f"/>
+                              </note>
+                              <note xml:id="uj4gp9t" oct="4" pname="e">
+                                 <accid xml:id="v1qx5bk0" accid="n"/>
+                              </note>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="mctk63l" n="6">
+                        <layer xml:id="n1pubbds" n="1">
+                           <chord xml:id="p1xe9krq" dots="1" dur="2" stem.dir="down">
+                              <note xml:id="o1m9eu6n" oct="5" pname="c"/>
+                              <note xml:id="qcjvwbb" oct="5" pname="e">
+                                 <accid xml:id="r3oxi46" accid="f"/>
+                              </note>
+                           </chord>
+                           <chord xml:id="bi1v58n" dur="4" stem.dir="down">
+                              <note xml:id="a1uq03et" oct="4" pname="g"/>
+                              <note xml:id="curcckp" oct="5" pname="d"/>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="efod4uw" n="7">
+                        <layer xml:id="f1cev7hh" n="1">
+                           <mRest xml:id="g1mbl6q3"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="q5w36f5" n="8">
+                        <layer xml:id="s1adkl0q" n="1">
+                           <note xml:id="t31xi1e" dur="2" oct="5" pname="c" stem.dir="down"/>
+                           <beam xml:id="v111zghq">
+                              <tuplet xml:id="w1gmhjm4" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="x12905nx" dur="8" oct="5" pname="c" stem.dir="down"/>
+                                 <note xml:id="yol16tn" dur="8" oct="5" pname="f" stem.dir="down"/>
+                                 <note xml:id="aqpxqxf" dur="8" oct="5" pname="g" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                           <beam xml:id="b1q2tlvc">
+                              <tuplet xml:id="c1giikkw" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="dngjghb" dur="8" oct="5" pname="a" stem.dir="down">
+                                    <accid xml:id="ee8lcf1" accid="s" accid.ges="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                                 <note xml:id="fcmcphr" dur="8" oct="5" pname="b" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="h1rrov5d" dur="8" oct="5" pname="g" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="gs1nx7q" n="9">
+                        <layer xml:id="i1nvgc1a" n="1">
+                           <chord xml:id="l2zfd4r" dots="1" dur="2" stem.dir="up">
+                              <note xml:id="j1k03305" oct="3" pname="a" accid.ges="f"/>
+                              <note xml:id="mzwkdxm" oct="4" pname="f"/>
+                           </chord>
+                           <chord xml:id="p1q5g9ob" dur="4" stem.dir="up">
+                              <note xml:id="n12siddl" oct="3" pname="b" accid.ges="f"/>
+                              <note xml:id="q18xx9fr" oct="4" pname="e">
+                                 <accid xml:id="rv2q3wj" accid="n"/>
+                              </note>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="yjkybuo" n="10">
+                        <layer xml:id="a1j3tvw7" n="1">
+                           <note xml:id="b43meih" dur="2" oct="4" pname="c" stem.dir="down"/>
+                           <beam xml:id="d1ynlwo4">
+                              <tuplet xml:id="e2btn5u" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="f1uic6hj" dur="8" oct="4" pname="c" stem.dir="down"/>
+                                 <note xml:id="ghq45mm" dur="8" oct="4" pname="f" stem.dir="down"/>
+                                 <note xml:id="i31esol" dur="8" oct="4" pname="g" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                           <beam xml:id="j1kmsxyx">
+                              <tuplet xml:id="k1ifo3l9" num="3" numbase="2" num.place="below" bracket.place="below">
+                                 <note xml:id="l1vy2jt" dur="8" oct="4" pname="a" stem.dir="down">
+                                    <accid xml:id="m113b2il" accid="s" accid.ges="f" enclose="paren" onstaff="false"/>
+                                 </note>
+                                 <note xml:id="n1lq2yy0" dur="8" oct="4" pname="b" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="p1ri872l" dur="8" oct="4" pname="g" stem.dir="down"/>
+                              </tuplet>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff xml:id="zp6rc1y" n="11">
+                        <layer xml:id="bupjevp" n="1">
+                           <note xml:id="c2juq1h" dots="1" dur="2" oct="4" pname="c" stem.dir="down"/>
+                           <note xml:id="d1de64cn" dur="4" oct="3" pname="c" stem.dir="up"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="hy25ajq" n="12">
+                        <layer xml:id="iur42nz" n="1">
+                           <note xml:id="jumln57" dur="1" oct="3" pname="c"/>
+                        </layer>
+                     </staff>
+                     <hairpin xml:id="t3thjtc" staff="1" tstamp="1" tstamp2="0m+3" form="dim" opening="2.4vu" place="below" vgrp="690"/>
+                     <tie xml:id="w17pw5y4" startid="#vamgmf4" endid="#z1gk3daw"/>
+                     <slur xml:id="bq29wcy" startid="#aazrfg0" endid="#v5yedzb" curvedir="above"/>
+                     <tie xml:id="g6mjtl2" startid="#f1qkajjn" endid="#i1d3iupf"/>
+                     <dir xml:id="d14013yq" place="above" staff="3" tstamp="1" vgrp="2120" resp="#eds">[Solo]</dir>
+                     <slur xml:id="j164ay5n" startid="#i98yvkg" endid="#v1ccck7u" curvedir="above"/>
+                     <dynam xml:id="nm64276" place="below" staff="3" tstamp="2" val="49" vgrp="790" resp="#eds">[ <rend xml:id="q94akwx">pp</rend>
+                        <rend xml:id="s1xs19s"> </rend>]</dynam>
+                     <dynam xml:id="d1fxxedm" place="below" staff="4" tstamp="3" val="49" vgrp="710" resp="#eds">[ <rend xml:id="gghdpfl">pp</rend>
+                        <rend xml:id="i1i2i0xw"> </rend>]</dynam>
+                     <dir xml:id="ofdhk98" place="below" staff="4" tstamp="4" vgrp="440">
+                        <rend xml:id="ptljv42">F</rend>
+                     </dir>
+                     <hairpin xml:id="o77y40t" staff="5" tstamp="1" tstamp2="0m+4" form="dim" opening="2.4vu" place="below" vgrp="600"/>
+                     <dynam xml:id="ss5ldrr" place="below" staff="6" tstamp="4" val="49" vgrp="740" resp="#eds">[ <rend xml:id="vfjb4sh">pp</rend>
+                        <rend xml:id="xuz1kyv"> </rend>]</dynam>
+                     <hairpin xml:id="r17sr4yx" staff="8" tstamp="1" tstamp2="0m+3" form="dim" opening="2.4vu" place="below" vgrp="630"/>
+                     <tie xml:id="u1w4afl1" startid="#t31xi1e" endid="#x12905nx"/>
+                     <slur xml:id="z1bvzku3" startid="#yol16tn" endid="#u1asxf10" curvedir="above"/>
+                     <hairpin xml:id="h1umn6mp" staff="9" tstamp="1" tstamp2="0m+4" form="dim" opening="2.4vu" place="below" vgrp="1010"/>
+                     <hairpin xml:id="z19t0zt8" staff="10" tstamp="1" tstamp2="0m+3" form="dim" opening="2.4vu" place="below" vgrp="680"/>
+                     <tie xml:id="c1gpedf9" startid="#b43meih" endid="#f1uic6hj"/>
+                     <slur xml:id="hqhjulz" startid="#ghq45mm" endid="#b169gjw7" curvedir="above"/>
+                     <hairpin xml:id="at6o1cx" staff="11" tstamp="1" tstamp2="0m+4" form="dim" opening="2.4vu" place="below" vgrp="600"/>
+                  </measure>
+                  <measure xml:id="k18dzw3w" n="4">
+                     <staff xml:id="t1cvxtvo" n="1">
+                        <layer xml:id="u13m04j4" n="1">
+                           <note xml:id="v5yedzb" dur="8" oct="5" pname="f" stem.dir="down"/>
+                           <rest xml:id="w1698vvh" dur="8"/>
+                           <rest xml:id="x1xwfzv6" dur="4"/>
+                           <rest xml:id="yjeo7jl" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u1d9f6tr" n="2">
+                        <layer xml:id="v1lrretz" n="1">
+                           <note xml:id="w106qt1m" dur="8" oct="5" pname="f" stem.dir="down"/>
+                           <rest xml:id="x1ausrfm" dur="8"/>
+                           <rest xml:id="y1oc6nd4" dur="4"/>
+                           <rest xml:id="z1w2geye" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="hq8mg9c" n="3">
+                        <layer xml:id="ij4ma8m" n="1">
+                           <mRest xml:id="j27ly1b"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="epznc1s" n="4">
+                        <layer xml:id="f1chwplx" n="1">
+                           <chord xml:id="hxrvmof" dur="8" stem.dir="up">
+                              <note xml:id="g1xs5mlg" oct="4" pname="g"/>
+                              <note xml:id="i1ky07q7" oct="4" pname="b" accid.ges="f"/>
+                           </chord>
+                           <rest xml:id="k1ocy4dr" dur="8"/>
+                           <rest xml:id="l1tt70qq" dur="4"/>
+                           <rest xml:id="mmbu8gz" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="f1ma6mvn" n="5">
+                        <layer xml:id="gk20zv1" n="1">
+ <!-- CHECK : -->
+<!-- cue notes? -->
+                           <chord xml:id="j8p2n3z" dur="8" cue="true" stem.dir="down">
+                              <note xml:id="h6w4qjj" oct="3" pname="a" cue="true" accid.ges="f"/>
+                              <note xml:id="k1jjqiqk" oct="4" pname="f" cue="true"/>
+                           </chord>
+                           <rest xml:id="l1iqi9r6" dur="8" cue="true"/>
+                           <rest xml:id="m1ozq9ma" dur="4"/>
+                           <rest xml:id="nv8m7hs" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="m1plyw2u" n="6">
+                        <layer xml:id="n1o53k2x" n="1">
+                           <chord xml:id="p1pn22az" dur="8" stem.dir="up">
+                              <note xml:id="omzd7fv" oct="4" pname="c"/>
+                              <note xml:id="qhujnh8" oct="5" pname="c"/>
+                           </chord>
+                           <rest xml:id="r1wpqtnp" dur="8"/>
+                           <rest xml:id="s136vc3j" dur="4"/>
+                           <rest xml:id="todmize" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="qv23zte" n="7">
+                        <layer xml:id="r2g54vf" n="1">
+                           <mRest xml:id="s1478mei"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="r1ihg8z3" n="8">
+                        <layer xml:id="s1iyrq9o" n="1">
+                           <tuplet xml:id="tc4b537" num="3" numbase="2" num.place="above" bracket.place="above" bracket.visible="true">
+                              <note xml:id="u1asxf10" dur="8" oct="5" pname="f" stem.dir="down"/>
+                              <beam xml:id="yxj8cq7">
+                                 <note xml:id="z1t6nco1" dur="8" oct="4" pname="f" stem.dir="up"/>
+                                 <note xml:id="b1syer4k" dur="8" oct="4" pname="c" stem.dir="up"/>
+                              </beam>
+                           </tuplet>
+                           <tuplet xml:id="crsr1sx" num="3" numbase="2">
+                              <rest xml:id="dwec415" dur="8"/>
+                              <beam xml:id="e1q8amxx">
+                                 <note xml:id="f1sejulp" dur="8" oct="4" pname="a" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="i1me3g5x" dur="8" oct="4" pname="f" stem.dir="up"/>
+                              </beam>
+                           </tuplet>
+                           <tuplet xml:id="jmpu2wv" num="3" numbase="2">
+                              <rest xml:id="k1cydukn" dur="8"/>
+                              <beam xml:id="liv5gg3">
+                                 <note xml:id="me0j0re" dur="8" oct="4" pname="b" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="pa20a6o" dur="8" oct="4" pname="f" stem.dir="up"/>
+                              </beam>
+                           </tuplet>
+                           <tuplet xml:id="qew3r5d" num="3" numbase="2">
+                              <rest xml:id="r629dbd" dur="8"/>
+                              <beam xml:id="s1sxyxq8">
+                                 <note xml:id="tf64tuf" dur="8" oct="4" pname="b" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="wy3vfm" dur="8" oct="4" pname="e" stem.dir="up">
+                                    <accid xml:id="x19e61g7" accid="n"/>
+                                 </note>
+                              </beam>
+                           </tuplet>
+                        </layer>
+                     </staff>
+                     <staff xml:id="bj15rmj" n="9">
+                        <layer xml:id="cq6t7y8" n="1">
+                           <tuplet xml:id="d1ro13o2" num="3" numbase="2" num.place="above" bracket.place="above" bracket.visible="true">
+                              <chord xml:id="g1gc9cb3" dur="8" stem.dir="up">
+                                 <note xml:id="e3oclp" oct="3" pname="a" accid.ges="f"/>
+                                 <note xml:id="hxdq7g4" oct="4" pname="f"/>
+                              </chord>
+                              <beam xml:id="l1pa2rai">
+                                 <note xml:id="m1s12db" dur="8" oct="4" pname="f" stem.dir="up"/>
+                                 <note xml:id="o1fi2lpq" dur="8" oct="4" pname="c" stem.dir="up"/>
+                              </beam>
+                           </tuplet>
+                           <tuplet xml:id="p1cjex2f" num="3" numbase="2">
+                              <rest xml:id="qqrcgwp" dur="8"/>
+                              <beam xml:id="r14m27c1">
+                                 <note xml:id="s1enqls5" dur="8" oct="4" pname="a" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="v1xotp3d" dur="8" oct="4" pname="f" stem.dir="up"/>
+                              </beam>
+                           </tuplet>
+                           <tuplet xml:id="w1lo4q1g" num="3" numbase="2">
+                              <rest xml:id="x1b1kibj" dur="8"/>
+                              <beam xml:id="y18wmg24">
+                                 <note xml:id="zlo3xa0" dur="8" oct="4" pname="b" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="c1nxgaui" dur="8" oct="4" pname="f" stem.dir="up"/>
+                              </beam>
+                           </tuplet>
+                           <tuplet xml:id="djzyzgy" num="3" numbase="2">
+                              <rest xml:id="e1jzi8ti" dur="8"/>
+                              <beam xml:id="f10g4nhi">
+                                 <note xml:id="g3g17o7" dur="8" oct="4" pname="b" stem.dir="up" accid.ges="f"/>
+                                 <note xml:id="jr0kmfz" dur="8" oct="4" pname="e" stem.dir="up">
+                                    <accid xml:id="k1hb4bc0" accid="n"/>
+                                 </note>
+                              </beam>
+                           </tuplet>
+                        </layer>
+                     </staff>
+                     <staff xml:id="z1whyt83" n="10">
+                        <layer xml:id="a1x4a0t0" n="1">
+                           <note xml:id="b169gjw7" dur="8" oct="4" pname="f" stem.dir="down"/>
+                           <rest xml:id="cehdrg3" dur="8"/>
+                           <rest xml:id="d1mqic94" dur="4"/>
+                           <rest xml:id="eiol3ya" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="nr9j0eu" n="11">
+                        <layer xml:id="o1cph2cp" n="1">
+                           <note xml:id="poanozb" dur="8" oct="3" pname="f" stem.dir="down"/>
+                           <rest xml:id="q27dh76" dur="8"/>
+                           <note xml:id="b1thuj11" dur="8" oct="4" pname="d" stem.dir="down" accid.ges="f"/>
+                           <rest xml:id="dhaothd" dur="8"/>
+                           <note xml:id="eps5wyo" dur="8" oct="3" pname="g" stem.dir="down"/>
+                           <rest xml:id="f1tt1t15" dur="8"/>
+                           <note xml:id="gctnrvp" dur="8" oct="4" pname="c" stem.dir="down"/>
+                           <rest xml:id="h16qdjo6" dur="8"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="t13rlk2l" n="12">
+                        <layer xml:id="u3ikkkw" n="1">
+                           <note xml:id="v1wo42mf" dur="8" oct="3" pname="f" stem.dir="down"/>
+                           <rest xml:id="w1q1r2xp" dur="8"/>
+                           <note xml:id="hp27y0c" dur="8" oct="4" pname="d" stem.dir="down" accid.ges="f"/>
+                           <rest xml:id="j70745e" dur="8"/>
+                           <note xml:id="k8fddoa" dur="8" oct="3" pname="g" stem.dir="down"/>
+                           <rest xml:id="l9ifxis" dur="8"/>
+                           <note xml:id="m6nqr5m" dur="8" oct="4" pname="c" stem.dir="down"/>
+                           <rest xml:id="nuv0l8g" dur="8"/>
+                        </layer>
+                     </staff>
+                     <dynam xml:id="v1iap935" place="below" staff="8" tstamp="1.3333" val="36" vgrp="750">
+                        <rend xml:id="w5q4mlw">pp</rend>
+                     </dynam>
+                     <slur xml:id="an5apes" startid="#z1t6nco1" endid="#b1syer4k" curvedir="below"/>
+                     <slur xml:id="h1t730ih" startid="#f1sejulp" endid="#i1me3g5x" curvedir="below"/>
+                     <slur xml:id="otaxu0d" startid="#me0j0re" endid="#pa20a6o" curvedir="below"/>
+                     <slur xml:id="vj1puys" startid="#tf64tuf" endid="#wy3vfm" curvedir="below"/>
+                     <dynam xml:id="i1lenhxn" place="below" staff="9" tstamp="1.3333" val="36" vgrp="750">
+                        <rend xml:id="jaq9qq6">pp</rend>
+                     </dynam>
+                     <slur xml:id="ng6l6fw" startid="#m1s12db" endid="#o1fi2lpq" curvedir="below"/>
+                     <slur xml:id="u1sywfdl" startid="#s1enqls5" endid="#v1xotp3d" curvedir="below"/>
+                     <slur xml:id="b1nuqqw4" startid="#zlo3xa0" endid="#c1nxgaui" curvedir="below"/>
+                     <slur xml:id="i16x74e" startid="#g3g17o7" endid="#jr0kmfz" curvedir="below"/>
+                     <dynam xml:id="r3bx0df" place="below" staff="11" tstamp="2" val="49" vgrp="650" resp="#eds">[ <rend xml:id="u1r32lz8">pp</rend>
+                        <rend xml:id="wscu2st"> </rend>]</dynam>
+                     <dir xml:id="zdd39f4" place="above" staff="11" tstamp="2" vgrp="2280" resp="#eds">[pizz.]</dir>
+                     <dir xml:id="x76vug6" place="above" staff="12" tstamp="2" vgrp="2280">pizz.</dir>
+                     <dynam xml:id="zc8ar0v" place="below" staff="12" tstamp="2" val="49" vgrp="650" resp="#eds">[ <rend xml:id="c1v556jk">pp</rend>
+                        <rend xml:id="ep2ujn1"> </rend>]</dynam>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

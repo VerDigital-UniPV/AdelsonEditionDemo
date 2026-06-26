@@ -1,0 +1,986 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei">
+    <meiHead>
+        <fileDesc>
+            <titleStmt>
+                <title>Violino 2</title>
+            </titleStmt>
+            <pubStmt/>
+        </fileDesc>
+        <encodingDesc>
+            <appInfo>
+                <application xml:id="application_26ceb69b-6869-4730-8de7-d097e68f3fed" isodate="2025-12-03">
+                    <name>Vertaktoid v2.0.2</name>
+                    <ptr target="https://github.com/cemfi/vertaktoid/releases/tag/v2.0.2"/>
+                </application>
+            </appInfo>
+        </encodingDesc>
+    </meiHead>
+    <music>
+        <facsimile>
+            <surface xml:id="surface_ee8890c4-5be1-4018-992d-60dc3cb01d87" n="1" ulx="0" uly="0" lrx="2578" lry="1978">
+                <graphic xml:id="graphic_2cd1e421-34d8-4511-b46d-bf338040c34a" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0001.jpg" type="facsimile" width="2578" height="1978"/>
+            </surface>
+            <surface xml:id="surface_e46857c3-335f-4449-93c7-1ba32ab8b498" n="2" ulx="0" uly="0" lrx="2462" lry="1986">
+                <graphic xml:id="graphic_032f48af-a629-4eb4-b981-acbf8e7508c1" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0002.jpg" type="facsimile" width="2462" height="1986"/>
+            </surface>
+            <surface xml:id="surface_b7553c4c-5357-4791-ba97-cda1b48f7ffa" n="3" ulx="0" uly="0" lrx="2472" lry="1986">
+                <graphic xml:id="graphic_3982635d-a055-490f-9fd3-d5621be1deb4" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0003.jpg" type="facsimile" width="2472" height="1986"/>
+            </surface>
+            <surface xml:id="surface_5dd79e83-9304-4821-9864-b82ce04f3219" n="4" ulx="0" uly="0" lrx="2480" lry="2004">
+                <graphic xml:id="graphic_f4dec376-14c3-477a-bad0-780051d9be83" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0004.jpg" type="facsimile" width="2480" height="2004"/>
+            </surface>
+            <surface xml:id="surface_9df01602-b244-4f98-bcd6-f8306fed1bd8" n="5" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_34b0171a-c3b0-4e3c-a847-d23c32a842f6" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0005.jpg" type="facsimile" width="2524" height="2004"/>
+                <zone xml:id="zone_3767c5d5-7d11-49b5-b9ca-41709d6bb16b" type="measure" ulx="162" uly="452" lrx="900" lry="670"/>
+                <zone xml:id="zone_f2a21775-f17d-4805-a6a0-ad912dafd85e" type="measure" ulx="840" uly="478" lrx="1104" lry="664"/>
+                <zone xml:id="zone_db9c9652-39c2-4ed7-bdd3-710b10c38b70" type="measure" ulx="1066" uly="480" lrx="1286" lry="662"/>
+                <zone xml:id="zone_a47719e2-5f1f-4b29-876d-ae2a2649e1c7" type="measure" ulx="1248" uly="482" lrx="1474" lry="664"/>
+                <zone xml:id="zone_87a19b28-426c-4d85-b57f-af3b6f7bc0a7" type="measure" ulx="1442" uly="478" lrx="1782" lry="664"/>
+                <zone xml:id="zone_5cfb027f-9663-4f8d-bf63-ae3cf484e048" type="measure" ulx="1752" uly="482" lrx="1862" lry="658"/>
+                <zone xml:id="zone_0ea01b3d-ec1f-4091-ab63-53eae759f7f8" type="measure" ulx="1832" uly="482" lrx="2032" lry="652"/>
+                <zone xml:id="zone_c916b965-b914-4a89-a535-e038f2fbbe74" type="measure" ulx="2004" uly="488" lrx="2204" lry="656"/>
+                <zone xml:id="zone_3ec2904b-9b7b-4872-a0ea-203c42d6e5b8" type="measure" ulx="170" uly="626" lrx="444" lry="806"/>
+                <zone xml:id="zone_b203f224-b2a4-478f-843a-eb4719a14611" type="measure" ulx="412" uly="624" lrx="646" lry="800"/>
+                <zone xml:id="zone_d2ff41d5-2792-475c-bcf5-4d7d4f252678" type="measure" ulx="610" uly="618" lrx="832" lry="796"/>
+                <zone xml:id="zone_5dbf514b-5663-4c46-8c8a-5cc17a6e76b2" type="measure" ulx="152" uly="1012" lrx="544" lry="1174"/>
+                <zone xml:id="zone_8dbf85f3-7d72-4415-a214-e953684c9924" type="measure" ulx="500" uly="1004" lrx="828" lry="1172"/>
+                <zone xml:id="zone_4e8c5642-7951-4e3a-a347-3e9632b761aa" type="measure" ulx="794" uly="998" lrx="1102" lry="1174"/>
+                <zone xml:id="zone_a023162c-aa68-4854-91a8-34ebff729c4b" type="measure" ulx="1066" uly="998" lrx="1352" lry="1166"/>
+                <zone xml:id="zone_6119e757-502e-4fe5-8dae-b47cb33bed19" type="measure" ulx="1314" uly="996" lrx="1636" lry="1166"/>
+                <zone xml:id="zone_7c3d5e27-99a2-44b8-a9df-3ae93babfc15" type="measure" ulx="1602" uly="992" lrx="1928" lry="1172"/>
+                <zone xml:id="zone_55bc2625-066f-4527-9d1d-caa228a656b1" type="measure" ulx="1886" uly="1000" lrx="2218" lry="1162"/>
+                <zone xml:id="zone_02b388c2-906e-4992-90b5-68db7f852326" type="measure" ulx="160" uly="1136" lrx="600" lry="1308"/>
+                <zone xml:id="zone_b78f009a-61f0-4310-8f24-a4c9f9ab1461" type="measure" ulx="552" uly="1128" lrx="868" lry="1308"/>
+                <zone xml:id="zone_0b294076-5138-4615-89a5-34a6f6cd77ed" type="measure" ulx="830" uly="1132" lrx="1114" lry="1308"/>
+                <zone xml:id="zone_ea346a35-87e8-4808-a497-d94f887a4a66" type="measure" ulx="1082" uly="1126" lrx="1388" lry="1300"/>
+                <zone xml:id="zone_0329d035-293e-4e00-93a0-a3aed3b2feeb" type="measure" ulx="1356" uly="1124" lrx="1730" lry="1296"/>
+                <zone xml:id="zone_c126afb7-0609-4a77-89d7-2c5c3c6794ea" type="measure" ulx="1698" uly="1128" lrx="1898" lry="1292"/>
+                <zone xml:id="zone_4594fb82-8281-46ca-9c7b-46207dd829b3" type="measure" ulx="1862" uly="1126" lrx="2222" lry="1290"/>
+                <zone xml:id="zone_eab59c50-7233-4430-a8ee-aa3d3f78ba23" type="measure" ulx="152" uly="1270" lrx="498" lry="1432"/>
+                <zone xml:id="zone_d333bf2b-8d01-495e-b409-1793108e1452" type="measure" ulx="466" uly="1268" lrx="834" lry="1428"/>
+                <zone xml:id="zone_e29bcdf8-10f4-4516-bcab-8641f7500730" type="measure" ulx="796" uly="1266" lrx="1110" lry="1432"/>
+                <zone xml:id="zone_be2ab270-dfff-4766-9d84-195c01611531" type="measure" ulx="1072" uly="1260" lrx="1384" lry="1426"/>
+                <zone xml:id="zone_67567227-4477-4e52-b46d-9de59762a0b6" type="measure" ulx="1350" uly="1254" lrx="1674" lry="1424"/>
+                <zone xml:id="zone_86113e97-2bd0-4df3-884d-912ddff98266" type="measure" ulx="1640" uly="1254" lrx="1978" lry="1420"/>
+                <zone xml:id="zone_df92e4df-657b-4425-864a-2111265c48b5" type="measure" ulx="1942" uly="1254" lrx="2204" lry="1418"/>
+                <zone xml:id="zone_7490a88b-3884-44db-9c09-9a38949ee0e0" type="measure" ulx="162" uly="1402" lrx="530" lry="1558"/>
+                <zone xml:id="zone_657266b0-9497-45e4-9eb2-184bd230c945" type="measure" ulx="496" uly="1394" lrx="812" lry="1554"/>
+                <zone xml:id="zone_bc65e437-2310-442a-8a74-29daf5cce683" type="measure" ulx="774" uly="1398" lrx="1020" lry="1550"/>
+                <zone xml:id="zone_999a70fa-f172-49ff-80a2-b6c3f8a1d66a" type="measure" ulx="980" uly="1390" lrx="1298" lry="1548"/>
+                <zone xml:id="zone_36d4e44a-756a-4acc-9114-ea39bcb90be6" type="measure" ulx="1260" uly="1388" lrx="1564" lry="1550"/>
+                <zone xml:id="zone_f69835c1-a6b3-4e80-8472-ee433c3dd8e7" type="measure" ulx="1528" uly="1384" lrx="1828" lry="1548"/>
+                <zone xml:id="zone_7cdfc952-5915-407b-b607-57fe1c694859" type="measure" ulx="1784" uly="1380" lrx="2176" lry="1540"/>
+                <zone xml:id="zone_cad2e8e4-22ba-4116-aade-79bd56df306c" type="measure" ulx="160" uly="1522" lrx="552" lry="1694"/>
+                <zone xml:id="zone_a819b0b0-21d6-455c-bcfe-8ba7bb4e60ef" type="measure" ulx="514" uly="1516" lrx="848" lry="1686"/>
+                <zone xml:id="zone_518115e8-353e-46a3-8a6d-012e682334ec" type="measure" ulx="814" uly="1518" lrx="1120" lry="1676"/>
+                <zone xml:id="zone_7f0b6985-2cb2-41fd-bba3-9ed39d7f0aa9" type="measure" ulx="1086" uly="1512" lrx="1406" lry="1674"/>
+                <zone xml:id="zone_dc0b21e0-a88f-4f62-9ca4-51a2852f171d" type="measure" ulx="1370" uly="1516" lrx="1674" lry="1668"/>
+            </surface>
+            <surface xml:id="surface_940fef1e-92ae-4391-a140-9a71a8fd3bfa" n="6" ulx="0" uly="0" lrx="2480" lry="2004">
+                <graphic xml:id="graphic_6fa1dd60-780c-4ab8-ac1d-705ba3e94c6b" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0006.jpg" type="facsimile" width="2480" height="2004"/>
+                <zone xml:id="zone_81ac78ed-ff0b-420c-b99e-3504dadd8da5" type="measure" ulx="264" uly="236" lrx="618" lry="420"/>
+                <zone xml:id="zone_3fef6dd7-b392-4a5f-80bc-6c0c02d36332" type="measure" ulx="590" uly="228" lrx="846" lry="414"/>
+                <zone xml:id="zone_c31f3cdd-200d-430b-90a1-b087f5b6107c" type="measure" ulx="816" uly="228" lrx="1118" lry="410"/>
+                <zone xml:id="zone_a0e8f9a5-65f0-452d-af7c-0435fc10ef0b" type="measure" ulx="1088" uly="226" lrx="1312" lry="410"/>
+                <zone xml:id="zone_3338e7a7-dc91-4036-9e5a-77603830c60f" type="measure" ulx="1282" uly="228" lrx="1468" lry="406"/>
+                <zone xml:id="zone_46706a78-6f12-482c-a382-b034ee9c6933" type="measure" ulx="1444" uly="224" lrx="1596" lry="402"/>
+                <zone xml:id="zone_d128869e-1652-4b69-95ac-7cc688ca2980" type="measure" ulx="1570" uly="238" lrx="1768" lry="404"/>
+                <zone xml:id="zone_78f4b690-ec80-4f93-9400-aa21cbe363ce" type="measure" ulx="1744" uly="236" lrx="1896" lry="404"/>
+                <zone xml:id="zone_343d497f-ab47-48c0-b4b2-9dc99c154199" type="measure" ulx="1872" uly="234" lrx="2060" lry="400"/>
+                <zone xml:id="zone_b84d8051-0281-41d8-b304-93f74f5b558d" type="measure" ulx="2036" uly="232" lrx="2328" lry="408"/>
+                <zone xml:id="zone_7180d9ef-9514-42e7-85f8-ec1f4f8d1f8c" type="measure" ulx="270" uly="378" lrx="678" lry="548"/>
+                <zone xml:id="zone_1bc01366-d585-4e36-a97d-27e9ecdd8169" type="measure" ulx="644" uly="376" lrx="936" lry="550"/>
+                <zone xml:id="zone_a9e1bcf6-e62f-4327-9794-01439580bac1" type="measure" ulx="904" uly="372" lrx="1204" lry="550"/>
+                <zone xml:id="zone_ccfc1b83-92a2-41a4-b265-6fa2080d3692" type="measure" ulx="1170" uly="370" lrx="1412" lry="546"/>
+                <zone xml:id="zone_54b76445-e776-4728-8676-3b619314f3a7" type="measure" ulx="1382" uly="370" lrx="1616" lry="546"/>
+                <zone xml:id="zone_4f22cb44-d1e8-49c8-8ec5-fce35f312f2d" type="measure" ulx="1586" uly="366" lrx="1804" lry="550"/>
+                <zone xml:id="zone_b93da2df-0dba-4fe0-a50b-52816ca3dbcd" type="measure" ulx="1774" uly="366" lrx="2044" lry="544"/>
+                <zone xml:id="zone_12b5140d-084e-4f8f-be26-909f6341e075" type="measure" ulx="2016" uly="372" lrx="2346" lry="544"/>
+                <zone xml:id="zone_8343db19-8ce1-4858-b3fb-188c2be9fe7f" type="measure" ulx="282" uly="508" lrx="626" lry="674"/>
+                <zone xml:id="zone_71585923-8d15-4ac5-94ec-96d62e0212a0" type="measure" ulx="596" uly="508" lrx="848" lry="674"/>
+                <zone xml:id="zone_d4946bf9-12d4-4868-8eb3-b0506abaa519" type="measure" ulx="820" uly="508" lrx="1062" lry="672"/>
+                <zone xml:id="zone_7d480a5b-22d6-4e3b-babc-ad5a105d1a5f" type="measure" ulx="1030" uly="504" lrx="1262" lry="672"/>
+                <zone xml:id="zone_86ece21a-2f7a-425f-a379-abe3079e7046" type="measure" ulx="1232" uly="502" lrx="1450" lry="672"/>
+                <zone xml:id="zone_74afc5dd-cca2-4888-8ad4-35338a7346c6" type="measure" ulx="1422" uly="500" lrx="1692" lry="670"/>
+                <zone xml:id="zone_7b57de7e-2713-435f-8f89-f354e61e7d5d" type="measure" ulx="1668" uly="504" lrx="1904" lry="672"/>
+                <zone xml:id="zone_0ddf805a-d282-4f1f-9bbf-6f91f04ab011" type="measure" ulx="1880" uly="502" lrx="2154" lry="668"/>
+                <zone xml:id="zone_58584202-2667-42dd-9473-573741a76296" type="measure" ulx="2126" uly="508" lrx="2338" lry="670"/>
+                <zone xml:id="zone_33e12047-0cf3-48f0-8b96-4b992c78721a" type="measure" ulx="272" uly="636" lrx="678" lry="798"/>
+                <zone xml:id="zone_0a24bf38-e691-4638-a3f2-e94741018196" type="measure" ulx="640" uly="632" lrx="916" lry="788"/>
+                <zone xml:id="zone_e7f80de3-c713-4c58-95b5-381f2519a1d9" type="measure" ulx="884" uly="628" lrx="1176" lry="796"/>
+                <zone xml:id="zone_ff7cb203-e35c-41f1-b154-84d09e8b459e" type="measure" ulx="1146" uly="630" lrx="1446" lry="798"/>
+                <zone xml:id="zone_08b8a434-0710-4c2a-824a-2ad7b52e030c" type="measure" ulx="1422" uly="632" lrx="1596" lry="804"/>
+                <zone xml:id="zone_8f16d5a2-a0b2-4f53-8ee9-290e35a72309" type="measure" ulx="1572" uly="632" lrx="1700" lry="802"/>
+                <zone xml:id="zone_7848c5ca-bdce-4736-87f8-5d13f6162674" type="measure" ulx="1676" uly="634" lrx="1802" lry="796"/>
+                <zone xml:id="zone_cce05641-a630-4ffb-beaf-6055b20d846a" type="measure" ulx="1780" uly="636" lrx="1918" lry="796"/>
+                <zone xml:id="zone_8318a19e-7daa-4c7e-9dd7-0ab12e838ac7" type="measure" ulx="1896" uly="634" lrx="2044" lry="796"/>
+                <zone xml:id="zone_486f007c-90db-4dde-a759-77f2aa7cceec" type="measure" ulx="2020" uly="634" lrx="2146" lry="792"/>
+                <zone xml:id="zone_a599a107-02b2-4090-99d6-d45e146b876c" type="measure" ulx="2124" uly="634" lrx="2266" lry="786"/>
+                <zone xml:id="zone_628fdabf-ad7c-478a-beac-dfd7369fdc04" type="measure" ulx="280" uly="756" lrx="726" lry="928"/>
+                <zone xml:id="zone_8e47456e-d500-478c-bc6c-d7eb0c68f587" type="measure" ulx="692" uly="754" lrx="858" lry="926"/>
+                <zone xml:id="zone_b6ce0f7b-1c42-4178-b03f-26970533d4d4" type="measure" ulx="832" uly="756" lrx="980" lry="920"/>
+                <zone xml:id="zone_22a1cb9f-3387-4806-94f9-bc89c5904479" type="measure" ulx="952" uly="758" lrx="1094" lry="920"/>
+                <zone xml:id="zone_fdfc37a1-0ce4-45be-9506-e7a9782e44a5" type="measure" ulx="1062" uly="756" lrx="1524" lry="922"/>
+                <zone xml:id="zone_443d7e8c-c2eb-43e1-9d6d-dea292b47f35" type="measure" ulx="1488" uly="770" lrx="1634" lry="918"/>
+                <zone xml:id="zone_d0649f6c-016c-490e-8022-a9bd1ff86166" type="measure" ulx="1604" uly="762" lrx="1796" lry="918"/>
+                <zone xml:id="zone_350ba72d-3f30-4f21-9cc1-df907b826b43" type="measure" ulx="1772" uly="756" lrx="1924" lry="912"/>
+                <zone xml:id="zone_5feeae7e-360d-46b5-b737-7ce462246739" type="measure" ulx="1900" uly="758" lrx="2040" lry="908"/>
+                <zone xml:id="zone_4c345ac5-d2e4-417d-8232-1b9c727f1517" type="measure" ulx="2008" uly="752" lrx="2276" lry="904"/>
+                <zone xml:id="zone_7f44ea79-3958-41db-a13e-891b22419e89" type="measure" ulx="284" uly="884" lrx="538" lry="1052"/>
+                <zone xml:id="zone_3c9dbcb3-8195-42e3-8caa-95c975a40442" type="measure" ulx="506" uly="888" lrx="700" lry="1050"/>
+                <zone xml:id="zone_317f5725-1ee6-41d7-96b1-fbb82652b2ff" type="measure" ulx="666" uly="884" lrx="848" lry="1052"/>
+                <zone xml:id="zone_35afe191-9cb5-41fd-86f4-6a91b2e44a5c" type="measure" ulx="810" uly="876" lrx="1204" lry="1048"/>
+                <zone xml:id="zone_ab41ef59-54b4-4708-a57b-ef1e61232751" type="measure" ulx="1162" uly="884" lrx="1544" lry="1046"/>
+                <zone xml:id="zone_626d58d5-88bd-486f-8362-37c7d283c7ad" type="measure" ulx="1504" uly="876" lrx="1942" lry="1042"/>
+                <zone xml:id="zone_5c91afee-3d70-4161-b71b-f8389451066a" type="measure" ulx="1902" uly="872" lrx="2322" lry="1040"/>
+                <zone xml:id="zone_74669843-848f-40d3-b214-0f3753539e72" type="measure" ulx="284" uly="1010" lrx="766" lry="1172"/>
+                <zone xml:id="zone_79f4d8ed-156c-473f-abf3-6f096195215f" type="measure" ulx="726" uly="1010" lrx="1122" lry="1168"/>
+                <zone xml:id="zone_8c265a25-fa0f-4cb2-8fbd-7c7da9859396" type="measure" ulx="1074" uly="1006" lrx="1534" lry="1166"/>
+                <zone xml:id="zone_21487267-8d33-4031-94dc-673967986d6b" type="measure" ulx="1490" uly="1004" lrx="1906" lry="1168"/>
+                <zone xml:id="zone_5bdbdb04-03e1-455f-a675-6ef9814b27d2" type="measure" ulx="1864" uly="1000" lrx="2288" lry="1162"/>
+                <zone xml:id="zone_f7978225-f84b-4dca-8107-0f9d7206fae3" type="measure" ulx="284" uly="1136" lrx="714" lry="1296"/>
+                <zone xml:id="zone_9fc94f4f-4227-461b-b7f7-098ed7593061" type="measure" ulx="666" uly="1134" lrx="1076" lry="1292"/>
+                <zone xml:id="zone_fb9acd47-7ce1-4c34-a89b-17f1becea681" type="measure" ulx="1032" uly="1136" lrx="1484" lry="1288"/>
+                <zone xml:id="zone_47fb79e2-8cf1-4e60-aba2-e070fe99f4ca" type="measure" ulx="1446" uly="1128" lrx="1834" lry="1288"/>
+                <zone xml:id="zone_d99c5299-b564-4712-ac87-6b0d63648655" type="measure" ulx="1786" uly="1130" lrx="2266" lry="1288"/>
+                <zone xml:id="zone_f435b791-4690-44ff-bd25-03c55c9e0ef6" type="measure" ulx="284" uly="1264" lrx="786" lry="1428"/>
+                <zone xml:id="zone_14790b2c-cedd-4adb-bc04-e72eb6a43ff7" type="measure" ulx="746" uly="1266" lrx="904" lry="1424"/>
+                <zone xml:id="zone_5184e390-450f-4515-a9e4-9e85df7e08ff" type="measure" ulx="868" uly="1262" lrx="1030" lry="1416"/>
+                <zone xml:id="zone_ecfc770c-6c2b-44f4-b743-b746579914d3" type="measure" ulx="994" uly="1260" lrx="1166" lry="1414"/>
+                <zone xml:id="zone_7e5ba334-1b53-4213-afdd-747125e46d99" type="measure" ulx="1122" uly="1264" lrx="1280" lry="1416"/>
+                <zone xml:id="zone_1d3fbd0d-37d3-4b76-a86b-4d3a86c8e63c" type="measure" ulx="1238" uly="1264" lrx="1396" lry="1422"/>
+                <zone xml:id="zone_247c137a-0de8-4e31-9f7f-6adb81e5b68a" type="measure" ulx="1364" uly="1264" lrx="1516" lry="1420"/>
+                <zone xml:id="zone_43a9aa57-1e52-431a-9994-876bf54dfcbb" type="measure" ulx="1482" uly="1262" lrx="1646" lry="1424"/>
+                <zone xml:id="zone_10fb0232-3a85-4fc8-89ee-1e4ae7a6c013" type="measure" ulx="1604" uly="1258" lrx="1824" lry="1416"/>
+                <zone xml:id="zone_dac180f1-3de1-4022-8e2a-ecc23a87ddb9" type="measure" ulx="1778" uly="1254" lrx="2006" lry="1418"/>
+                <zone xml:id="zone_776808da-5a7d-4f18-a3aa-713ff5562d9b" type="measure" ulx="1956" uly="1256" lrx="2168" lry="1416"/>
+                <zone xml:id="zone_b40a6d68-9986-4e85-8d3d-1e650b531010" type="measure" ulx="2122" uly="1254" lrx="2330" lry="1408"/>
+                <zone xml:id="zone_a3fa5de8-b54e-4c22-b930-e626c757eb3d" type="measure" ulx="292" uly="1398" lrx="780" lry="1556"/>
+                <zone xml:id="zone_1a72d155-96c0-4378-83db-d5d89fe65ab0" type="measure" ulx="748" uly="1396" lrx="1156" lry="1550"/>
+                <zone xml:id="zone_b4e39ffa-39c7-4b39-a3cb-cbc8635db61d" type="measure" ulx="1116" uly="1388" lrx="1594" lry="1548"/>
+                <zone xml:id="zone_7e57d127-de52-439a-bde4-0758ffeb3a24" type="measure" ulx="1556" uly="1392" lrx="1986" lry="1546"/>
+                <zone xml:id="zone_b7da02e0-8217-4f6b-a5d6-2fe6a29b54b5" type="measure" ulx="1938" uly="1386" lrx="2348" lry="1542"/>
+                <zone xml:id="zone_c986c705-1742-4d45-a3a6-6d9ee96f9fac" type="measure" ulx="286" uly="1528" lrx="764" lry="1684"/>
+                <zone xml:id="zone_6fe9a20e-d031-4504-9c94-e17a2a6531fd" type="measure" ulx="726" uly="1522" lrx="1158" lry="1672"/>
+                <zone xml:id="zone_b82cd72a-86c1-4964-a6f4-0f856e18fcc9" type="measure" ulx="1116" uly="1516" lrx="1608" lry="1676"/>
+                <zone xml:id="zone_10998d99-d4f3-4dc5-adcf-63286ef99e64" type="measure" ulx="1556" uly="1516" lrx="1932" lry="1670"/>
+                <zone xml:id="zone_6abee08b-cff5-4dbb-8482-16aa61d92b6b" type="measure" ulx="1874" uly="1514" lrx="2290" lry="1674"/>
+                <zone xml:id="zone_05510f94-6832-44e3-bec7-14cef6444662" type="measure" ulx="292" uly="1656" lrx="764" lry="1818"/>
+                <zone xml:id="zone_797ffbc8-f133-48a1-9995-64d33f9618db" type="measure" ulx="722" uly="1656" lrx="1176" lry="1814"/>
+                <zone xml:id="zone_a9c375e7-d228-44e5-ba0a-fa83cf17ed5d" type="measure" ulx="1132" uly="1646" lrx="1592" lry="1818"/>
+                <zone xml:id="zone_7b0eb4ad-f518-481b-9ef0-a622019de772" type="measure" ulx="1546" uly="1642" lrx="1986" lry="1816"/>
+                <zone xml:id="zone_93bd795d-6a9d-4b4d-8bd6-2457540c6f54" type="measure" ulx="1940" uly="1646" lrx="2340" lry="1816"/>
+            </surface>
+            <surface xml:id="surface_0639a61b-7af3-40af-9fb3-158b02da0cce" n="7" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_6b04f216-0eee-420a-9b49-02cc74ebbdf9" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0007.jpg" type="facsimile" width="2524" height="2004"/>
+                <zone xml:id="zone_9ed8020a-8e9e-4393-b2ec-2b996434a6da" type="measure" ulx="98" uly="210" lrx="330" lry="426"/>
+                <zone xml:id="zone_83b471f7-4242-4808-a790-b5c0034e1f58" type="measure" ulx="302" uly="218" lrx="448" lry="420"/>
+                <zone xml:id="zone_9dcd5d09-f8f3-46cb-9250-64a989812eba" type="measure" ulx="424" uly="218" lrx="568" lry="418"/>
+                <zone xml:id="zone_1a38e711-9d1d-4841-9137-4ed8206171a2" type="measure" ulx="540" uly="216" lrx="690" lry="408"/>
+                <zone xml:id="zone_123bbc06-61a9-44c8-9759-1a08f55858a5" type="measure" ulx="666" uly="214" lrx="806" lry="404"/>
+                <zone xml:id="zone_ff82f84c-25fd-48af-b900-867011d7d2ea" type="measure" ulx="778" uly="210" lrx="910" lry="402"/>
+                <zone xml:id="zone_553f07ec-604b-41d5-bf55-bbaa21ddf8e0" type="measure" ulx="904" uly="204" lrx="1050" lry="404"/>
+                <zone xml:id="zone_da5576cc-346d-462f-850e-aed8eb2dd956" type="measure" ulx="1026" uly="200" lrx="1244" lry="404"/>
+                <zone xml:id="zone_20c54da3-7311-4767-8e1d-85ac15a10c9d" type="measure" ulx="1210" uly="198" lrx="1422" lry="406"/>
+                <zone xml:id="zone_efc9a842-5e53-4a5f-b2b6-bfba0506dda7" type="measure" ulx="1390" uly="204" lrx="1584" lry="406"/>
+                <zone xml:id="zone_1fcb7ce1-1f4e-4d54-8870-4fc3e66286a6" type="measure" ulx="1558" uly="206" lrx="1698" lry="408"/>
+                <zone xml:id="zone_ec9ba957-e955-4d09-81ce-fcc24a98847d" type="measure" ulx="1676" uly="204" lrx="1818" lry="404"/>
+                <zone xml:id="zone_25ed4934-cc83-480a-860b-c920e735379e" type="measure" ulx="1794" uly="202" lrx="1948" lry="402"/>
+                <zone xml:id="zone_d884ccfb-4b1a-4908-9d12-3d4e8c489a2f" type="measure" ulx="1920" uly="202" lrx="2096" lry="400"/>
+                <zone xml:id="zone_d2320dff-e1b5-4528-9bf3-ee3a003a1c76" type="measure" ulx="124" uly="374" lrx="316" lry="558"/>
+                <zone xml:id="zone_edd09ae4-3be3-4ced-91e1-35d0cfa78bbb" type="measure" ulx="288" uly="374" lrx="434" lry="548"/>
+                <zone xml:id="zone_55ff3467-a89d-4bd5-b259-fa14b3393344" type="measure" ulx="410" uly="372" lrx="554" lry="546"/>
+                <zone xml:id="zone_0e581176-82d4-49e8-aee2-9957e9801ade" type="measure" ulx="530" uly="366" lrx="734" lry="550"/>
+                <zone xml:id="zone_57d6b9f4-0a36-4839-b342-e7e9e5338c2f" type="measure" ulx="708" uly="364" lrx="882" lry="552"/>
+                <zone xml:id="zone_2e4bb142-e0c1-4b6d-91f9-6743285a60e9" type="measure" ulx="848" uly="366" lrx="1070" lry="550"/>
+                <zone xml:id="zone_48b93c12-f7f1-4c68-9839-9fb7dd5abc8e" type="measure" ulx="1040" uly="366" lrx="1246" lry="550"/>
+                <zone xml:id="zone_d9b5cb17-0ef9-44c0-b20a-cde0b89af7e0" type="measure" ulx="1216" uly="364" lrx="1404" lry="548"/>
+                <zone xml:id="zone_cd6eab82-74dd-40fc-b5f7-fd36e13c7b90" type="measure" ulx="1374" uly="360" lrx="1704" lry="554"/>
+                <zone xml:id="zone_1404cbf6-fb08-4c9d-98fa-43d5516c3532" type="measure" ulx="1676" uly="354" lrx="1972" lry="544"/>
+                <zone xml:id="zone_2bf1e2e0-aab9-46c3-9db3-3c75a63da2ed" type="measure" ulx="1946" uly="360" lrx="2112" lry="532"/>
+                <zone xml:id="zone_f2e0ecfb-39a9-4478-9aab-aa3b7d7326e8" type="measure" ulx="314" uly="500" lrx="672" lry="698"/>
+                <zone xml:id="zone_c4ede149-39dc-4941-a1dc-8fa329a0bcda" type="measure" ulx="648" uly="498" lrx="818" lry="686"/>
+                <zone xml:id="zone_456a906d-5543-45f0-a972-41849f8fca64" type="measure" ulx="782" uly="500" lrx="1138" lry="694"/>
+                <zone xml:id="zone_f19b11f6-f625-428d-b4aa-1b7d89f7a926" type="measure" ulx="1102" uly="496" lrx="1520" lry="696"/>
+                <zone xml:id="zone_a449de87-72a7-41ba-85c3-5944618d1dcb" type="measure" ulx="1490" uly="496" lrx="1730" lry="692"/>
+                <zone xml:id="zone_27d09c01-0243-42c4-aa63-cf9f412a4fcf" type="measure" ulx="1698" uly="486" lrx="2172" lry="700"/>
+            </surface>
+            <surface xml:id="surface_c5972c12-8b83-463f-a0d7-2acd59583067" n="8" ulx="0" uly="0" lrx="2480" lry="2004">
+                <graphic xml:id="graphic_c562e32c-a2c7-4a1f-a80f-9dbdd23db875" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0008.jpg" type="facsimile" width="2480" height="2004"/>
+            </surface>
+            <surface xml:id="surface_b45693f3-ecb5-4236-9068-264bd36168f5" n="9" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_215b49dc-a2a2-4713-be99-115139a85200" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0009.jpg" type="facsimile" width="2524" height="2004"/>
+                <zone xml:id="zone_daca7c12-711d-43cd-b1cc-a983e10897c5" type="measure" ulx="576" uly="650" lrx="864" lry="826"/>
+                <zone xml:id="zone_5bebd25a-f039-4924-9f92-b845ca11ffe4" type="measure" ulx="838" uly="648" lrx="984" lry="822"/>
+                <zone xml:id="zone_0dd350a6-cabc-494f-9e4a-e069d274f917" type="measure" ulx="958" uly="644" lrx="1106" lry="816"/>
+                <zone xml:id="zone_7dc2f3ea-d1bd-4051-b99f-b7ece069529e" type="measure" ulx="1080" uly="640" lrx="1242" lry="818"/>
+                <zone xml:id="zone_ae4ad784-b8d8-4322-b8b8-9a01e928461d" type="measure" ulx="1216" uly="642" lrx="1360" lry="820"/>
+                <zone xml:id="zone_d86ff909-38a4-4dc1-bb6d-64addf0a24e5" type="measure" ulx="1336" uly="642" lrx="1512" lry="812"/>
+                <zone xml:id="zone_12b9c065-d334-43d2-a94b-428af970f5b3" type="measure" ulx="1488" uly="636" lrx="1632" lry="814"/>
+                <zone xml:id="zone_7e7098c5-7cbd-40ae-a9c1-1026e14fca23" type="measure" ulx="1602" uly="638" lrx="1754" lry="806"/>
+                <zone xml:id="zone_51b78e04-8572-49fc-980e-dc58f6247120" type="measure" ulx="1714" uly="630" lrx="2126" lry="808"/>
+                <zone xml:id="zone_a65bb058-b85d-41f3-8139-b0cfcd252fb5" type="measure" ulx="140" uly="796" lrx="412" lry="974"/>
+                <zone xml:id="zone_0614b365-66d2-47bb-99ea-fb1e84dd197a" type="measure" ulx="390" uly="794" lrx="732" lry="968"/>
+                <zone xml:id="zone_dacac397-669e-4cda-b57e-0c39a66bf6d1" type="measure" ulx="702" uly="786" lrx="880" lry="956"/>
+                <zone xml:id="zone_26448973-d8da-4815-88fb-ab485320eda3" type="measure" ulx="852" uly="778" lrx="1028" lry="950"/>
+                <zone xml:id="zone_45916cd8-cfa9-4127-8350-425c3d09b923" type="measure" ulx="1002" uly="776" lrx="1148" lry="944"/>
+                <zone xml:id="zone_7d90c7ab-14af-4e41-b04a-c3d14485fb25" type="measure" ulx="1124" uly="776" lrx="1352" lry="946"/>
+                <zone xml:id="zone_c440955a-3998-4773-936a-a3361590231a" type="measure" ulx="1324" uly="776" lrx="1534" lry="940"/>
+                <zone xml:id="zone_1f30acf7-ecba-4ace-be08-17cc3de3d77f" type="measure" ulx="1504" uly="774" lrx="1844" lry="938"/>
+                <zone xml:id="zone_ab61512f-a5af-427e-a759-140b571f83fe" type="measure" ulx="1814" uly="770" lrx="2036" lry="930"/>
+                <zone xml:id="zone_ec07b0e6-6be0-4c29-8a2a-be0a7796fc4c" type="measure" ulx="134" uly="936" lrx="328" lry="1104"/>
+                <zone xml:id="zone_b5ff7ff1-d0b7-4efc-9486-eeb304220610" type="measure" ulx="300" uly="932" lrx="448" lry="1096"/>
+                <zone xml:id="zone_ba1910d7-ba81-44e9-b1c6-697029da1bf2" type="measure" ulx="412" uly="924" lrx="824" lry="1086"/>
+                <zone xml:id="zone_0459b972-9b42-499f-9d99-0e9bbfc615e2" type="measure" ulx="784" uly="910" lrx="1026" lry="1076"/>
+                <zone xml:id="zone_55a0761a-9a61-4b0d-9e76-f2fd67638f4e" type="measure" ulx="1002" uly="902" lrx="1190" lry="1074"/>
+                <zone xml:id="zone_ae3e4d7a-ff86-4001-9093-4310cbb383aa" type="measure" ulx="1162" uly="904" lrx="1522" lry="1066"/>
+                <zone xml:id="zone_2e4100a0-06ca-41e2-9719-27c1c303a104" type="measure" ulx="1496" uly="900" lrx="1776" lry="1068"/>
+                <zone xml:id="zone_b708e040-6a4e-40f5-94d6-634e7276ca39" type="measure" ulx="1746" uly="890" lrx="2022" lry="1060"/>
+                <zone xml:id="zone_df8fdb89-67d9-4a36-a7f7-581e1fc634ba" type="measure" ulx="1994" uly="892" lrx="2158" lry="1056"/>
+                <zone xml:id="zone_d1f6e5dc-5221-4e7a-8b07-f972d6ce495b" type="measure" ulx="358" uly="1050" lrx="630" lry="1212"/>
+                <zone xml:id="zone_d80102db-a299-4822-b6ba-ceab25fbf878" type="measure" ulx="600" uly="1042" lrx="836" lry="1206"/>
+                <zone xml:id="zone_215e47b6-4efd-495f-ac2d-b7bdd13e2d2d" type="measure" ulx="804" uly="1032" lrx="1032" lry="1202"/>
+                <zone xml:id="zone_b3ae8179-ef47-4c8d-a863-6645e6d991a6" type="measure" ulx="1000" uly="1034" lrx="1232" lry="1200"/>
+                <zone xml:id="zone_4c1946af-1b03-48d7-8993-c6cf33313121" type="measure" ulx="1202" uly="1028" lrx="1364" lry="1198"/>
+                <zone xml:id="zone_a1457e78-119c-484f-9af9-2ec8d7896b8a" type="measure" ulx="1548" uly="1024" lrx="1700" lry="1188"/>
+                <zone xml:id="zone_0b7c98f7-7f59-44e1-b2e2-216b2c7b071f" type="measure" ulx="1660" uly="1024" lrx="1984" lry="1184"/>
+                <zone xml:id="zone_455f79dd-5d4f-4d11-9457-f098ee7daf29" type="measure" ulx="1948" uly="1022" lrx="2178" lry="1176"/>
+                <zone xml:id="zone_89ba533b-c5e0-4c5f-9980-f87af9d63675" type="measure" ulx="138" uly="1176" lrx="402" lry="1342"/>
+                <zone xml:id="zone_c3969ad1-812f-4aa8-a57e-a3e15da444f3" type="measure" ulx="368" uly="1174" lrx="524" lry="1338"/>
+                <zone xml:id="zone_59e31b91-4186-4d4e-9ff9-2986d46e5e27" type="measure" ulx="494" uly="1168" lrx="630" lry="1338"/>
+                <zone xml:id="zone_cb3a7a05-8096-4505-b6d8-39d5b9234d7d" type="measure" ulx="604" uly="1168" lrx="756" lry="1334"/>
+                <zone xml:id="zone_62f53240-352b-4b51-b8ea-260d77d54bf0" type="measure" ulx="718" uly="1164" lrx="876" lry="1332"/>
+                <zone xml:id="zone_87a71d05-2bb1-449f-b68d-483ec7b14535" type="measure" ulx="834" uly="1162" lrx="1180" lry="1326"/>
+                <zone xml:id="zone_c420d9bb-1a54-4eab-81c8-78bdf224f4b3" type="measure" ulx="1148" uly="1160" lrx="1436" lry="1322"/>
+                <zone xml:id="zone_1a424631-c16d-4787-809f-edbe5ddeb787" type="measure" ulx="1406" uly="1156" lrx="1782" lry="1316"/>
+                <zone xml:id="zone_1a5a8f8f-65bd-439f-a67c-2aed6d96d46a" type="measure" ulx="1754" uly="1150" lrx="1936" lry="1312"/>
+                <zone xml:id="zone_a27335dd-4048-4334-8d7c-84ff867f94ea" type="measure" ulx="1906" uly="1148" lrx="2074" lry="1314"/>
+                <zone xml:id="zone_0f881c99-5a13-4dd1-9ff5-68984b599dcc" type="measure" ulx="136" uly="1316" lrx="344" lry="1476"/>
+                <zone xml:id="zone_454629fa-3c1d-4f1c-9a23-0af36841799c" type="measure" ulx="308" uly="1312" lrx="592" lry="1472"/>
+                <zone xml:id="zone_4b66147d-b6f5-4c43-a323-eff94b252fa3" type="measure" ulx="552" uly="1304" lrx="792" lry="1462"/>
+                <zone xml:id="zone_49c1705a-ab4b-436b-8bc1-f2aacbe61b8d" type="measure" ulx="758" uly="1302" lrx="986" lry="1456"/>
+                <zone xml:id="zone_9a87b866-878a-44de-a788-6fa742d51034" type="measure" ulx="954" uly="1298" lrx="1134" lry="1454"/>
+                <zone xml:id="zone_ff0130d5-a98b-4949-a640-4c7d6e3693d5" type="measure" ulx="1108" uly="1294" lrx="1272" lry="1452"/>
+                <zone xml:id="zone_2bb83cba-99e3-43ad-a6b0-41e396037cf0" type="measure" ulx="1250" uly="1294" lrx="1382" lry="1448"/>
+                <zone xml:id="zone_9f3bab47-7096-4068-839a-843ede5b733a" type="measure" ulx="1356" uly="1294" lrx="1512" lry="1438"/>
+                <zone xml:id="zone_106cae86-b7d4-4c4b-982f-eb1bdcfff475" type="measure" ulx="1486" uly="1290" lrx="1840" lry="1438"/>
+                <zone xml:id="zone_75347c80-5a37-4a34-ab22-7a8f3cdcf474" type="measure" ulx="1790" uly="1282" lrx="2154" lry="1428"/>
+                <zone xml:id="zone_d52bbe43-9de9-44d9-8b71-1d17fcd9ba56" type="measure" ulx="136" uly="1446" lrx="390" lry="1604"/>
+                <zone xml:id="zone_7abd296f-055d-4f9f-ab14-b23201f31e29" type="measure" ulx="356" uly="1438" lrx="576" lry="1596"/>
+                <zone xml:id="zone_6b33aa74-c0db-48b6-98e3-3452b87849fc" type="measure" ulx="538" uly="1430" lrx="842" lry="1592"/>
+                <zone xml:id="zone_4fe256f8-5a75-49ce-ad0a-51ed15a4ed3c" type="measure" ulx="808" uly="1426" lrx="970" lry="1578"/>
+                <zone xml:id="zone_23aab662-bd41-4e31-9490-69a65f81399c" type="measure" ulx="942" uly="1426" lrx="1102" lry="1574"/>
+                <zone xml:id="zone_09756729-0ca5-48eb-acfd-54464d53ee36" type="measure" ulx="1076" uly="1426" lrx="1230" lry="1564"/>
+                <zone xml:id="zone_b4de0c3d-951e-453f-a480-e9d4c2d754b2" type="measure" ulx="1200" uly="1428" lrx="1342" lry="1562"/>
+                <zone xml:id="zone_8b824845-9140-4ce3-a4b7-da5440635f32" type="measure" ulx="1612" uly="1414" lrx="1856" lry="1564"/>
+                <zone xml:id="zone_07bfa391-bd05-4e39-a4d1-bc61fa6367b1" type="measure" ulx="1818" uly="1406" lrx="2038" lry="1568"/>
+                <zone xml:id="zone_cc4aeb2e-b2d7-4565-8693-006f0d87594e" type="measure" ulx="2002" uly="1404" lrx="2188" lry="1550"/>
+                <zone xml:id="zone_9ad3f64d-ee57-45b3-82c0-697a59b7db26" type="measure" ulx="136" uly="1572" lrx="406" lry="1716"/>
+                <zone xml:id="zone_e61ed55c-75e9-426b-9275-9702e647be07" type="measure" ulx="374" uly="1568" lrx="776" lry="1710"/>
+                <zone xml:id="zone_b89db474-c2b4-4fb8-ae89-ef408018a947" type="measure" ulx="746" uly="1554" lrx="1100" lry="1708"/>
+                <zone xml:id="zone_ed2cc36e-5e2a-417a-9b48-5ae81ca33adf" type="measure" ulx="1546" uly="1542" lrx="1794" lry="1686"/>
+                <zone xml:id="zone_cef06ce4-e8eb-4cdd-84a8-7bfe55088b6f" type="measure" ulx="1754" uly="1538" lrx="1998" lry="1684"/>
+                <zone xml:id="zone_125011cc-674e-46d0-8b63-62dfbd0bf18c" type="measure" ulx="1962" uly="1538" lrx="2192" lry="1682"/>
+                <zone xml:id="zone_a815aafd-da83-4d84-bdb8-d2f222b23822" type="measure" ulx="156" uly="1696" lrx="472" lry="1850"/>
+                <zone xml:id="zone_f77e98bd-5e3a-4a32-b43c-269e71af1139" type="measure" ulx="440" uly="1688" lrx="670" lry="1842"/>
+                <zone xml:id="zone_5e8ca582-22c4-4c04-92ea-08a74a1a7a36" type="measure" ulx="638" uly="1690" lrx="768" lry="1832"/>
+                <zone xml:id="zone_768e05b9-75ef-4610-bf18-57e41a1c4cd2" type="measure" ulx="1344" uly="1002" lrx="1476" lry="1204"/>
+                <zone xml:id="zone_5e76a9e2-aeeb-44a9-8d98-3422b376abaf" type="measure" ulx="1445" uly="1015" lrx="1577" lry="1194"/>
+                <zone xml:id="zone_09a9d56d-69ce-4bd8-8847-caa740f45fae" type="measure" ulx="1329" uly="1392" lrx="1647" lry="1536"/>
+                <zone xml:id="zone_28a263bb-d368-4383-8167-3ca8ae949b2e" type="measure" ulx="1069" uly="1553" lrx="1322" lry="1708"/>
+                <zone xml:id="zone_8b2f0415-d79e-4ad8-95b6-b37943f76009" type="measure" ulx="1334" uly="1527" lrx="1537" lry="1693"/>
+            </surface>
+            <surface xml:id="surface_1afbc5b8-e238-48fa-aae1-91eff37c35ef" n="10" ulx="0" uly="0" lrx="2480" lry="2004">
+                <graphic xml:id="graphic_30f152d9-f396-45a4-a5c9-d416ee49a6ea" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0010.jpg" type="facsimile" width="2480" height="2004"/>
+                <zone xml:id="zone_5c7aac06-45c2-45dd-8221-dc22fc51a0c4" type="measure" ulx="340" uly="258" lrx="658" lry="450"/>
+                <zone xml:id="zone_c18a7e0d-5486-469e-8d44-5e3c98412e01" type="measure" ulx="628" uly="258" lrx="864" lry="448"/>
+                <zone xml:id="zone_8f31e4b8-87d1-45fb-832f-20bcec5c5014" type="measure" ulx="834" uly="262" lrx="1094" lry="454"/>
+                <zone xml:id="zone_4d3e21eb-a28f-4b37-9f96-86aaac19f16e" type="measure" ulx="1062" uly="258" lrx="1370" lry="460"/>
+                <zone xml:id="zone_41592106-25f6-48d3-84db-76082f6a8465" type="measure" ulx="1326" uly="262" lrx="1584" lry="460"/>
+                <zone xml:id="zone_48c8c441-a901-4310-bb91-c22eee649121" type="measure" ulx="1554" uly="262" lrx="1680" lry="460"/>
+                <zone xml:id="zone_0c8d2910-cdf1-4e1d-bd61-fa0fc994ee15" type="measure" ulx="1652" uly="264" lrx="1996" lry="460"/>
+                <zone xml:id="zone_fd6b6aad-1a57-47de-af33-ca857e426cd4" type="measure" ulx="1964" uly="250" lrx="2374" lry="466"/>
+                <zone xml:id="zone_bdbd2346-6f27-42cf-a7b7-173342ae2459" type="measure" ulx="572" uly="414" lrx="842" lry="588"/>
+                <zone xml:id="zone_9fcda2e9-68f1-42db-bb3e-99bc1b1d8286" type="measure" ulx="818" uly="418" lrx="964" lry="584"/>
+                <zone xml:id="zone_a41b18b8-f467-4aec-8ed5-617cdf2b102e" type="measure" ulx="934" uly="416" lrx="1220" lry="582"/>
+                <zone xml:id="zone_5a493435-f129-42fc-adbb-7b970ef26097" type="measure" ulx="1190" uly="420" lrx="1576" lry="588"/>
+                <zone xml:id="zone_f5194839-06e1-423c-ac5f-3444970e010c" type="measure" ulx="1552" uly="420" lrx="1890" lry="600"/>
+                <zone xml:id="zone_694403b3-98e7-40a5-af7a-e9a7c8e58a85" type="measure" ulx="1862" uly="426" lrx="2122" lry="590"/>
+                <zone xml:id="zone_2c11af3c-701f-428d-94c7-856c1156f8c2" type="measure" ulx="2088" uly="428" lrx="2362" lry="588"/>
+                <zone xml:id="zone_bff23c6a-60b2-4a21-a8c0-d0acb1056b88" type="measure" ulx="330" uly="550" lrx="708" lry="720"/>
+                <zone xml:id="zone_bb867534-0346-41e5-9331-c453153efad1" type="measure" ulx="676" uly="544" lrx="954" lry="712"/>
+                <zone xml:id="zone_eae9dfe3-49f5-4dbf-b5d7-8d775bcbf665" type="measure" ulx="926" uly="546" lrx="1178" lry="714"/>
+                <zone xml:id="zone_daa1cc33-8e8f-4fe2-b3d7-820407eace8a" type="measure" ulx="1148" uly="548" lrx="1408" lry="714"/>
+                <zone xml:id="zone_2f3a5301-da48-4bd2-9598-dfd8a3de9f1c" type="measure" ulx="1376" uly="556" lrx="1734" lry="714"/>
+                <zone xml:id="zone_2bbccf83-178f-4dd8-b059-337f5ed7de23" type="measure" ulx="1710" uly="546" lrx="2042" lry="718"/>
+                <zone xml:id="zone_b23e5b48-1a57-4399-9a13-10a2b6ebbeb7" type="measure" ulx="2010" uly="550" lrx="2364" lry="714"/>
+                <zone xml:id="zone_c2f8bae2-241b-4843-a52f-b88b2d656e70" type="measure" ulx="328" uly="682" lrx="732" lry="846"/>
+                <zone xml:id="zone_e96cd0ab-e988-421a-98d4-bbc3d0cb5bbd" type="measure" ulx="700" uly="676" lrx="990" lry="842"/>
+                <zone xml:id="zone_8b0d6501-8019-41ae-a554-91d67871ba35" type="measure" ulx="956" uly="668" lrx="1260" lry="840"/>
+                <zone xml:id="zone_7e9201ec-c1c6-4b6b-b2c7-67535e8ce300" type="measure" ulx="1228" uly="674" lrx="1532" lry="846"/>
+                <zone xml:id="zone_75c7bd33-6759-4aa0-a6c5-2583222699d5" type="measure" ulx="1502" uly="678" lrx="1738" lry="842"/>
+                <zone xml:id="zone_79455526-8629-4a68-8bcd-8a1036425263" type="measure" ulx="1710" uly="676" lrx="1862" lry="844"/>
+                <zone xml:id="zone_dd50435a-57ce-482b-8d79-8d2c027f5bb9" type="measure" ulx="1828" uly="674" lrx="2146" lry="844"/>
+                <zone xml:id="zone_8c79571d-48a7-4eea-a714-d3425b71b5c3" type="measure" ulx="2104" uly="670" lrx="2372" lry="842"/>
+                <zone xml:id="zone_fc2f842c-32c6-4188-b45d-89729d882ad6" type="measure" ulx="560" uly="804" lrx="842" lry="968"/>
+                <zone xml:id="zone_09c4ec1a-c19e-4094-a54e-f7e4f3dde0fd" type="measure" ulx="810" uly="800" lrx="954" lry="970"/>
+                <zone xml:id="zone_732d6415-eca4-4324-ba32-e58502aa38ba" type="measure" ulx="924" uly="798" lrx="1218" lry="972"/>
+                <zone xml:id="zone_c2291a1c-1a80-45d2-aea4-b2b1568711cf" type="measure" ulx="1190" uly="802" lrx="1534" lry="976"/>
+                <zone xml:id="zone_4656f3dd-4ea5-44a7-b892-3266e75a62ae" type="measure" ulx="1506" uly="802" lrx="1784" lry="978"/>
+                <zone xml:id="zone_5584c240-8eda-493f-9567-c24c335b2945" type="measure" ulx="1750" uly="800" lrx="1982" lry="976"/>
+                <zone xml:id="zone_0876a4e9-0269-4aa8-8c3b-2d4782be2885" type="measure" ulx="1940" uly="804" lrx="2196" lry="972"/>
+                <zone xml:id="zone_2ce144af-a9fe-4fd6-91c0-f8cae2165518" type="measure" ulx="2160" uly="802" lrx="2370" lry="970"/>
+                <zone xml:id="zone_f7ac66ab-36b4-453a-b9ab-f9e3c83889ec" type="measure" ulx="512" uly="932" lrx="738" lry="1096"/>
+                <zone xml:id="zone_5f0bd033-8e46-446b-9556-ad0aa06c0240" type="measure" ulx="708" uly="928" lrx="916" lry="1088"/>
+                <zone xml:id="zone_6bd282ba-f1a6-40d4-a442-6fcb1a44b97e" type="measure" ulx="884" uly="930" lrx="1142" lry="1088"/>
+                <zone xml:id="zone_0887b753-af14-4be5-a0f2-561b02d7c8b8" type="measure" ulx="1112" uly="930" lrx="1394" lry="1090"/>
+                <zone xml:id="zone_be1e78ad-fef2-4184-bdb7-49c3232a7049" type="measure" ulx="1362" uly="934" lrx="1700" lry="1096"/>
+                <zone xml:id="zone_1eb64c58-5691-46b0-855a-fede8e1ef119" type="measure" ulx="1666" uly="930" lrx="1942" lry="1100"/>
+                <zone xml:id="zone_9fc62ca1-17a4-4914-a639-cc6bed83fbe0" type="measure" ulx="1906" uly="932" lrx="2252" lry="1090"/>
+                <zone xml:id="zone_69589880-155a-4636-8fec-3541ca83c58a" type="measure" ulx="290" uly="1056" lrx="648" lry="1220"/>
+                <zone xml:id="zone_da0cb45e-3bfc-4cb8-9c30-2b2114624ecb" type="measure" ulx="614" uly="1054" lrx="912" lry="1216"/>
+                <zone xml:id="zone_257eda7c-7b50-4ad9-bdb6-1664bd09a63d" type="measure" ulx="876" uly="1052" lrx="1184" lry="1220"/>
+                <zone xml:id="zone_856c8925-0462-45a6-831c-43b4af709b59" type="measure" ulx="1152" uly="1052" lrx="1420" lry="1224"/>
+                <zone xml:id="zone_24b50c68-42f1-471e-876e-d099c564ca62" type="measure" ulx="1384" uly="1058" lrx="1628" lry="1224"/>
+                <zone xml:id="zone_70e76500-6a2f-4a5c-8f6e-6282c5a0a290" type="measure" ulx="1592" uly="1054" lrx="1844" lry="1222"/>
+                <zone xml:id="zone_eabe8ece-f550-4eb1-9e91-0cb5cbe0d4a2" type="measure" ulx="1808" uly="1054" lrx="2058" lry="1220"/>
+                <zone xml:id="zone_954f93a6-331e-4972-b96a-c8169c54a7ec" type="measure" ulx="2020" uly="1046" lrx="2358" lry="1222"/>
+                <zone xml:id="zone_f216c315-9956-4e08-a6e3-266b2a794864" type="measure" ulx="296" uly="1184" lrx="634" lry="1344"/>
+                <zone xml:id="zone_26cf8115-0f34-4db6-822e-51de22fa52a1" type="measure" ulx="600" uly="1184" lrx="880" lry="1338"/>
+                <zone xml:id="zone_68433009-3dfa-4616-844f-78cec9e2bc24" type="measure" ulx="846" uly="1186" lrx="1094" lry="1340"/>
+                <zone xml:id="zone_c4c86fa1-9bf8-4b09-b5f2-80e5f90a74ff" type="measure" ulx="1060" uly="1184" lrx="1294" lry="1344"/>
+                <zone xml:id="zone_5545254c-cbe3-4d40-b75e-f114426cdf76" type="measure" ulx="1264" uly="1186" lrx="1534" lry="1350"/>
+                <zone xml:id="zone_dc6d2452-66c8-4ad8-aec3-97dc0bd5b3c5" type="measure" ulx="1498" uly="1184" lrx="1762" lry="1342"/>
+                <zone xml:id="zone_cacdbcf6-b0ac-4d53-8372-5b3c8e172ec1" type="measure" ulx="1728" uly="1182" lrx="2010" lry="1348"/>
+                <zone xml:id="zone_04c61b4e-fc93-420f-a86e-1fce1287b541" type="measure" ulx="1974" uly="1182" lrx="2186" lry="1354"/>
+                <zone xml:id="zone_78b03247-009f-43a6-967e-49fb63977d4a" type="measure" ulx="2152" uly="1172" lrx="2352" lry="1342"/>
+                <zone xml:id="zone_89d9d94c-3875-40e0-8b55-c39deff15fcf" type="measure" ulx="294" uly="1308" lrx="550" lry="1470"/>
+                <zone xml:id="zone_5e55a7c2-6b28-41ca-8516-237119ebd4bd" type="measure" ulx="506" uly="1308" lrx="708" lry="1462"/>
+                <zone xml:id="zone_71e2fb43-c984-4ca6-a7db-7717fbb94f0c" type="measure" ulx="668" uly="1304" lrx="938" lry="1466"/>
+                <zone xml:id="zone_050a41a3-c50e-4d8d-aed8-5f9937e2ecee" type="measure" ulx="892" uly="1312" lrx="1158" lry="1468"/>
+                <zone xml:id="zone_97bf18d0-aa7c-4f81-96ff-d0dbbfcef2df" type="measure" ulx="1110" uly="1314" lrx="1388" lry="1466"/>
+                <zone xml:id="zone_7198d24c-7e4b-4e29-a7f3-b584199872eb" type="measure" ulx="1346" uly="1320" lrx="1792" lry="1476"/>
+                <zone xml:id="zone_6f00a43c-2151-4511-8a83-1487dad5905e" type="measure" ulx="1738" uly="1318" lrx="2106" lry="1476"/>
+                <zone xml:id="zone_cb39de09-9a84-414b-a1e1-2ea9dfe435d2" type="measure" ulx="2060" uly="1306" lrx="2366" lry="1474"/>
+                <zone xml:id="zone_9cd8cae3-a32a-4a69-9611-0275fd8620df" type="measure" ulx="518" uly="1434" lrx="904" lry="1600"/>
+            </surface>
+            <surface xml:id="surface_cedf30ac-2dc7-4246-a633-c1b5a86858bd" n="11" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_f1712515-16f7-4a92-aee5-d9dc43592981" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0011.jpg" type="facsimile" width="2524" height="2004"/>
+            </surface>
+            <surface xml:id="surface_7e1c7730-b0d5-41b4-8dda-758b05c29869" n="12" ulx="0" uly="0" lrx="2480" lry="2004">
+                <graphic xml:id="graphic_a89a3fb5-d4f6-4f53-984e-f6c686318ccb" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0012.jpg" type="facsimile" width="2480" height="2004"/>
+            </surface>
+            <surface xml:id="surface_1b247970-6ec4-40dd-96ef-00a45079b4fb" n="13" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_fd49240c-b018-4cc8-b92f-04df71f84698" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0013.jpg" type="facsimile" width="2524" height="2004"/>
+            </surface>
+            <surface xml:id="surface_cff6be6c-ba18-41bf-a1f0-8852258dd06e" n="14" ulx="0" uly="0" lrx="2480" lry="2004">
+                <graphic xml:id="graphic_6d81719a-6637-46f7-b1dd-6abdaea787e2" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0014.jpg" type="facsimile" width="2480" height="2004"/>
+                <zone xml:id="zone_f63a73a4-d9dd-4210-9232-417e28aa554d" type="measure" ulx="352" uly="1004" lrx="1504" lry="1232"/>
+                <zone xml:id="zone_39e7be80-ca7b-43c6-9e71-46d5f14e15d8" type="measure" ulx="1468" uly="1012" lrx="1794" lry="1194"/>
+                <zone xml:id="zone_e7ce03fc-f414-4698-b206-9511411419bb" type="measure" ulx="1758" uly="1020" lrx="2000" lry="1196"/>
+                <zone xml:id="zone_3f96af55-d9a1-41b4-acc8-fd39a54fa35e" type="measure" ulx="1958" uly="1000" lrx="2384" lry="1192"/>
+                <zone xml:id="zone_08b507e0-4e1e-404c-86ef-1e372bb58a7f" type="measure" ulx="346" uly="1162" lrx="1006" lry="1328"/>
+                <zone xml:id="zone_14223f9b-75e2-4988-8335-2625d1e2e3ff" type="measure" ulx="972" uly="1160" lrx="1352" lry="1322"/>
+                <zone xml:id="zone_f2e2da8c-6ad0-42db-a5c0-33e9f01ada62" type="measure" ulx="1312" uly="1156" lrx="1790" lry="1324"/>
+                <zone xml:id="zone_34c49893-b715-44c2-95a7-03940379d10f" type="measure" ulx="1756" uly="1144" lrx="2352" lry="1324"/>
+                <zone xml:id="zone_dd8f264e-6662-4e93-882c-0a9d1442aed3" type="measure" ulx="338" uly="1288" lrx="926" lry="1458"/>
+                <zone xml:id="zone_fb36ba58-18f4-4f72-a053-13c31c4b3dd6" type="measure" ulx="890" uly="1288" lrx="1306" lry="1458"/>
+                <zone xml:id="zone_03c657d0-bdb3-4cf7-bc95-84368d6aa60a" type="measure" ulx="1280" uly="1294" lrx="1786" lry="1444"/>
+                <zone xml:id="zone_617fcc8b-aee8-494d-81d1-3e4f1e2cdc53" type="measure" ulx="1768" uly="1280" lrx="2352" lry="1440"/>
+                <zone xml:id="zone_3636263a-3e74-4a8f-ae8c-968c8a42fef3" type="measure" ulx="332" uly="1424" lrx="1028" lry="1596"/>
+                <zone xml:id="zone_bd9a412d-be30-4e0d-9846-f0439e666e94" type="measure" ulx="1002" uly="1420" lrx="1368" lry="1578"/>
+                <zone xml:id="zone_270584de-6130-428f-9a07-b073eacd6113" type="measure" ulx="1332" uly="1412" lrx="1812" lry="1582"/>
+                <zone xml:id="zone_438e0808-6991-4130-9019-ae36202b5616" type="measure" ulx="1780" uly="1404" lrx="2358" lry="1578"/>
+                <zone xml:id="zone_cb1aa918-7bf4-4632-b5b2-65fa50c8a98d" type="measure" ulx="338" uly="1556" lrx="1028" lry="1716"/>
+                <zone xml:id="zone_ddcf8134-ec2e-4d40-acc9-8478bcf144ce" type="measure" ulx="984" uly="1546" lrx="1554" lry="1716"/>
+                <zone xml:id="zone_3fe247da-1c88-46b7-a72f-cbea03b95a02" type="measure" ulx="1514" uly="1544" lrx="2046" lry="1710"/>
+                <zone xml:id="zone_0902dcb8-4f75-401e-9b6c-34ee2af26f22" type="measure" ulx="2004" uly="1534" lrx="2380" lry="1696"/>
+                <zone xml:id="zone_e2b02c1b-5d38-4f77-831b-ac88ca457137" type="measure" ulx="324" uly="1674" lrx="1008" lry="1864"/>
+                <zone xml:id="zone_52ed4959-c1b0-4355-9656-990464c72df5" type="measure" ulx="1546" uly="1668" lrx="2204" lry="1854"/>
+                <zone xml:id="zone_ad09f831-c19b-4530-adae-efc161a974b5" type="measure" ulx="975" uly="1657" lrx="1599" lry="1883"/>
+            </surface>
+            <surface xml:id="surface_888dcd0c-1cca-4f3b-a408-3a49e59529a4" n="15" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_a38f0aff-a0d7-4a05-b115-5b1b239ec6dc" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0015.jpg" type="facsimile" width="2524" height="2004"/>
+                <zone xml:id="zone_0deed400-2940-4a7a-926c-d1a4ebdfdefd" type="measure" ulx="100" uly="234" lrx="720" lry="442"/>
+                <zone xml:id="zone_727dca56-80a6-4356-8419-12dc4320b384" type="measure" ulx="692" uly="217" lrx="1220" lry="423"/>
+                <zone xml:id="zone_87e6d6c8-d225-47b0-8cbb-8e99a868517a" type="measure" ulx="1168" uly="200" lrx="1716" lry="404"/>
+                <zone xml:id="zone_dfeee688-1ce6-4d18-9983-a59d14747679" type="measure" ulx="1692" uly="202" lrx="2138" lry="400"/>
+                <zone xml:id="zone_233d8b5b-844d-48de-a2f3-965cfe1e3082" type="measure" ulx="98" uly="388" lrx="730" lry="562"/>
+                <zone xml:id="zone_f7a8d14d-1529-4922-80be-86f2e64c40c4" type="measure" ulx="695" uly="353" lrx="1082" lry="524"/>
+                <zone xml:id="zone_80930163-5e15-4ff3-9fb7-7cbccf6f5074" type="measure" ulx="1044" uly="366" lrx="1580" lry="540"/>
+                <zone xml:id="zone_bf95ab73-9be0-4e5b-9e32-31c1d08bcbc2" type="measure" ulx="1534" uly="362" lrx="2100" lry="530"/>
+                <zone xml:id="zone_78206ca1-9956-4963-94eb-bfea8cda6edc" type="measure" ulx="100" uly="516" lrx="714" lry="690"/>
+                <zone xml:id="zone_4b7da72c-7ac4-4cf4-a7d7-6980752d118d" type="measure" ulx="670" uly="504" lrx="1178" lry="680"/>
+                <zone xml:id="zone_5fd5da2f-f50e-4675-b58e-68c115b4165e" type="measure" ulx="1124" uly="492" lrx="1722" lry="672"/>
+                <zone xml:id="zone_4d7ad981-bc65-472e-a8e6-5bdd6b4e6b9a" type="measure" ulx="1680" uly="490" lrx="2110" lry="656"/>
+                <zone xml:id="zone_77b7380f-de89-4078-b5f6-4b05d276bf40" type="measure" ulx="108" uly="644" lrx="780" lry="820"/>
+                <zone xml:id="zone_c4b66c4c-c97e-444b-ae1f-1bd877d52d59" type="measure" ulx="744" uly="634" lrx="1286" lry="806"/>
+                <zone xml:id="zone_e854d118-96ae-430e-85ca-b73afb95f284" type="measure" ulx="1256" uly="616" lrx="1842" lry="792"/>
+                <zone xml:id="zone_ca419a43-830f-447d-953f-9e166e959336" type="measure" ulx="1814" uly="612" lrx="2102" lry="770"/>
+                <zone xml:id="zone_6b99d15e-71d4-47cb-a835-d09744e07b94" type="measure" ulx="116" uly="768" lrx="800" lry="946"/>
+                <zone xml:id="zone_76898796-4e3a-444d-99c0-6a6f387a8cfa" type="measure" ulx="762" uly="760" lrx="1320" lry="928"/>
+                <zone xml:id="zone_ce070218-69c2-4bc0-ae5f-18ec1b07adef" type="measure" ulx="1280" uly="746" lrx="1800" lry="914"/>
+                <zone xml:id="zone_073912a4-6f1e-4cb6-bd5e-da2d559a5223" type="measure" ulx="1754" uly="730" lrx="2100" lry="906"/>
+                <zone xml:id="zone_510b06ed-7af9-4240-a239-67d9f479fe26" type="measure" ulx="484" uly="898" lrx="792" lry="1066"/>
+                <zone xml:id="zone_a2c73647-b03c-4b5b-a5ff-9550fb59ac7f" type="measure" ulx="792" uly="878" lrx="1422" lry="1052"/>
+                <zone xml:id="zone_04382afb-374a-45e3-9916-d64d09676fd2" type="measure" ulx="1396" uly="864" lrx="2038" lry="1040"/>
+                <zone xml:id="zone_e4c5496c-3c37-432e-a97a-dda79575123c" type="measure" ulx="114" uly="1026" lrx="786" lry="1204"/>
+                <zone xml:id="zone_17883dd3-1121-4226-94dd-461f74015308" type="measure" ulx="746" uly="1010" lrx="1268" lry="1184"/>
+                <zone xml:id="zone_16c44cdd-ec83-4b9f-a3b3-d398f9918724" type="measure" ulx="1250" uly="990" lrx="1842" lry="1172"/>
+                <zone xml:id="zone_dd05db25-68be-47f4-afe1-1e6d131e9781" type="measure" ulx="118" uly="1152" lrx="784" lry="1324"/>
+                <zone xml:id="zone_ee1ada86-4ef5-49ac-a820-bc90f06d79e0" type="measure" ulx="740" uly="1142" lrx="1182" lry="1308"/>
+                <zone xml:id="zone_7c967ed6-2920-4cb3-8616-a9892268bf98" type="measure" ulx="120" uly="1276" lrx="822" lry="1482"/>
+                <zone xml:id="zone_271a7c99-ae63-4e0e-aef0-72ed2f093afb" type="measure" ulx="788" uly="1262" lrx="1396" lry="1450"/>
+                <zone xml:id="zone_4b09e3e4-c449-41ee-87e2-9da298fb8861" type="measure" ulx="1358" uly="1256" lrx="1746" lry="1434"/>
+                <zone xml:id="zone_7cb58a68-5684-4160-8cd7-20c29e9a42bf" type="measure" ulx="1720" uly="1248" lrx="2144" lry="1428"/>
+                <zone xml:id="zone_f8929522-bc3f-461e-90df-978415f24167" type="measure" ulx="1146" uly="1128" lrx="1700" lry="1295"/>
+                <zone xml:id="zone_6936518c-e09a-4747-a305-3ac9bead1534" type="measure" ulx="1660" uly="1135" lrx="2051" lry="1263"/>
+            </surface>
+            <surface xml:id="surface_2959271d-e106-4ef6-aa0f-aeab4cb70fb2" n="16" ulx="0" uly="0" lrx="2480" lry="2004">
+                <graphic xml:id="graphic_fecd4835-835d-4344-b3f7-159438e1194a" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0016.jpg" type="facsimile" width="2480" height="2004"/>
+            </surface>
+            <surface xml:id="surface_b28f4f64-d70a-4d2d-a0df-75729ba3cb22" n="17" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_e655d909-f48c-4cee-8cce-748740d9c7c3" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0017.jpg" type="facsimile" width="2524" height="2004"/>
+            </surface>
+            <surface xml:id="surface_00de8764-7a0f-4a93-a2d7-01ac7f065a17" n="18" ulx="0" uly="0" lrx="2451" lry="1936">
+                <graphic xml:id="graphic_75f7ff4d-ab37-4fc5-9937-4ffb0c492165" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0018.jpg" type="facsimile" width="2451" height="1936"/>
+            </surface>
+            <surface xml:id="surface_1ad54dee-7050-45d8-9434-b6269455ca26" n="19" ulx="0" uly="0" lrx="2493" lry="1976">
+                <graphic xml:id="graphic_72890e55-7f30-46f6-9e5b-7b6326ff4f18" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0019.jpg" type="facsimile" width="2493" height="1976"/>
+            </surface>
+            <surface xml:id="surface_9fa39815-5f0b-4f58-b87e-1a5d4de0d67c" n="20" ulx="0" uly="0" lrx="2470" lry="1981">
+                <graphic xml:id="graphic_ca03c5c8-b933-4deb-a890-3b59c8ad6c49" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0020.jpg" type="facsimile" width="2470" height="1981"/>
+            </surface>
+            <surface xml:id="surface_ae4aa741-c3dc-4bd2-a7ab-824c62419195" n="21" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_72388e5e-1f1f-4e56-9309-15bdb55ded0e" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0021.jpg" type="facsimile" width="2524" height="2004"/>
+            </surface>
+            <surface xml:id="surface_101972c5-abdf-446e-a97e-af26fcc4e3e8" n="22" ulx="0" uly="0" lrx="2488" lry="1971">
+                <graphic xml:id="graphic_a0965d79-7871-4a90-a723-7876744cd761" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0022.jpg" type="facsimile" width="2488" height="1971"/>
+            </surface>
+            <surface xml:id="surface_0fd22332-c145-46a4-a2f9-3c6fb515177d" n="23" ulx="0" uly="0" lrx="2524" lry="2004">
+                <graphic xml:id="graphic_ef96a3ea-9d0c-49e8-9314-2a87bd21e8d1" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0023.jpg" type="facsimile" width="2524" height="2004"/>
+            </surface>
+            <surface xml:id="surface_8e40eb49-fc74-4670-950f-9c19abb2d173" n="24" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_f34f2555-77a0-4e66-90fe-84f84b0060e1" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0024.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_31dfb584-0410-41b7-a0d2-eadde99afb29" n="25" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_f6629c1b-196a-458a-b0aa-3c9794d91085" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0025.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_474fe7f1-0a0d-4e40-9c84-7f85f8bdb788" n="26" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_3505cba6-1656-4bfa-b14d-8777bb27bd91" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0026.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_6ff7f391-9ec2-4665-8fc3-2fe5b942c974" n="27" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_a873faed-462c-45e9-ad96-fb122d5f0c29" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0027.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_cf9b76b9-762e-4bcf-9e5d-80c067f41b4c" n="28" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_e3582e99-9402-44d5-83b4-7d33458a7507" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0028.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_dbd69ad9-4256-462a-9f28-62c25c8467b5" n="29" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_5aee3c79-f35d-4238-af0f-d1ddc4b4b275" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0029.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_1e436b9b-1cef-4133-8fac-017a2f51e8f7" n="30" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_e4c35f5b-8d45-4f01-aff5-d5ccdbabd88f" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0030.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_9bf6d6fd-b3bc-4a5a-9299-90b66fe248cf" n="31" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_d6acf7c5-de9b-4bc4-9cfd-9fd12b032c4e" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0031.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_85a11cef-239f-4c0f-8afd-9bc4382cc933" n="32" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_a8f0f4ac-48c1-4c24-aa4e-dac75aa356e0" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0032.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_aed20f3e-9f1b-49d9-92d2-6fad6507f134" n="33" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_7054a2ef-ba27-4151-bbbc-f7429874d1d7" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0033.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_4544ce37-8e06-420e-a23c-69a44b39014f" n="34" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_e7fd5755-656c-487d-a4e9-4c17f34d487d" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0034.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_8ed8b78b-71ef-482c-b7c5-202bafecc058" n="35" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_83cedd2d-d6ae-4e7b-abfb-49495ff37108" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0035.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_ffc7de60-0bdc-4e4b-97a0-2a1b77d927fc" n="36" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_6c4be4be-7afa-44f1-9ef4-8e4f4a272247" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0036.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_5750d45e-59c6-4bfc-a43d-060f104e2265" n="37" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_71941089-a2e6-4285-b87b-5baef3ed413b" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0037.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_e2dbe9da-e602-44da-b226-ed4551709fcd" n="38" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_b36fc083-2157-40f1-a16f-62cfcab477c6" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0038.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_de261694-714b-48e9-bb46-a850e1e7b0fb" n="39" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_980a22e4-d843-482a-b625-3c006d24aef1" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0039.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_359f6529-f7c9-41b1-bc96-6d783b5e0d4e" n="40" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_e3e11ea2-48c0-4900-99e2-23bede126ed9" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0040.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+            <surface xml:id="surface_ee2b3843-c0ac-421a-ae3a-b528d6ed90e4" n="41" ulx="0" uly="0" lrx="2490" lry="2010">
+                <graphic xml:id="graphic_d93fe259-bd6a-4f81-951a-95e7b8d3d7b7" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0041.jpg" type="facsimile" width="2490" height="2010"/>
+            </surface>
+            <surface xml:id="surface_1475cdf2-6b5e-4121-846b-0d324200f68e" n="42" ulx="0" uly="0" lrx="2547" lry="2010">
+                <graphic xml:id="graphic_ff20c04a-147f-4a05-9810-06f326c23425" target="https://iiif.archive.org/image/iiif/3/adelson-e-salvini-parts-10-violino-2%2f10violino2_page-0042.jpg" type="facsimile" width="2547" height="2010"/>
+            </surface>
+        </facsimile>
+        <body>
+            <mdiv xml:id="page_fd4770c3-f6ef-4a64-bf15-d34a89f3b59e" n="1" label="No. 1: Introduzione">
+                <score>
+                    <scoreDef/>
+                    <section>
+                        <pb/>
+                        <measure n="1" label="1" xml:id="measure_e5f48939-40af-4a0d-a7f4-d18350b8a20b" facs="#zone_3767c5d5-7d11-49b5-b9ca-41709d6bb16b"/>
+                        <measure n="2" label="2" xml:id="measure_6319bb57-5537-4047-9018-dcc2f821a253" facs="#zone_f2a21775-f17d-4805-a6a0-ad912dafd85e"/>
+                        <measure n="3" label="3" xml:id="measure_f6042b38-3e27-4cbf-b022-a84863a39198" facs="#zone_db9c9652-39c2-4ed7-bdd3-710b10c38b70"/>
+                        <measure n="4" label="4" xml:id="measure_b9b45bfd-fdcc-4ea3-81d4-53a7d3861f22" facs="#zone_a47719e2-5f1f-4b29-876d-ae2a2649e1c7"/>
+                        <measure n="5" label="5" xml:id="measure_e9b98c13-33ae-4234-9b23-3a6b4f6d3b68" facs="#zone_87a19b28-426c-4d85-b57f-af3b6f7bc0a7"/>
+                        <measure n="6" label="6" xml:id="measure_88907180-ff77-4b9d-bbce-218c2ec23494" facs="#zone_5cfb027f-9663-4f8d-bf63-ae3cf484e048"/>
+                        <measure n="7" label="7" xml:id="measure_90359101-c8df-421d-ad13-ee67bb2068c1" facs="#zone_0ea01b3d-ec1f-4091-ab63-53eae759f7f8"/>
+                        <measure n="8" label="8" xml:id="measure_1f4284c3-49c6-4505-9180-b7baed110d23" facs="#zone_c916b965-b914-4a89-a535-e038f2fbbe74"/>
+                        <sb/>
+                        <measure n="9" label="9" xml:id="measure_20de6f4c-7b8d-484c-acaf-51b344b3482c" facs="#zone_3ec2904b-9b7b-4872-a0ea-203c42d6e5b8"/>
+                        <measure n="10" label="10" xml:id="measure_f58a24a0-46db-4c89-94f1-c860c86da78b" facs="#zone_b203f224-b2a4-478f-843a-eb4719a14611"/>
+                        <measure n="11" label="11" xml:id="measure_0a218fb7-fe45-44e5-88b4-5778dab8854e" facs="#zone_d2ff41d5-2792-475c-bcf5-4d7d4f252678"/>
+                        <sb/>
+                        <measure n="12" label="12" xml:id="measure_e18dc24e-4e5c-42c1-b94e-996e0007e424" facs="#zone_5dbf514b-5663-4c46-8c8a-5cc17a6e76b2"/>
+                        <measure n="13" label="13" xml:id="measure_c80e9cc0-365a-4d43-8e80-2a4448e80381" facs="#zone_8dbf85f3-7d72-4415-a214-e953684c9924"/>
+                        <measure n="14" label="14" xml:id="measure_c833ee06-66ae-4068-8602-6580e6384ea7" facs="#zone_4e8c5642-7951-4e3a-a347-3e9632b761aa"/>
+                        <measure n="15" label="15" xml:id="measure_cf4b80f5-1ebb-4d69-bf85-8ddafea48dda" facs="#zone_a023162c-aa68-4854-91a8-34ebff729c4b"/>
+                        <measure n="16" label="16" xml:id="measure_4989da55-845a-4ce3-bf41-3c777ba3cb93" facs="#zone_6119e757-502e-4fe5-8dae-b47cb33bed19"/>
+                        <measure n="17" label="17" xml:id="measure_d0dd821a-88d2-43a4-a55b-c75b5dc953af" facs="#zone_7c3d5e27-99a2-44b8-a9df-3ae93babfc15"/>
+                        <measure n="18" label="18" xml:id="measure_76220457-1eb3-4182-9270-73913ec09dca" facs="#zone_55bc2625-066f-4527-9d1d-caa228a656b1"/>
+                        <sb/>
+                        <measure n="19" label="19" xml:id="measure_38864480-b077-4cab-8eb8-590de886c33c" facs="#zone_02b388c2-906e-4992-90b5-68db7f852326"/>
+                        <measure n="20" label="20" xml:id="measure_35899517-9cb7-42e2-9ed2-10594d3acd24" facs="#zone_b78f009a-61f0-4310-8f24-a4c9f9ab1461"/>
+                        <measure n="21" label="21" xml:id="measure_b98febdd-798c-45d0-abb2-077355b286aa" facs="#zone_0b294076-5138-4615-89a5-34a6f6cd77ed"/>
+                        <measure n="22" label="22" xml:id="measure_be246a56-e430-4370-aa2f-30b81a5644dd" facs="#zone_ea346a35-87e8-4808-a497-d94f887a4a66"/>
+                        <measure n="23" label="23" xml:id="measure_f016e350-2e07-47c1-8259-6bda81eaae37" facs="#zone_0329d035-293e-4e00-93a0-a3aed3b2feeb"/>
+                        <measure n="24" label="24" xml:id="measure_209ecbd0-e4b4-493e-a28b-5f575485a53b" facs="#zone_c126afb7-0609-4a77-89d7-2c5c3c6794ea"/>
+                        <measure n="25" label="25" xml:id="measure_823b0fe4-49b1-4ce2-a660-2e5d0cfb73f5" facs="#zone_4594fb82-8281-46ca-9c7b-46207dd829b3"/>
+                        <sb/>
+                        <measure n="26" label="26" xml:id="measure_ea0fda32-aa82-4b21-bd0d-e04db1690b61" facs="#zone_eab59c50-7233-4430-a8ee-aa3d3f78ba23"/>
+                        <measure n="27" label="27" xml:id="measure_c067cc83-3299-465e-b783-80fa97fdeb94" facs="#zone_d333bf2b-8d01-495e-b409-1793108e1452"/>
+                        <measure n="28" label="28" xml:id="measure_6cf52d0a-65be-48d3-89f1-71ee23fb3e67" facs="#zone_e29bcdf8-10f4-4516-bcab-8641f7500730"/>
+                        <measure n="29" label="29" xml:id="measure_5dc12973-e0bd-4219-813a-0e9b68710d9e" facs="#zone_be2ab270-dfff-4766-9d84-195c01611531"/>
+                        <measure n="30" label="30" xml:id="measure_e363ee9a-73e6-46f6-b2f2-d33e4352f19f" facs="#zone_67567227-4477-4e52-b46d-9de59762a0b6"/>
+                        <measure n="31" label="31" xml:id="measure_63dc9072-b9fa-424c-8e61-87e3a0cbc27e" facs="#zone_86113e97-2bd0-4df3-884d-912ddff98266"/>
+                        <measure n="32" label="32" xml:id="measure_d8fb7ae8-3fcf-40d3-bcfa-270c8825df51" facs="#zone_df92e4df-657b-4425-864a-2111265c48b5"/>
+                        <sb/>
+                        <measure n="33" label="33" xml:id="measure_23ec27b0-b458-49a2-bc43-00d0bd0b9f68" facs="#zone_7490a88b-3884-44db-9c09-9a38949ee0e0"/>
+                        <measure n="34" label="34" xml:id="measure_bc5897ff-e522-413c-9ed4-53d223cc5930" facs="#zone_657266b0-9497-45e4-9eb2-184bd230c945"/>
+                        <measure n="35" label="35" xml:id="measure_8618e3b8-eaf6-4128-bc8b-6fe415a0f141" facs="#zone_bc65e437-2310-442a-8a74-29daf5cce683"/>
+                        <measure n="36" label="36" xml:id="measure_cc239fcc-dc29-4331-a161-998f6ec09718" facs="#zone_999a70fa-f172-49ff-80a2-b6c3f8a1d66a"/>
+                        <measure n="37" label="37" xml:id="measure_ad35f17f-68b7-462f-97f9-8a272f05e1e6" facs="#zone_36d4e44a-756a-4acc-9114-ea39bcb90be6"/>
+                        <measure n="38" label="38" xml:id="measure_d4ddf3c6-6ad0-4b61-85d4-c5187b0ef4d3" facs="#zone_f69835c1-a6b3-4e80-8472-ee433c3dd8e7"/>
+                        <measure n="39" label="39" xml:id="measure_71abc57c-bd5b-470e-9e34-ccfe2252face" facs="#zone_7cdfc952-5915-407b-b607-57fe1c694859"/>
+                        <sb/>
+                        <measure n="40" label="40" xml:id="measure_01988992-14a7-4cd4-bfbb-3739fda473fb" facs="#zone_cad2e8e4-22ba-4116-aade-79bd56df306c"/>
+                        <measure n="41" label="41" xml:id="measure_7b4ecebd-bbfb-412f-b689-654d28b8710c" facs="#zone_a819b0b0-21d6-455c-bcfe-8ba7bb4e60ef"/>
+                        <measure n="42" label="42" xml:id="measure_5d8b4465-2f57-4bb7-bbc5-e56c69b58806" facs="#zone_518115e8-353e-46a3-8a6d-012e682334ec"/>
+                        <measure n="43" label="43" xml:id="measure_74f6fe01-1e03-4b88-96a3-e5ff32fe7e7d" facs="#zone_7f0b6985-2cb2-41fd-bba3-9ed39d7f0aa9"/>
+                        <measure n="44" label="44" xml:id="measure_0b10491c-82da-438b-98c4-8c00c315b4eb" facs="#zone_dc0b21e0-a88f-4f62-9ca4-51a2852f171d"/>
+                        <sb/>
+                        <pb/>
+                        <measure n="45" label="45" xml:id="measure_c439d48c-ea0f-49fe-bfc9-1395a322570f" facs="#zone_81ac78ed-ff0b-420c-b99e-3504dadd8da5"/>
+                        <measure n="46" label="46" xml:id="measure_495bf4dd-c577-4e74-84a6-e8252a67efb8" facs="#zone_3fef6dd7-b392-4a5f-80bc-6c0c02d36332"/>
+                        <measure n="47" label="47" xml:id="measure_10fe923b-4079-4cbb-a6b0-f55efd47c1a3" facs="#zone_c31f3cdd-200d-430b-90a1-b087f5b6107c"/>
+                        <measure n="48" label="48" xml:id="measure_064cb420-13f3-4643-9aa1-a80cfc6fe053" facs="#zone_a0e8f9a5-65f0-452d-af7c-0435fc10ef0b"/>
+                        <measure n="49" label="49" xml:id="measure_fc86539c-9028-4835-908f-5d85f24e6337" facs="#zone_3338e7a7-dc91-4036-9e5a-77603830c60f"/>
+                        <measure n="50" label="50" xml:id="measure_86aeab99-2445-4194-b8b5-00a430c1a3c6" facs="#zone_46706a78-6f12-482c-a382-b034ee9c6933"/>
+                        <measure n="51" label="51" xml:id="measure_5a260848-9057-4481-955f-ac6fc1352e7a" facs="#zone_d128869e-1652-4b69-95ac-7cc688ca2980"/>
+                        <measure n="52" label="52" xml:id="measure_4530e2c0-bd3d-4cc1-9b50-c3f1e13340c7" facs="#zone_78f4b690-ec80-4f93-9400-aa21cbe363ce"/>
+                        <measure n="53" label="53" xml:id="measure_54f39605-72db-4768-b394-74d5da73c6c8" facs="#zone_343d497f-ab47-48c0-b4b2-9dc99c154199"/>
+                        <measure n="54" label="54" xml:id="measure_e628a6e2-457f-493c-a5a6-411b685f9921" facs="#zone_b84d8051-0281-41d8-b304-93f74f5b558d"/>
+                        <sb/>
+                        <measure n="55" label="55" xml:id="measure_8ebaf0a5-4be9-4af3-9004-cd9824316c31" facs="#zone_7180d9ef-9514-42e7-85f8-ec1f4f8d1f8c"/>
+                        <measure n="56" label="56" xml:id="measure_14edbd8d-89ba-405f-8ba4-714c4e8ed22e" facs="#zone_1bc01366-d585-4e36-a97d-27e9ecdd8169"/>
+                        <measure n="57" label="57" xml:id="measure_2e04f1b5-0502-431d-bd72-674d3113855f" facs="#zone_a9e1bcf6-e62f-4327-9794-01439580bac1"/>
+                        <measure n="58" label="58" xml:id="measure_b3258b0b-6b27-4c8a-a283-b8ced05e3000" facs="#zone_ccfc1b83-92a2-41a4-b265-6fa2080d3692"/>
+                        <measure n="59" label="59" xml:id="measure_aa7729c7-23e6-4182-8eec-2a052f874109" facs="#zone_54b76445-e776-4728-8676-3b619314f3a7"/>
+                        <measure n="60" label="60" xml:id="measure_d8afab71-f067-472d-b5c5-77e3d6ad4f6e" facs="#zone_4f22cb44-d1e8-49c8-8ec5-fce35f312f2d"/>
+                        <measure n="62" label="62" xml:id="measure_6d465016-ec6e-4b34-b5c8-943373848889" facs="#zone_b93da2df-0dba-4fe0-a50b-52816ca3dbcd"/>
+                        <measure n="63" label="63" xml:id="measure_4026fef2-e726-43d0-8e0f-cac5b74ee74d" facs="#zone_12b5140d-084e-4f8f-be26-909f6341e075"/>
+                        <sb/>
+                        <measure n="64" label="64" xml:id="measure_6dbf80a5-5d05-4cd4-9479-0c5bf237c134" facs="#zone_8343db19-8ce1-4858-b3fb-188c2be9fe7f"/>
+                        <measure n="65" label="65" xml:id="measure_bd6f2e20-e64a-4443-9d4e-973d934f6ae2" facs="#zone_71585923-8d15-4ac5-94ec-96d62e0212a0"/>
+                        <measure n="66" label="66" xml:id="measure_672cf59b-6b10-4138-8d78-ec95ca6deaf0" facs="#zone_d4946bf9-12d4-4868-8eb3-b0506abaa519"/>
+                        <measure n="67" label="67" xml:id="measure_83ff8791-89a6-4609-9354-58a13432d4e1" facs="#zone_7d480a5b-22d6-4e3b-babc-ad5a105d1a5f"/>
+                        <measure n="68" label="68" xml:id="measure_9882e2f2-6a69-46bc-bba9-1223519e90e8" facs="#zone_86ece21a-2f7a-425f-a379-abe3079e7046"/>
+                        <measure n="69" label="69" xml:id="measure_a7075b0e-d50b-4dac-a895-764dd4ee256b" facs="#zone_74afc5dd-cca2-4888-8ad4-35338a7346c6"/>
+                        <measure n="70" label="70" xml:id="measure_9084e8e2-88b4-4119-a0b8-37eeee3806ec" facs="#zone_7b57de7e-2713-435f-8f89-f354e61e7d5d"/>
+                        <measure n="71" label="71" xml:id="measure_6d206564-a5fb-4823-8551-1ee67627c156" facs="#zone_0ddf805a-d282-4f1f-9bbf-6f91f04ab011"/>
+                        <measure n="72" label="72" xml:id="measure_54321b08-d7fe-4437-b6f7-96f9d09cf4b0" facs="#zone_58584202-2667-42dd-9473-573741a76296"/>
+                        <sb/>
+                        <measure n="73" label="73" xml:id="measure_5c501f51-0daf-40f9-9831-e3e938b2dafc" facs="#zone_33e12047-0cf3-48f0-8b96-4b992c78721a"/>
+                        <measure n="74" label="74" xml:id="measure_4dcc8720-809a-4aa0-b277-0a4cbdf47a40" facs="#zone_0a24bf38-e691-4638-a3f2-e94741018196"/>
+                        <measure n="75" label="75" xml:id="measure_dcdb9143-0a65-4267-9cbc-292dda9fbfe4" facs="#zone_e7f80de3-c713-4c58-95b5-381f2519a1d9"/>
+                        <measure n="76" label="76" xml:id="measure_4bd741db-d495-45f3-8dd2-b229772d064c" facs="#zone_ff7cb203-e35c-41f1-b154-84d09e8b459e"/>
+                        <measure n="77" label="77" xml:id="measure_337cd7e9-4034-4626-ad48-9f668952cf3d" facs="#zone_08b8a434-0710-4c2a-824a-2ad7b52e030c"/>
+                        <measure n="78" label="78" xml:id="measure_dc0364a7-16a0-41eb-842e-c5aa61f4859e" facs="#zone_8f16d5a2-a0b2-4f53-8ee9-290e35a72309"/>
+                        <measure n="79" label="79" xml:id="measure_81d96db2-5ba0-404f-9ff7-bfd160872831" facs="#zone_7848c5ca-bdce-4736-87f8-5d13f6162674"/>
+                        <measure n="80" label="80" xml:id="measure_77d5ff90-54b6-474c-b839-b38c2875c044" facs="#zone_cce05641-a630-4ffb-beaf-6055b20d846a"/>
+                        <measure n="81" label="81" xml:id="measure_a5230229-1531-4db4-9d6f-8ed8be75ae46" facs="#zone_8318a19e-7daa-4c7e-9dd7-0ab12e838ac7"/>
+                        <measure n="82" label="82" xml:id="measure_efefb18b-207d-4710-a3ff-e7eaecc89b79" facs="#zone_486f007c-90db-4dde-a759-77f2aa7cceec"/>
+                        <measure n="83" label="83" xml:id="measure_0f88f401-4b45-49ac-a3ca-4662096caa9d" facs="#zone_a599a107-02b2-4090-99d6-d45e146b876c"/>
+                        <sb/>
+                        <measure n="84" label="84" xml:id="measure_dc71d86f-bf53-438a-8995-1eb485e6807f" facs="#zone_628fdabf-ad7c-478a-beac-dfd7369fdc04"/>
+                        <measure n="85" label="85" xml:id="measure_141f06ee-592a-45e9-9ff6-ae1a82857b82" facs="#zone_8e47456e-d500-478c-bc6c-d7eb0c68f587"/>
+                        <measure n="86" label="86" xml:id="measure_176f7c40-5df1-499e-aa52-cc52224b0c42" facs="#zone_b6ce0f7b-1c42-4178-b03f-26970533d4d4"/>
+                        <measure n="87" label="87" xml:id="measure_c6542afb-59d4-4c62-9cf9-9cd11cff6900" facs="#zone_22a1cb9f-3387-4806-94f9-bc89c5904479"/>
+                        <measure n="88" label="88" xml:id="measure_1cb5764b-dbb2-44d2-a542-620d591af137" facs="#zone_fdfc37a1-0ce4-45be-9506-e7a9782e44a5"/>
+                        <measure n="89" label="89" xml:id="measure_dc7a5277-4ac5-46dd-96bb-0ce9643d2609" facs="#zone_443d7e8c-c2eb-43e1-9d6d-dea292b47f35"/>
+                        <measure n="90" label="90" xml:id="measure_12fb88b1-b2cc-4669-9d39-2fa71dd567e1" facs="#zone_d0649f6c-016c-490e-8022-a9bd1ff86166"/>
+                        <measure n="91" label="91" xml:id="measure_f2dfb4fb-7b31-4ac3-969c-fe13c2695b1c" facs="#zone_350ba72d-3f30-4f21-9cc1-df907b826b43"/>
+                        <measure n="92" label="92" xml:id="measure_745ef054-3928-4b2f-8fa3-b024997f7782" facs="#zone_5feeae7e-360d-46b5-b737-7ce462246739"/>
+                        <measure n="93" label="93" xml:id="measure_84711cdb-7c84-49b1-8643-aa0976976ffc" facs="#zone_4c345ac5-d2e4-417d-8232-1b9c727f1517"/>
+                        <sb/>
+                        <measure n="94" label="94" xml:id="measure_e4eb0fb8-b7fd-4065-accb-656940a71cd5" facs="#zone_7f44ea79-3958-41db-a13e-891b22419e89"/>
+                        <measure n="95" label="95" xml:id="measure_d8c4a80d-26c0-4796-b1e4-681237a366e4" facs="#zone_3c9dbcb3-8195-42e3-8caa-95c975a40442"/>
+                        <measure n="96" label="96" xml:id="measure_9aaf02f3-2d14-41b2-86e7-d692bc9b80f0" facs="#zone_317f5725-1ee6-41d7-96b1-fbb82652b2ff"/>
+                        <measure n="97" label="97" xml:id="measure_f7d841af-6581-4542-9999-868df1323b64" facs="#zone_35afe191-9cb5-41fd-86f4-6a91b2e44a5c"/>
+                        <measure n="98" label="98" xml:id="measure_13370466-5dae-41f2-9463-639a88c0e18f" facs="#zone_ab41ef59-54b4-4708-a57b-ef1e61232751"/>
+                        <measure n="99" label="99" xml:id="measure_06ff92b9-dff9-494a-893a-ab0ec999dbfd" facs="#zone_626d58d5-88bd-486f-8362-37c7d283c7ad"/>
+                        <measure n="100" label="100" xml:id="measure_1f57486b-eb13-4929-bfdb-73006f81fac0" facs="#zone_5c91afee-3d70-4161-b71b-f8389451066a"/>
+                        <sb/>
+                        <measure n="101" label="101" xml:id="measure_46b2b249-8d5f-4bce-9ff5-5a94c995f173" facs="#zone_74669843-848f-40d3-b214-0f3753539e72"/>
+                        <measure n="102" label="102" xml:id="measure_b01dba90-1d3e-47db-9298-1aff77a4ce43" facs="#zone_79f4d8ed-156c-473f-abf3-6f096195215f"/>
+                        <measure n="103" label="103" xml:id="measure_d8af4c7d-02f8-439f-af3d-f5b8c270c5e4" facs="#zone_8c265a25-fa0f-4cb2-8fbd-7c7da9859396"/>
+                        <measure n="104" label="104" xml:id="measure_f394acf0-1d1d-4d0c-93b8-2824b1629792" facs="#zone_21487267-8d33-4031-94dc-673967986d6b"/>
+                        <measure n="105" label="105" xml:id="measure_ce23df08-2860-4783-97f7-a5c48b440dfc" facs="#zone_5bdbdb04-03e1-455f-a675-6ef9814b27d2"/>
+                        <sb/>
+                        <measure n="106" label="106" xml:id="measure_382a50ff-a9ea-4cfc-9f90-6e5759855a93" facs="#zone_f7978225-f84b-4dca-8107-0f9d7206fae3"/>
+                        <measure n="107" label="107" xml:id="measure_1ea7ee93-b255-43e7-b060-031e7965274a" facs="#zone_9fc94f4f-4227-461b-b7f7-098ed7593061"/>
+                        <measure n="108" label="108" xml:id="measure_72b7a856-e67f-4c9d-9b0c-797352af82e0" facs="#zone_fb9acd47-7ce1-4c34-a89b-17f1becea681"/>
+                        <measure n="109" label="109" xml:id="measure_58e780d2-fd03-4fa8-8349-8bedc93bd349" facs="#zone_47fb79e2-8cf1-4e60-aba2-e070fe99f4ca"/>
+                        <measure n="110" label="110" xml:id="measure_578416bb-3996-4926-9738-048e709fc5eb" facs="#zone_d99c5299-b564-4712-ac87-6b0d63648655"/>
+                        <sb/>
+                        <measure n="111" label="111" xml:id="measure_5daa84c5-7240-4f7d-971c-f0db187ef0dc" facs="#zone_f435b791-4690-44ff-bd25-03c55c9e0ef6"/>
+                        <measure n="112" label="112" xml:id="measure_0aa79ccf-d462-4634-a81e-df43acb23b01" facs="#zone_14790b2c-cedd-4adb-bc04-e72eb6a43ff7"/>
+                        <measure n="113" label="113" xml:id="measure_3779de53-cf41-43b9-8178-baab7a76e8c6" facs="#zone_5184e390-450f-4515-a9e4-9e85df7e08ff"/>
+                        <measure n="114" label="114" xml:id="measure_7297ff9c-1b71-48b1-8410-9227d3080ad2" facs="#zone_ecfc770c-6c2b-44f4-b743-b746579914d3"/>
+                        <measure n="115" label="115" xml:id="measure_a834334c-dcc5-4e97-b94c-f03bbde33a07" facs="#zone_7e5ba334-1b53-4213-afdd-747125e46d99"/>
+                        <measure n="116" label="116" xml:id="measure_dd2e151f-7756-418c-8015-13b511859a7d" facs="#zone_1d3fbd0d-37d3-4b76-a86b-4d3a86c8e63c"/>
+                        <measure n="117" label="117" xml:id="measure_ad5d82aa-9a81-4262-b9df-b8b42acc1cc6" facs="#zone_247c137a-0de8-4e31-9f7f-6adb81e5b68a"/>
+                        <measure n="118" label="118" xml:id="measure_89b36f02-788a-437b-a2ec-b153e3dbeed8" facs="#zone_43a9aa57-1e52-431a-9994-876bf54dfcbb"/>
+                        <measure n="119" label="119" xml:id="measure_d2973c2f-ba3c-4ca3-91ae-4c6906161b88" facs="#zone_10fb0232-3a85-4fc8-89ee-1e4ae7a6c013"/>
+                        <measure n="120" label="120" xml:id="measure_eb4928a1-622c-4452-a1e0-da232842d610" facs="#zone_dac180f1-3de1-4022-8e2a-ecc23a87ddb9"/>
+                        <measure n="121" label="121" xml:id="measure_4f81dece-29fb-4017-9718-7a2bfbbcd766" facs="#zone_776808da-5a7d-4f18-a3aa-713ff5562d9b"/>
+                        <measure n="122" label="122" xml:id="measure_f5ef62d1-5957-487a-a5e1-db13a4fbee1b" facs="#zone_b40a6d68-9986-4e85-8d3d-1e650b531010"/>
+                        <sb/>
+                        <measure n="123" label="123" xml:id="measure_6c0a68a8-13f7-44ba-9a15-0c4e784e7647" facs="#zone_a3fa5de8-b54e-4c22-b930-e626c757eb3d"/>
+                        <measure n="124" label="124" xml:id="measure_3cab9a87-3bcf-4e7d-b782-455381b5061e" facs="#zone_1a72d155-96c0-4378-83db-d5d89fe65ab0"/>
+                        <measure n="125" label="125" xml:id="measure_33820f95-5be7-4af5-9efb-8e2300d4167e" facs="#zone_b4e39ffa-39c7-4b39-a3cb-cbc8635db61d"/>
+                        <measure n="126" label="126" xml:id="measure_fcbf389d-7c10-424e-9718-761080da2de3" facs="#zone_7e57d127-de52-439a-bde4-0758ffeb3a24"/>
+                        <measure n="127" label="127" xml:id="measure_a703a9af-a622-416b-ab2c-2d7b87c7083c" facs="#zone_b7da02e0-8217-4f6b-a5d6-2fe6a29b54b5"/>
+                        <sb/>
+                        <measure n="128" label="128" xml:id="measure_bc32df73-e1fb-41c1-a5f8-00ef6f4b1fde" facs="#zone_c986c705-1742-4d45-a3a6-6d9ee96f9fac"/>
+                        <measure n="129" label="129" xml:id="measure_57ec23c9-7d18-43c9-9cdf-523ff9877c13" facs="#zone_6fe9a20e-d031-4504-9c94-e17a2a6531fd"/>
+                        <measure n="130" label="130" xml:id="measure_2e1f92b9-f280-4846-93df-48a48ddf5920" facs="#zone_b82cd72a-86c1-4964-a6f4-0f856e18fcc9"/>
+                        <measure n="131" label="131" xml:id="measure_3ee53258-8302-408c-9c5a-c83a1ab2aedc" facs="#zone_10998d99-d4f3-4dc5-adcf-63286ef99e64"/>
+                        <measure n="132" label="132" xml:id="measure_0181bcee-25a4-4f8e-9213-c4fcc31e5ac1" facs="#zone_6abee08b-cff5-4dbb-8482-16aa61d92b6b"/>
+                        <sb/>
+                        <measure n="133" label="133" xml:id="measure_a8a87e9e-1009-4bdd-b254-ddd8db2627d4" facs="#zone_05510f94-6832-44e3-bec7-14cef6444662"/>
+                        <measure n="134" label="134" xml:id="measure_e5aa16ca-6733-4ed5-8644-fab1f65787ed" facs="#zone_797ffbc8-f133-48a1-9995-64d33f9618db"/>
+                        <measure n="135" label="135" xml:id="measure_cf4775e3-f1ff-44b8-b614-fbb160fb496e" facs="#zone_a9c375e7-d228-44e5-ba0a-fa83cf17ed5d"/>
+                        <measure n="136" label="136" xml:id="measure_5ed3cada-6f87-4432-b988-f3d91fc5f9ab" facs="#zone_7b0eb4ad-f518-481b-9ef0-a622019de772"/>
+                        <measure n="137" label="137" xml:id="measure_aaee78c5-4a81-4de2-ac3a-4a27cfe7043c" facs="#zone_93bd795d-6a9d-4b4d-8bd6-2457540c6f54"/>
+                        <sb/>
+                        <pb/>
+                        <measure n="138" label="138" xml:id="measure_e30aebce-e1cd-4c73-a627-c43846072d3c" facs="#zone_9ed8020a-8e9e-4393-b2ec-2b996434a6da"/>
+                        <measure n="139" label="139" xml:id="measure_88cf13b6-6832-4cc9-bc1c-47ca70303ae8" facs="#zone_83b471f7-4242-4808-a790-b5c0034e1f58"/>
+                        <measure n="140" label="140" xml:id="measure_c55ee475-7480-461c-8104-934bb284bf5b" facs="#zone_9dcd5d09-f8f3-46cb-9250-64a989812eba"/>
+                        <measure n="141" label="141" xml:id="measure_60052cb4-1189-4cf8-8681-eaa1203d21a9" facs="#zone_1a38e711-9d1d-4841-9137-4ed8206171a2"/>
+                        <measure n="142" label="142" xml:id="measure_e6d0e4b8-8db1-4ace-841f-c6dd9e2effef" facs="#zone_123bbc06-61a9-44c8-9759-1a08f55858a5"/>
+                        <measure n="143" label="143" xml:id="measure_d08a8d75-9ca1-42be-9033-c3d8af01ffaa" facs="#zone_ff82f84c-25fd-48af-b900-867011d7d2ea"/>
+                        <measure n="144" label="144" xml:id="measure_f79cbfd0-2f91-416c-ab16-198e6b627abf" facs="#zone_553f07ec-604b-41d5-bf55-bbaa21ddf8e0"/>
+                        <measure n="145" label="145" xml:id="measure_932280a8-5ec4-4248-b226-15eba0269646" facs="#zone_da5576cc-346d-462f-850e-aed8eb2dd956"/>
+                        <measure n="146" label="146" xml:id="measure_6423b069-28d2-4d1a-8301-bbc0de27ad1d" facs="#zone_20c54da3-7311-4767-8e1d-85ac15a10c9d"/>
+                        <measure n="147" label="147" xml:id="measure_df893db7-19b9-4225-bec1-79843ba298ad" facs="#zone_efc9a842-5e53-4a5f-b2b6-bfba0506dda7"/>
+                        <measure n="148" label="148" xml:id="measure_565fdc62-aa33-4d78-97ec-5299f28b0327" facs="#zone_1fcb7ce1-1f4e-4d54-8870-4fc3e66286a6"/>
+                        <measure n="149" label="149" xml:id="measure_50e36c3a-7e7a-431c-afeb-89cd435529f6" facs="#zone_ec9ba957-e955-4d09-81ce-fcc24a98847d"/>
+                        <measure n="150" label="150" xml:id="measure_f7ab7fd8-77d5-42d5-9b96-49956e687245" facs="#zone_25ed4934-cc83-480a-860b-c920e735379e"/>
+                        <measure n="151" label="151" xml:id="measure_e15eba7a-cf29-4c56-9177-dc6c7efa243c" facs="#zone_d884ccfb-4b1a-4908-9d12-3d4e8c489a2f"/>
+                        <sb/>
+                        <measure n="152" label="152" xml:id="measure_299d43bb-c4a4-4515-ab0a-d996d5d5d827" facs="#zone_d2320dff-e1b5-4528-9bf3-ee3a003a1c76"/>
+                        <measure n="153" label="153" xml:id="measure_88208c6c-342c-4d20-9a9e-bdc378ced682" facs="#zone_edd09ae4-3be3-4ced-91e1-35d0cfa78bbb"/>
+                        <measure n="154" label="154" xml:id="measure_b6ece5f2-6097-4a4e-9602-10d991428f97" facs="#zone_55ff3467-a89d-4bd5-b259-fa14b3393344"/>
+                        <measure n="155" label="155" xml:id="measure_288e4b05-ced9-4912-ad4a-0f2115e58d9a" facs="#zone_0e581176-82d4-49e8-aee2-9957e9801ade"/>
+                        <measure n="156" label="156" xml:id="measure_4ef9bb36-ed1a-40d1-aee6-91663a21070a" facs="#zone_57d6b9f4-0a36-4839-b342-e7e9e5338c2f"/>
+                        <measure n="157" label="157" xml:id="measure_827da328-8471-471d-819d-899feae7c5ab" facs="#zone_2e4bb142-e0c1-4b6d-91f9-6743285a60e9"/>
+                        <measure n="158" label="158" xml:id="measure_87287f58-8b45-435e-9502-c8b85568cba6" facs="#zone_48b93c12-f7f1-4c68-9839-9fb7dd5abc8e"/>
+                        <measure n="159" label="159" xml:id="measure_3454d149-7f71-454f-8540-f384d21cad67" facs="#zone_d9b5cb17-0ef9-44c0-b20a-cde0b89af7e0"/>
+                        <measure n="160" label="160" xml:id="measure_d03f3418-0141-4c5c-9cf8-3cc91661caa3" facs="#zone_cd6eab82-74dd-40fc-b5f7-fd36e13c7b90"/>
+                        <measure n="161" label="161" xml:id="measure_105e9902-2a35-4cc0-a0bf-2daad421c4b1" facs="#zone_1404cbf6-fb08-4c9d-98fa-43d5516c3532"/>
+                        <measure n="162" label="162" xml:id="measure_875e03ba-2377-4abd-b4ac-9ff9f38dde53" facs="#zone_2bf1e2e0-aab9-46c3-9db3-3c75a63da2ed"/>
+                        <sb/>
+                        <measure n="163" label="163" xml:id="measure_86b27da7-c2b4-4b0b-95b5-a8b492361020" facs="#zone_f2e0ecfb-39a9-4478-9aab-aa3b7d7326e8"/>
+                        <measure n="164" label="164" xml:id="measure_4c0a7a4d-77ea-4f5e-8840-5b6aa1a7a6c4" facs="#zone_c4ede149-39dc-4941-a1dc-8fa329a0bcda"/>
+                        <measure n="165" label="165" xml:id="measure_d17c38cb-90c6-4f93-8bae-6304f3529f65" facs="#zone_456a906d-5543-45f0-a972-41849f8fca64"/>
+                        <measure n="166" label="166" xml:id="measure_2ac85526-1223-4c9e-a0aa-e065c9da6cd2" facs="#zone_f19b11f6-f625-428d-b4aa-1b7d89f7a926"/>
+                        <measure n="167" label="167" xml:id="measure_04eb6cc8-9a02-4059-8c53-8a5e3f6b6591" facs="#zone_a449de87-72a7-41ba-85c3-5944618d1dcb"/>
+                        <measure n="168" label="168" xml:id="measure_de27f670-a136-469e-9e2c-7fa8779ef38c" facs="#zone_27d09c01-0243-42c4-aa63-cf9f412a4fcf"/>
+                        <sb/>
+                        <pb/>
+                    </section>
+                </score>
+            </mdiv>
+            <mdiv xml:id="page_09de41a4-b2cb-4b53-8e27-f6166103e09b" n="3" label="No. 3: Cavatina di Bonifacio">
+                <score>
+                    <scoreDef/>
+                    <section>
+                        <pb/>
+                        <measure n="1" label="1" xml:id="measure_a9f2c38f-da10-4ae5-8c04-f4df706f5e7f" facs="#zone_daca7c12-711d-43cd-b1cc-a983e10897c5"/>
+                        <measure n="2" label="2" xml:id="measure_fefee97d-02a0-4f36-b03c-6b6dedc1edd1" facs="#zone_5bebd25a-f039-4924-9f92-b845ca11ffe4"/>
+                        <measure n="3" label="3" xml:id="measure_51e9affa-d4d8-4e18-9d5d-24d0447eb78c" facs="#zone_0dd350a6-cabc-494f-9e4a-e069d274f917"/>
+                        <measure n="4" label="4" xml:id="measure_f72793bc-00ff-4eb3-96a2-b03fc123e0ab" facs="#zone_7dc2f3ea-d1bd-4051-b99f-b7ece069529e"/>
+                        <measure n="5" label="5" xml:id="measure_8b146133-479d-459f-ad75-7d033d2c854b" facs="#zone_ae4ad784-b8d8-4322-b8b8-9a01e928461d"/>
+                        <measure n="6" label="6" xml:id="measure_9b9832ec-8fd4-4808-beb9-7e216578f5b3" facs="#zone_d86ff909-38a4-4dc1-bb6d-64addf0a24e5"/>
+                        <measure n="7" label="7" xml:id="measure_d4c18532-0a1f-46b2-ad35-ea188b105a15" facs="#zone_12b9c065-d334-43d2-a94b-428af970f5b3"/>
+                        <measure n="8" label="8" xml:id="measure_148a840e-95e1-48a2-bd87-89df6fcd77a0" facs="#zone_7e7098c5-7cbd-40ae-a9c1-1026e14fca23"/>
+                        <measure n="9" label="9" xml:id="measure_f9bca48d-884f-4884-81a4-3be845da9e13" facs="#zone_51b78e04-8572-49fc-980e-dc58f6247120"/>
+                        <sb/>
+                        <measure n="10" label="10" xml:id="measure_9e86aeb3-dc20-4079-9543-0b30175988e6" facs="#zone_a65bb058-b85d-41f3-8139-b0cfcd252fb5"/>
+                        <measure n="11" label="11" xml:id="measure_b16f530e-5a9f-41d3-a446-54ffbc56170d" facs="#zone_0614b365-66d2-47bb-99ea-fb1e84dd197a"/>
+                        <measure n="12" label="12" xml:id="measure_bd65127e-3ca8-47e5-adc2-a9288a6a167c" facs="#zone_dacac397-669e-4cda-b57e-0c39a66bf6d1"/>
+                        <measure n="13" label="13" xml:id="measure_0509f289-2a45-406a-ac68-869bd902375a" facs="#zone_26448973-d8da-4815-88fb-ab485320eda3"/>
+                        <measure n="14" label="14" xml:id="measure_490724bc-6119-4d82-a02e-bf9ebf68d437" facs="#zone_45916cd8-cfa9-4127-8350-425c3d09b923"/>
+                        <measure n="15" label="15" xml:id="measure_9ba37c20-d769-4878-86a9-a0b647a70090" facs="#zone_7d90c7ab-14af-4e41-b04a-c3d14485fb25"/>
+                        <measure n="16" label="16" xml:id="measure_7de3ea17-e56b-4450-9c91-3f1dd1222b7d" facs="#zone_c440955a-3998-4773-936a-a3361590231a"/>
+                        <measure n="17" label="17" xml:id="measure_55cf775f-f3dd-4036-99d9-01a3d70d3528" facs="#zone_1f30acf7-ecba-4ace-be08-17cc3de3d77f"/>
+                        <measure n="18" label="18" xml:id="measure_a2651cb2-05b9-4a9a-9f65-66ade3b2ada0" facs="#zone_ab61512f-a5af-427e-a759-140b571f83fe"/>
+                        <sb/>
+                        <measure n="19" label="19" xml:id="measure_dd862757-777a-43ed-8d6d-99f5b0e2a7ec" facs="#zone_ec07b0e6-6be0-4c29-8a2a-be0a7796fc4c"/>
+                        <measure n="20" label="20" xml:id="measure_f68dcbe7-e144-46ca-ac67-df4ab0aef2a3" facs="#zone_b5ff7ff1-d0b7-4efc-9486-eeb304220610"/>
+                        <measure n="21" label="21" xml:id="measure_1eca405c-6cd3-4cf5-9f82-c594d2110fc6" facs="#zone_ba1910d7-ba81-44e9-b1c6-697029da1bf2"/>
+                        <measure n="22" label="22" xml:id="measure_af95cc10-b5d3-4ffd-a987-9457e091fbe0" facs="#zone_0459b972-9b42-499f-9d99-0e9bbfc615e2"/>
+                        <measure n="23" label="23" xml:id="measure_dafcfead-4065-4be9-b35f-085c3576eccd" facs="#zone_55a0761a-9a61-4b0d-9e76-f2fd67638f4e"/>
+                        <measure n="24" label="24" xml:id="measure_9c95b9b9-fe15-4519-b78c-4e19dd819c59" facs="#zone_ae3e4d7a-ff86-4001-9093-4310cbb383aa"/>
+                        <measure n="25" label="25" xml:id="measure_9c84d5e5-e59b-4357-b11c-4c2679608de9" facs="#zone_2e4100a0-06ca-41e2-9719-27c1c303a104"/>
+                        <measure n="26" label="26" xml:id="measure_f8a85623-de40-42e5-b2a4-c452a88e8cb5" facs="#zone_b708e040-6a4e-40f5-94d6-634e7276ca39"/>
+                        <measure n="27" label="27" xml:id="measure_97af5f36-b0c8-4d2c-a6cb-3f9284a8e4fe" facs="#zone_df8fdb89-67d9-4a36-a7f7-581e1fc634ba"/>
+                        <sb/>
+                        <measure n="28" label="28" xml:id="measure_b19a4269-e2c2-4371-84bf-91cb34547053" facs="#zone_d1f6e5dc-5221-4e7a-8b07-f972d6ce495b"/>
+                        <measure n="29" label="29" xml:id="measure_ebc2b6a5-e533-41f7-94ed-499baf6da744" facs="#zone_d80102db-a299-4822-b6ba-ceab25fbf878"/>
+                        <measure n="30" label="30" xml:id="measure_ee59c9eb-8f6f-48b5-b16c-098a3c4b211d" facs="#zone_215e47b6-4efd-495f-ac2d-b7bdd13e2d2d"/>
+                        <measure n="31" label="31" xml:id="measure_948b7d41-1d77-46e8-baba-b5865f78b7a9" facs="#zone_b3ae8179-ef47-4c8d-a863-6645e6d991a6"/>
+                        <measure n="32" label="32" xml:id="measure_5221a52f-51d3-44ba-ad2a-030ed834da0c" facs="#zone_4c1946af-1b03-48d7-8993-c6cf33313121"/>
+                        <measure n="33" label="33" xml:id="measure_678d205f-7c43-46e5-a898-13247b2a52f0" facs="#zone_768e05b9-75ef-4610-bf18-57e41a1c4cd2"/>
+                        <measure n="34" label="34" xml:id="measure_3d833ede-337c-4326-900c-41584d65bb3e" facs="#zone_5e76a9e2-aeeb-44a9-8d98-3422b376abaf"/>
+                        <measure n="35" label="35" xml:id="measure_610ae56a-50fc-4576-9d21-a872585f3fee" facs="#zone_a1457e78-119c-484f-9af9-2ec8d7896b8a"/>
+                        <measure n="36" label="36" xml:id="measure_62f4f8a9-2c3f-457c-b43e-5aa35f04e36f" facs="#zone_0b7c98f7-7f59-44e1-b2e2-216b2c7b071f"/>
+                        <measure n="37" label="37" xml:id="measure_c993e33d-0e45-441e-82bb-d1a8fb27a138" facs="#zone_455f79dd-5d4f-4d11-9457-f098ee7daf29"/>
+                        <sb/>
+                        <measure n="38" label="38" xml:id="measure_5f107b63-5ad8-4e5f-8278-c9e7d9cc93a7" facs="#zone_89ba533b-c5e0-4c5f-9980-f87af9d63675"/>
+                        <measure n="39" label="39" xml:id="measure_a1202968-8051-46bb-86b7-665f55a55ce1" facs="#zone_c3969ad1-812f-4aa8-a57e-a3e15da444f3"/>
+                        <measure n="40" label="40" xml:id="measure_039d176b-9276-4b93-9f37-ff7f25b44abf" facs="#zone_59e31b91-4186-4d4e-9ff9-2986d46e5e27"/>
+                        <measure n="41" label="41" xml:id="measure_dbafb503-8efb-4ff4-9257-ef3bd3d3d8f7" facs="#zone_cb3a7a05-8096-4505-b6d8-39d5b9234d7d"/>
+                        <measure n="42" label="42" xml:id="measure_11e249b1-a044-417e-9a7b-51c320fa89f5" facs="#zone_62f53240-352b-4b51-b8ea-260d77d54bf0"/>
+                        <measure n="43" label="43" xml:id="measure_d9887fdb-997c-4b28-b2d1-4c8aa976e75e" facs="#zone_87a71d05-2bb1-449f-b68d-483ec7b14535"/>
+                        <measure n="44" label="44" xml:id="measure_a82ea647-4e1d-4ac4-be6e-331b96fa1220" facs="#zone_c420d9bb-1a54-4eab-81c8-78bdf224f4b3"/>
+                        <measure n="45" label="45" xml:id="measure_5b65c37b-86ca-4acc-aee6-279a55ef8301" facs="#zone_1a424631-c16d-4787-809f-edbe5ddeb787"/>
+                        <measure n="46" label="46" xml:id="measure_3beecb35-ee61-4624-ada3-6faedc5ebc52" facs="#zone_1a5a8f8f-65bd-439f-a67c-2aed6d96d46a"/>
+                        <measure n="47" label="47" xml:id="measure_3a509afa-e4cb-492a-8ddf-48b4cc61faff" facs="#zone_a27335dd-4048-4334-8d7c-84ff867f94ea"/>
+                        <sb/>
+                        <measure n="48" label="48" xml:id="measure_917ab9fc-d9a8-4a68-9666-f67364392b3e" facs="#zone_0f881c99-5a13-4dd1-9ff5-68984b599dcc"/>
+                        <measure n="49" label="49" xml:id="measure_d68d694b-e696-4992-8bd0-7d16de0d648a" facs="#zone_454629fa-3c1d-4f1c-9a23-0af36841799c"/>
+                        <measure n="50" label="50" xml:id="measure_2060e355-281c-4230-ac27-71aa502eadec" facs="#zone_4b66147d-b6f5-4c43-a323-eff94b252fa3"/>
+                        <measure n="51" label="51" xml:id="measure_329b7f81-c41d-4af7-a9f5-323c597406a6" facs="#zone_49c1705a-ab4b-436b-8bc1-f2aacbe61b8d"/>
+                        <measure n="52" label="52" xml:id="measure_1b97856f-e7de-422e-a4ea-686fb2b30c25" facs="#zone_9a87b866-878a-44de-a788-6fa742d51034"/>
+                        <measure n="53" label="53" xml:id="measure_4ac494cf-b6ec-4446-a496-989c5a28287c" facs="#zone_ff0130d5-a98b-4949-a640-4c7d6e3693d5"/>
+                        <measure n="54" label="54" xml:id="measure_e6f44cde-13e2-4c08-bb40-5c329931b8b9" facs="#zone_2bb83cba-99e3-43ad-a6b0-41e396037cf0"/>
+                        <measure n="55" label="55" xml:id="measure_417e6efe-b0c9-4566-95d1-c57781fea546" facs="#zone_9f3bab47-7096-4068-839a-843ede5b733a"/>
+                        <measure n="56" label="56" xml:id="measure_24ff5ce5-239b-4c23-8db0-3d2e0fd161fa" facs="#zone_106cae86-b7d4-4c4b-982f-eb1bdcfff475"/>
+                        <measure n="57" label="57" xml:id="measure_3d961851-9f29-44cd-859b-1cf710a6beaf" facs="#zone_75347c80-5a37-4a34-ab22-7a8f3cdcf474"/>
+                        <sb/>
+                        <measure n="58" label="58" xml:id="measure_5bd66ece-e20b-4e41-a8a5-ba8f3c19de94" facs="#zone_d52bbe43-9de9-44d9-8b71-1d17fcd9ba56"/>
+                        <measure n="59" label="59" xml:id="measure_202ec11c-f042-4349-857f-def88b03bcef" facs="#zone_7abd296f-055d-4f9f-ab14-b23201f31e29"/>
+                        <measure n="60" label="60" xml:id="measure_01228bce-fcd0-4ff0-a8dc-ee8975538d52" facs="#zone_6b33aa74-c0db-48b6-98e3-3452b87849fc"/>
+                        <measure n="61" label="61" xml:id="measure_287ef53b-3af5-4643-9830-ab25b1acd491" facs="#zone_4fe256f8-5a75-49ce-ad0a-51ed15a4ed3c"/>
+                        <measure n="62" label="62" xml:id="measure_7c57233a-a679-4094-a086-232c7eec4a45" facs="#zone_23aab662-bd41-4e31-9490-69a65f81399c"/>
+                        <measure n="63" label="63" xml:id="measure_c643e93a-751a-4994-832b-d17e4c57c25d" facs="#zone_09756729-0ca5-48eb-acfd-54464d53ee36"/>
+                        <measure n="64" label="64" xml:id="measure_b6e60e21-bc49-4720-9ba3-ca513c396cb7" facs="#zone_b4de0c3d-951e-453f-a480-e9d4c2d754b2"/>
+                        <measure n="65" label="65" xml:id="measure_ee2de8d5-8448-4c28-b924-d8071138ef98" facs="#zone_09a9d56d-69ce-4bd8-8847-caa740f45fae"/>
+                        <measure n="66" label="66" xml:id="measure_53153c73-f895-4089-84b0-17919a5a2d9d" facs="#zone_8b824845-9140-4ce3-a4b7-da5440635f32"/>
+                        <measure n="67" label="67" xml:id="measure_3c50deee-63e4-44af-8330-844515425962" facs="#zone_07bfa391-bd05-4e39-a4d1-bc61fa6367b1"/>
+                        <measure n="68" label="68" xml:id="measure_fd6d2a40-3f70-4509-8709-dbb4af1ffb2e" facs="#zone_cc4aeb2e-b2d7-4565-8693-006f0d87594e"/>
+                        <sb/>
+                        <measure n="69" label="69" xml:id="measure_74eb6d9d-1383-4b95-8445-1be84feb3fcb" facs="#zone_9ad3f64d-ee57-45b3-82c0-697a59b7db26"/>
+                        <measure n="70" label="70" xml:id="measure_1be815fe-cec3-402e-86ef-0fb32d5e8d9e" facs="#zone_e61ed55c-75e9-426b-9275-9702e647be07"/>
+                        <measure n="71" label="71" xml:id="measure_ac904624-d187-4998-b0d7-8d2bcbd94549" facs="#zone_b89db474-c2b4-4fb8-ae89-ef408018a947"/>
+                        <measure n="72" label="72" xml:id="measure_ef4703a9-0c71-45c8-88d9-bc414db49c7d" facs="#zone_28a263bb-d368-4383-8167-3ca8ae949b2e"/>
+                        <measure n="73" label="73" xml:id="measure_82dd2c39-0541-47a9-9754-5dbbb3b7da0a" facs="#zone_8b2f0415-d79e-4ad8-95b6-b37943f76009"/>
+                        <measure n="74" label="74" xml:id="measure_498792c5-cfb2-43e2-b5c2-e29a1fb5afcb" facs="#zone_ed2cc36e-5e2a-417a-9b48-5ae81ca33adf"/>
+                        <measure n="75" label="75" xml:id="measure_2aa9fc28-90da-4adc-bddb-9ae349d27558" facs="#zone_cef06ce4-e8eb-4cdd-84a8-7bfe55088b6f"/>
+                        <measure n="76" label="76" xml:id="measure_e6f96b41-7990-49ec-9dcd-5c84d377c7b7" facs="#zone_125011cc-674e-46d0-8b63-62dfbd0bf18c"/>
+                        <sb/>
+                        <measure n="77" label="77" xml:id="measure_eae1e189-d4bf-488e-84ae-0b1f5b76df46" facs="#zone_a815aafd-da83-4d84-bdb8-d2f222b23822"/>
+                        <measure n="78" label="78" xml:id="measure_5319326d-dd7f-4ecd-8c02-c5045b2ec982" facs="#zone_f77e98bd-5e3a-4a32-b43c-269e71af1139"/>
+                        <measure n="79" label="79" xml:id="measure_febbb71d-7326-4908-bdb4-0f7a8b663ee7" facs="#zone_5e8ca582-22c4-4c04-92ea-08a74a1a7a36"/>
+                        <sb/>
+                        <pb/>
+                        <measure n="80" label="80" xml:id="measure_4139a957-5abc-4327-b452-0de417a05822" facs="#zone_5c7aac06-45c2-45dd-8221-dc22fc51a0c4"/>
+                        <measure n="81" label="81" xml:id="measure_11754f93-8d55-4deb-b880-7864b19101fd" facs="#zone_c18a7e0d-5486-469e-8d44-5e3c98412e01"/>
+                        <measure n="82" label="82" xml:id="measure_4351077b-9f8a-4c3f-a9d7-43a57972d6f5" facs="#zone_8f31e4b8-87d1-45fb-832f-20bcec5c5014"/>
+                        <measure n="83" label="83" xml:id="measure_2afc0203-d46a-490b-ab4d-97902bab112f" facs="#zone_4d3e21eb-a28f-4b37-9f96-86aaac19f16e"/>
+                        <measure n="84" label="84" xml:id="measure_ca3b161b-d604-42dd-adb5-345e917115ce" facs="#zone_41592106-25f6-48d3-84db-76082f6a8465"/>
+                        <measure n="85" label="85" xml:id="measure_18c15baa-0ebb-445d-8c70-432ccc91f3d9" facs="#zone_48c8c441-a901-4310-bb91-c22eee649121"/>
+                        <measure n="86" label="86" xml:id="measure_39e9b017-ad39-4b4c-9472-b883d9926fe5" facs="#zone_0c8d2910-cdf1-4e1d-bd61-fa0fc994ee15"/>
+                        <measure n="87" label="87" xml:id="measure_971c8aaf-fdd3-4522-8c88-b33e02f73cd7" facs="#zone_fd6b6aad-1a57-47de-af33-ca857e426cd4"/>
+                        <sb/>
+                        <measure n="88" label="88" xml:id="measure_d4cd09bb-69aa-4202-97fc-ae7ced5dc868" facs="#zone_bdbd2346-6f27-42cf-a7b7-173342ae2459"/>
+                        <measure n="89" label="89" xml:id="measure_9817679c-b311-4f9f-9b81-46822f9a3c9a" facs="#zone_9fcda2e9-68f1-42db-bb3e-99bc1b1d8286"/>
+                        <measure n="90" label="90" xml:id="measure_7110c583-8c1c-4670-9b47-3e067c761c97" facs="#zone_a41b18b8-f467-4aec-8ed5-617cdf2b102e"/>
+                        <measure n="91" label="91" xml:id="measure_e47291d5-d94a-45d4-b81e-a8c6b531e1e5" facs="#zone_5a493435-f129-42fc-adbb-7b970ef26097"/>
+                        <measure n="92" label="92" xml:id="measure_7bc03e1a-b2f1-461b-8813-bd0a9d392130" facs="#zone_f5194839-06e1-423c-ac5f-3444970e010c"/>
+                        <measure n="93" label="93" xml:id="measure_f2b0779d-15d1-4d53-9f0f-fcab9f4344da" facs="#zone_694403b3-98e7-40a5-af7a-e9a7c8e58a85"/>
+                        <measure n="94" label="94" xml:id="measure_37bc34c5-f435-48a2-bf60-bfa9a06b294f" facs="#zone_2c11af3c-701f-428d-94c7-856c1156f8c2"/>
+                        <sb/>
+                        <measure n="95" label="95" xml:id="measure_3ff20a3f-3167-4fb8-bd85-0c5919dde5d8" facs="#zone_bff23c6a-60b2-4a21-a8c0-d0acb1056b88"/>
+                        <measure n="96" label="96" xml:id="measure_7f366afc-591d-45c6-b4b4-fb201cb7936b" facs="#zone_bb867534-0346-41e5-9331-c453153efad1"/>
+                        <measure n="97" label="97" xml:id="measure_108f8d78-f3cd-41e4-ad13-1c987e0cf575" facs="#zone_eae9dfe3-49f5-4dbf-b5d7-8d775bcbf665"/>
+                        <measure n="98" label="98" xml:id="measure_d9732e54-c4e9-482f-bf65-6d217c92cc11" facs="#zone_daa1cc33-8e8f-4fe2-b3d7-820407eace8a"/>
+                        <measure n="99" label="99" xml:id="measure_78b5342d-775e-4ab0-b6ce-e30b915b6d3f" facs="#zone_2f3a5301-da48-4bd2-9598-dfd8a3de9f1c"/>
+                        <measure n="100" label="100" xml:id="measure_affd2536-c53a-4b6d-94b3-64a8035234ba" facs="#zone_2bbccf83-178f-4dd8-b059-337f5ed7de23"/>
+                        <measure n="101" label="101" xml:id="measure_d764aa09-5053-4936-881f-86a0c7d2a8a0" facs="#zone_b23e5b48-1a57-4399-9a13-10a2b6ebbeb7"/>
+                        <sb/>
+                        <measure n="102" label="102" xml:id="measure_de12be06-8da0-40dc-92ef-0acb21d98f49" facs="#zone_c2f8bae2-241b-4843-a52f-b88b2d656e70"/>
+                        <measure n="103" label="103" xml:id="measure_02a0c203-ba7d-4b4c-a162-929c2fde97e7" facs="#zone_e96cd0ab-e988-421a-98d4-bbc3d0cb5bbd"/>
+                        <measure n="104" label="104" xml:id="measure_d18620e9-ec98-4ea2-8e81-51c2c88256a1" facs="#zone_8b0d6501-8019-41ae-a554-91d67871ba35"/>
+                        <measure n="105" label="105" xml:id="measure_ed36fc98-52b0-4892-81e7-6d237da7f5bd" facs="#zone_7e9201ec-c1c6-4b6b-b2c7-67535e8ce300"/>
+                        <measure n="106" label="106" xml:id="measure_dbe96778-b35a-4d8b-9973-161e47d7d1e0" facs="#zone_75c7bd33-6759-4aa0-a6c5-2583222699d5"/>
+                        <measure n="107" label="107" xml:id="measure_92561eaf-4c54-4857-a7bf-8c3706e53553" facs="#zone_79455526-8629-4a68-8bcd-8a1036425263"/>
+                        <measure n="108" label="108" xml:id="measure_09f1fe36-1491-465a-8ab3-261e26b88565" facs="#zone_dd50435a-57ce-482b-8d79-8d2c027f5bb9"/>
+                        <measure n="109" label="109" xml:id="measure_8e44e061-4c47-4613-b4cd-9f132083ecd7" facs="#zone_8c79571d-48a7-4eea-a714-d3425b71b5c3"/>
+                        <sb/>
+                        <measure n="110" label="110" xml:id="measure_4ee939dc-8ef1-45b2-a69d-986dc462e04b" facs="#zone_fc2f842c-32c6-4188-b45d-89729d882ad6"/>
+                        <measure n="111" label="111" xml:id="measure_0a0650af-6870-4a12-ab53-eddcbc92f7d9" facs="#zone_09c4ec1a-c19e-4094-a54e-f7e4f3dde0fd"/>
+                        <measure n="112" label="112" xml:id="measure_0241d696-e6dd-430a-8417-c52ecbfa45f1" facs="#zone_732d6415-eca4-4324-ba32-e58502aa38ba"/>
+                        <measure n="113" label="113" xml:id="measure_733c6ab5-80d1-441f-bec8-e482433ca366" facs="#zone_c2291a1c-1a80-45d2-aea4-b2b1568711cf"/>
+                        <measure n="114" label="114" xml:id="measure_a98d32a8-5641-44e3-bfeb-d2efcf06ea28" facs="#zone_4656f3dd-4ea5-44a7-b892-3266e75a62ae"/>
+                        <measure n="115" label="115" xml:id="measure_f2546df6-c9de-487f-abc8-979114254735" facs="#zone_5584c240-8eda-493f-9567-c24c335b2945"/>
+                        <measure n="116" label="116" xml:id="measure_2ccf9e3d-323d-4746-aca5-620b733a931a" facs="#zone_0876a4e9-0269-4aa8-8c3b-2d4782be2885"/>
+                        <measure n="117" label="117" xml:id="measure_8546a3fe-8ff4-446b-8f4a-7fa0472188ca" facs="#zone_2ce144af-a9fe-4fd6-91c0-f8cae2165518"/>
+                        <sb/>
+                        <measure n="118" label="118" xml:id="measure_1df0ba14-b7ea-43a7-8aa9-3701c44d91e7" facs="#zone_f7ac66ab-36b4-453a-b9ab-f9e3c83889ec"/>
+                        <measure n="119" label="119" xml:id="measure_fdacb702-f1e2-486b-899c-601ee1373696" facs="#zone_5f0bd033-8e46-446b-9556-ad0aa06c0240"/>
+                        <measure n="120" label="120" xml:id="measure_99e75f97-573b-49af-b774-b3892a7e8f20" facs="#zone_6bd282ba-f1a6-40d4-a442-6fcb1a44b97e"/>
+                        <measure n="121" label="121" xml:id="measure_cae123c7-3db3-4e9c-8aae-601158703570" facs="#zone_0887b753-af14-4be5-a0f2-561b02d7c8b8"/>
+                        <measure n="122" label="122" xml:id="measure_2827e45c-cdf7-4174-bb65-db436556fb54" facs="#zone_be1e78ad-fef2-4184-bdb7-49c3232a7049"/>
+                        <measure n="123" label="123" xml:id="measure_16ab181d-2191-42c4-9e11-1dfb4d92ea97" facs="#zone_1eb64c58-5691-46b0-855a-fede8e1ef119"/>
+                        <measure n="124" label="124" xml:id="measure_b88d5ea4-c5c4-47c6-9651-2d59b5fb2413" facs="#zone_9fc62ca1-17a4-4914-a639-cc6bed83fbe0"/>
+                        <sb/>
+                        <measure n="125" label="125" xml:id="measure_63d20cc3-7646-4b62-b26d-1cfd623bcae4" facs="#zone_69589880-155a-4636-8fec-3541ca83c58a"/>
+                        <measure n="126" label="126" xml:id="measure_95ad4efd-3111-4770-9604-729cc071ab4e" facs="#zone_da0cb45e-3bfc-4cb8-9c30-2b2114624ecb"/>
+                        <measure n="127" label="127" xml:id="measure_ac3aa07a-eeec-49c4-bb7f-3f15d922c9ce" facs="#zone_257eda7c-7b50-4ad9-bdb6-1664bd09a63d"/>
+                        <measure n="128" label="128" xml:id="measure_e0840332-fa60-427b-adf0-e0ed69109e81" facs="#zone_856c8925-0462-45a6-831c-43b4af709b59"/>
+                        <measure n="129" label="129" xml:id="measure_4658a9ea-3cbd-4504-a891-ccdd6ebf8f09" facs="#zone_24b50c68-42f1-471e-876e-d099c564ca62"/>
+                        <measure n="130" label="130" xml:id="measure_b179d3ba-f82a-4f1b-997a-0d024a134623" facs="#zone_70e76500-6a2f-4a5c-8f6e-6282c5a0a290"/>
+                        <measure n="131" label="131" xml:id="measure_834822db-a6ab-454a-a128-be1d7f863992" facs="#zone_eabe8ece-f550-4eb1-9e91-0cb5cbe0d4a2"/>
+                        <measure n="132" label="132" xml:id="measure_a0368852-e685-42b3-8108-0452137396f3" facs="#zone_954f93a6-331e-4972-b96a-c8169c54a7ec"/>
+                        <sb/>
+                        <measure n="133" label="133" xml:id="measure_365d59b9-d978-41fc-bf91-f6afa92c7f20" facs="#zone_f216c315-9956-4e08-a6e3-266b2a794864"/>
+                        <measure n="134" label="134" xml:id="measure_e0a8affb-aab6-41fa-b41c-2cddc56e7e6a" facs="#zone_26cf8115-0f34-4db6-822e-51de22fa52a1"/>
+                        <measure n="135" label="135" xml:id="measure_384f2d03-b754-4d05-a33e-2f5a41fdd768" facs="#zone_68433009-3dfa-4616-844f-78cec9e2bc24"/>
+                        <measure n="136" label="136" xml:id="measure_003eedbe-c201-4ac4-8088-b321171217a1" facs="#zone_c4c86fa1-9bf8-4b09-b5f2-80e5f90a74ff"/>
+                        <measure n="137" label="137" xml:id="measure_196cdcfe-7610-4c64-b93c-232067092a3e" facs="#zone_5545254c-cbe3-4d40-b75e-f114426cdf76"/>
+                        <measure n="138" label="138" xml:id="measure_d30f791e-ff27-4f39-ad16-c28a2f0bde63" facs="#zone_dc6d2452-66c8-4ad8-aec3-97dc0bd5b3c5"/>
+                        <measure n="139" label="139" xml:id="measure_2cbb8c59-50c7-4af1-aace-39ce4e5b053d" facs="#zone_cacdbcf6-b0ac-4d53-8372-5b3c8e172ec1"/>
+                        <measure n="140" label="140" xml:id="measure_89c695da-ad71-4104-944f-dc115a6234e7" facs="#zone_04c61b4e-fc93-420f-a86e-1fce1287b541"/>
+                        <measure n="141" label="141" xml:id="measure_360fb86a-16f1-4c5c-b5f1-7b4cf51fa030" facs="#zone_78b03247-009f-43a6-967e-49fb63977d4a"/>
+                        <sb/>
+                        <measure n="142" label="142" xml:id="measure_2e9f4f23-1ffc-466f-92d5-c835a9f386f4" facs="#zone_89d9d94c-3875-40e0-8b55-c39deff15fcf"/>
+                        <measure n="143" label="143" xml:id="measure_d4e14832-9205-4877-86d3-26405ce68a8d" facs="#zone_5e55a7c2-6b28-41ca-8516-237119ebd4bd"/>
+                        <measure n="144" label="144" xml:id="measure_41788b77-56b4-4bef-87d3-1cc8991b54ed" facs="#zone_71e2fb43-c984-4ca6-a7db-7717fbb94f0c"/>
+                        <measure n="145" label="145" xml:id="measure_d7581292-6953-4223-982a-7b2bdce9a7ad" facs="#zone_050a41a3-c50e-4d8d-aed8-5f9937e2ecee"/>
+                        <measure n="146" label="146" xml:id="measure_195edae0-9ba4-4ef9-ae88-697eeabc5487" facs="#zone_97bf18d0-aa7c-4f81-96ff-d0dbbfcef2df"/>
+                        <measure n="147" label="147" xml:id="measure_dc90d8d9-9e00-475a-8f52-25942240d51a" facs="#zone_7198d24c-7e4b-4e29-a7f3-b584199872eb"/>
+                        <measure n="148" label="148" xml:id="measure_2e91a36f-281e-4101-9a61-a6d837c89db2" facs="#zone_6f00a43c-2151-4511-8a83-1487dad5905e"/>
+                        <measure n="149" label="149" xml:id="measure_77725380-88d5-4ec6-9de4-c56f25be0e76" facs="#zone_cb39de09-9a84-414b-a1e1-2ea9dfe435d2"/>
+                        <sb/>
+                        <measure n="150" label="150" xml:id="measure_515288d5-83d8-4543-9995-66b47c7d1754" facs="#zone_9cd8cae3-a32a-4a69-9611-0275fd8620df"/>
+                        <sb/>
+                        <pb/>
+                    </section>
+                </score>
+            </mdiv>
+            <mdiv xml:id="page_c5ed1e36-c86e-4f4b-9007-053b4d12bee7" n="5" label="No. 5: Romanza di Nelly">
+                <score>
+                    <scoreDef/>
+                    <section>
+                        <pb/>
+                        <measure n="1" label="1" xml:id="measure_b3a73071-cd4e-4d82-b35a-600f6ee8e894" facs="#zone_f63a73a4-d9dd-4210-9232-417e28aa554d"/>
+                        <measure n="2" label="2" xml:id="measure_21a2bc95-2ed5-4c69-b2fd-4400937df167" facs="#zone_39e7be80-ca7b-43c6-9e71-46d5f14e15d8"/>
+                        <measure n="3" label="3" xml:id="measure_dc04b1c4-099a-4285-a36b-d6470ed5544a" facs="#zone_e7ce03fc-f414-4698-b206-9511411419bb"/>
+                        <measure n="4" label="4" xml:id="measure_939d9114-9cd1-4e2d-9a50-bcc1a54af65e" facs="#zone_3f96af55-d9a1-41b4-acc8-fd39a54fa35e"/>
+                        <sb/>
+                        <measure n="5" label="5" xml:id="measure_78c496a9-6cce-4d77-8d12-ed9edffa8239" facs="#zone_08b507e0-4e1e-404c-86ef-1e372bb58a7f"/>
+                        <measure n="6" label="6" xml:id="measure_822f6342-a658-4ef3-bb9e-6b65361e9ca1" facs="#zone_14223f9b-75e2-4988-8335-2625d1e2e3ff"/>
+                        <measure n="7" label="7" xml:id="measure_64d50a38-abd9-4804-9ca1-0086f81a2943" facs="#zone_f2e2da8c-6ad0-42db-a5c0-33e9f01ada62"/>
+                        <measure n="8" label="8" xml:id="measure_1351edca-73a0-4cd2-b889-5b1f2be8fb6a" facs="#zone_34c49893-b715-44c2-95a7-03940379d10f"/>
+                        <sb/>
+                        <measure n="9" label="9" xml:id="measure_bc576f61-a4b1-4622-81f2-7c808ccf6ed2" facs="#zone_dd8f264e-6662-4e93-882c-0a9d1442aed3"/>
+                        <measure n="10" label="10" xml:id="measure_ad16a8a0-ffe0-4e38-bd91-b377a6dcb803" facs="#zone_fb36ba58-18f4-4f72-a053-13c31c4b3dd6"/>
+                        <measure n="11" label="11" xml:id="measure_ea9def4f-e5e2-42a8-9a42-b6ef77e7e3fd" facs="#zone_03c657d0-bdb3-4cf7-bc95-84368d6aa60a"/>
+                        <measure n="12" label="12" xml:id="measure_bdb3fb83-a62e-4dda-8616-174089ed0ef1" facs="#zone_617fcc8b-aee8-494d-81d1-3e4f1e2cdc53"/>
+                        <sb/>
+                        <measure n="13" label="13" xml:id="measure_230fa5b8-f9ec-4254-8e59-a792c5841b40" facs="#zone_3636263a-3e74-4a8f-ae8c-968c8a42fef3"/>
+                        <measure n="14" label="14" xml:id="measure_627bed49-9d14-4abd-9c06-ad2b2bce7363" facs="#zone_bd9a412d-be30-4e0d-9846-f0439e666e94"/>
+                        <measure n="15" label="15" xml:id="measure_0ca9030e-971b-4f86-b27d-166776f132ae" facs="#zone_270584de-6130-428f-9a07-b073eacd6113"/>
+                        <measure n="16" label="16" xml:id="measure_5d97d1f4-dec6-41db-b18d-e279026f39dd" facs="#zone_438e0808-6991-4130-9019-ae36202b5616"/>
+                        <sb/>
+                        <measure n="17" label="17" xml:id="measure_2e2c31c7-98e0-405f-9f2a-8101e25661e7" facs="#zone_cb1aa918-7bf4-4632-b5b2-65fa50c8a98d"/>
+                        <measure n="18" label="18" xml:id="measure_0315ac67-bf90-4726-8c9b-9501adf7c8bf" facs="#zone_ddcf8134-ec2e-4d40-acc9-8478bcf144ce"/>
+                        <measure n="19" label="19" xml:id="measure_add4fd54-4416-4fbb-a840-a9f564c1de9f" facs="#zone_3fe247da-1c88-46b7-a72f-cbea03b95a02"/>
+                        <measure n="20" label="20" xml:id="measure_bf367f04-70e2-4010-abfb-3414ed5e1f27" facs="#zone_0902dcb8-4f75-401e-9b6c-34ee2af26f22"/>
+                        <sb/>
+                        <measure n="21" label="21" xml:id="measure_eba2a4a9-bc54-458e-94b5-d8dbf45a5416" facs="#zone_e2b02c1b-5d38-4f77-831b-ac88ca457137"/>
+                        <measure n="22" label="22" xml:id="measure_1e110941-7007-43a6-ac3e-1483fe794084" facs="#zone_ad09f831-c19b-4530-adae-efc161a974b5"/>
+                        <measure n="23" label="23" xml:id="measure_10c35dde-51f3-4e7d-a6e4-eed5353b6ead" facs="#zone_52ed4959-c1b0-4355-9656-990464c72df5"/>
+                        <sb/>
+                        <pb/>
+                        <measure n="24" label="24" xml:id="measure_6d976189-183c-4f72-b495-22c28fa13954" facs="#zone_0deed400-2940-4a7a-926c-d1a4ebdfdefd"/>
+                        <measure n="25" label="25" xml:id="measure_17acfb81-0642-4f28-b8cf-13159142f982" facs="#zone_727dca56-80a6-4356-8419-12dc4320b384"/>
+                        <measure n="26" label="26" xml:id="measure_3ac238fd-8f78-4196-99c2-04c94a3830ab" facs="#zone_87e6d6c8-d225-47b0-8cbb-8e99a868517a"/>
+                        <measure n="27" label="27" xml:id="measure_5d08b4b3-5451-4317-a5e7-25341b8ba6d6" facs="#zone_dfeee688-1ce6-4d18-9983-a59d14747679"/>
+                        <sb/>
+                        <measure n="28" label="28" xml:id="measure_9efc37ff-fb66-418f-9053-eee7eeb1788e" facs="#zone_233d8b5b-844d-48de-a2f3-965cfe1e3082"/>
+                        <measure n="29" label="29" xml:id="measure_ba56cda5-a11d-4c75-b051-10e081d5e116" facs="#zone_f7a8d14d-1529-4922-80be-86f2e64c40c4"/>
+                        <measure n="30" label="30" xml:id="measure_937d7cc0-0630-4756-bb71-e5529b9863e0" facs="#zone_80930163-5e15-4ff3-9fb7-7cbccf6f5074"/>
+                        <measure n="31" label="31" xml:id="measure_438d53b4-b3bb-4c9f-93ef-4898fcfd4cd8" facs="#zone_bf95ab73-9be0-4e5b-9e32-31c1d08bcbc2"/>
+                        <sb/>
+                        <measure n="32" label="32" xml:id="measure_ff9f8248-d432-4daa-b940-baba2086bd45" facs="#zone_78206ca1-9956-4963-94eb-bfea8cda6edc"/>
+                        <measure n="33" label="33" xml:id="measure_dfabae17-0431-4e34-9e14-902faa478e14" facs="#zone_4b7da72c-7ac4-4cf4-a7d7-6980752d118d"/>
+                        <measure n="34" label="34" xml:id="measure_73d03a9e-ae48-4ef7-9c80-d83c49b2924b" facs="#zone_5fd5da2f-f50e-4675-b58e-68c115b4165e"/>
+                        <measure n="35" label="35" xml:id="measure_18e2e499-9264-4e37-bc2f-893ac3bd6710" facs="#zone_4d7ad981-bc65-472e-a8e6-5bdd6b4e6b9a"/>
+                        <sb/>
+                        <measure n="36" label="36" xml:id="measure_cd4cb656-ad1a-4a5a-abd4-e3a13cb16f20" facs="#zone_77b7380f-de89-4078-b5f6-4b05d276bf40"/>
+                        <measure n="37" label="37" xml:id="measure_e1a9ab98-9fdb-46c1-95a5-74ffc20fcde2" facs="#zone_c4b66c4c-c97e-444b-ae1f-1bd877d52d59"/>
+                        <measure n="38" label="38" xml:id="measure_5b44f7da-fb5c-421d-a78f-6922b00109e2" facs="#zone_e854d118-96ae-430e-85ca-b73afb95f284"/>
+                        <measure n="39" label="39" xml:id="measure_80d516d7-3fce-4531-a142-1d18d37b4e29" facs="#zone_ca419a43-830f-447d-953f-9e166e959336"/>
+                        <sb/>
+                        <measure n="40" label="40" xml:id="measure_d3c36104-e772-4df4-a764-1c215653c5e7" facs="#zone_6b99d15e-71d4-47cb-a835-d09744e07b94"/>
+                        <measure n="41" label="41" xml:id="measure_becf7928-4309-49b2-91eb-5b090dbbb09e" facs="#zone_76898796-4e3a-444d-99c0-6a6f387a8cfa"/>
+                        <measure n="42" label="42" xml:id="measure_720db65f-0935-46cd-a699-3c2adb72eb4e" facs="#zone_ce070218-69c2-4bc0-ae5f-18ec1b07adef"/>
+                        <measure n="43" label="43" xml:id="measure_b027de74-df78-4a12-a641-abcf658a529a" facs="#zone_073912a4-6f1e-4cb6-bd5e-da2d559a5223"/>
+                        <sb/>
+                        <measure n="44" label="44" xml:id="measure_7323e830-7290-41b2-aa87-df67e063f0cf" facs="#zone_510b06ed-7af9-4240-a239-67d9f479fe26"/>
+                        <measure n="45" label="45" xml:id="measure_3783b835-1778-4c78-9698-97e05046c216" facs="#zone_a2c73647-b03c-4b5b-a5ff-9550fb59ac7f"/>
+                        <measure n="46" label="46" xml:id="measure_6a3401c6-87a0-4e0d-8c87-11e518c72418" facs="#zone_04382afb-374a-45e3-9916-d64d09676fd2"/>
+                        <sb/>
+                        <measure n="47" label="47" xml:id="measure_20c5245d-5a2e-4129-ba12-7d046d5ba0d9" facs="#zone_e4c5496c-3c37-432e-a97a-dda79575123c"/>
+                        <measure n="48" label="48" xml:id="measure_13952c4c-f9f0-4864-adfa-5ca68b5c0bc8" facs="#zone_17883dd3-1121-4226-94dd-461f74015308"/>
+                        <measure n="49" label="49" xml:id="measure_24df08eb-43ac-47e4-8894-53ec32f14814" facs="#zone_16c44cdd-ec83-4b9f-a3b3-d398f9918724"/>
+                        <sb/>
+                        <measure n="50" label="50" xml:id="measure_20ca5124-c256-48da-8324-efd6a1be848f" facs="#zone_dd05db25-68be-47f4-afe1-1e6d131e9781"/>
+                        <measure n="51" label="51" xml:id="measure_922c0997-e3c1-4c7e-9623-7a0c0cc748b2" facs="#zone_ee1ada86-4ef5-49ac-a820-bc90f06d79e0"/>
+                        <measure n="52" label="52" xml:id="measure_12f814ac-126c-4a20-ba12-8f67191cc19b" facs="#zone_f8929522-bc3f-461e-90df-978415f24167"/>
+                        <measure n="53" label="53" xml:id="measure_70fbfabd-9ed9-473a-9881-722c533ea89c" facs="#zone_6936518c-e09a-4747-a305-3ac9bead1534"/>
+                        <sb/>
+                        <measure n="54" label="54" xml:id="measure_f09fe7a2-83e2-4753-b8ac-56a430ad0792" facs="#zone_7c967ed6-2920-4cb3-8616-a9892268bf98"/>
+                        <measure n="55" label="55" xml:id="measure_396152ef-3156-445d-a031-039ec01c74cc" facs="#zone_271a7c99-ae63-4e0e-aef0-72ed2f093afb"/>
+                        <measure n="56" label="56" xml:id="measure_3c0cf72a-9767-4fdc-b999-f2e60556caa8" facs="#zone_4b09e3e4-c449-41ee-87e2-9da298fb8861"/>
+                        <measure n="57" label="57" xml:id="measure_64487a7b-df5c-42f0-ab48-d00f197ed243" facs="#zone_7cb58a68-5684-4160-8cd7-20c29e9a42bf"/>
+                        <sb/>
+                        <pb/>
+                    </section>
+                </score>
+            </mdiv>
+        </body>
+    </music>
+</mei>

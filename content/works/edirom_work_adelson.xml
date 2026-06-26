@@ -1,0 +1,218 @@
+<mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="edirom_work_adelson" meiversion="2013">
+    <meiHead>
+        <fileDesc>
+            <titleStmt>
+                <title>Adelson e Salvini</title>
+            </titleStmt>
+            <editionStmt>
+                <edition>Adelson e Salvini</edition>
+            </editionStmt>
+            <availability>
+                <unpub/>
+            </availability>
+        </fileDesc>
+        <workDesc>
+            <work>
+                <titleStmt>
+                <title type="uniform" xml:lang="en">Adelson e Salvini</title>
+                <composer>
+                    <persName auth="bellini" auth.uri="" codedval="">Vincenzo Bellini</persName>
+                </composer>
+                </titleStmt>
+<!-- TODO: udate file from here -->
+                <key pname="a" mode="minor"/>
+                <meter count="4" unit="4"/>
+                <tempo>Andante</tempo>
+                <incip/>
+                <creation/>
+                <history/>
+                <langUsage>
+                    <head>In der Quelle verwendete Sprache(n)</head>
+                    <language auth="de"/>
+                </langUsage>
+                <perfMedium>
+                    <perfResList>
+                        <perfRes count="1">Singstimme</perfRes>
+                        <perfRes count="1">Klavier</perfRes>
+                    </perfResList>
+                </perfMedium>
+                <!-- Number 1 -->
+                <work xml:id="work-mv1">
+                    <titleStmt>
+                        <title>N.1</title>
+                    </titleStmt>
+                    <relation xml:id="work-mv1-main" rel="hasVersion" target="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/edition/numero01.xml">
+                        <desc>Main version</desc>
+                    </relation>
+                </work>
+                <!-- Number 3 -->
+                <work xml:id="work-mv3">
+                    <titleStmt>
+                        <title>N.3</title>
+                    </titleStmt>
+                    <relation xml:id="work-mv3-main" rel="hasVersion" target="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/edition/numero03.xml">
+                        <desc>Main version</desc>
+                    </relation>
+                </work>
+                <!-- Number 5 -->
+                <work xml:id="work-mv5">
+                    <titleStmt>
+                        <title>N.5</title>
+                    </titleStmt>
+                    <relation xml:id="work-mv5-first" rel="hasVersion" target="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/edition/numero05_vMain.xml">
+                        <desc>First version</desc>
+                    </relation>
+                    <relation xml:id="work-mv5-app1" rel="hasVersion" target="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/edition/numero05_vApp1.xml">
+                        <desc>Appendix 1 version</desc>
+                    </relation>
+                    <relation xml:id="work-mv5-second" rel="hasVersion" target="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/edition/numero05_vApp2.xml">
+                        <desc>Appendix 2 version</desc>
+                    </relation>
+                </work>
+                <notesStmt>
+                    <annot type="criticalCommentary">
+                        <annot type="editorialComment" xml:id="annot_0001" plist="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/texts/adelsonLibretto.xml#note1-act1sc3">
+                            <title>«puzzo?»</title>
+                            <p>
+                                <ref target="#NA1816"><hi rend="bold">NA<sup>1816</sup></hi>: «puzzo?».</ref>
+                            </p>
+                            <ptr type="priority" target="#AnnotPrio1"/>
+                            <ptr type="categories" target="#Libretto"/>
+                        </annot>
+                        <annot type="editorialComment" xml:id="annot_0002" plist="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/texts/adelsonLibretto.xml#note2-act1sc4">
+                            <title>«le barbare ritorte»</title>
+                            <p>
+                                <ref target="#A1"><hi rend="bold">A<sup>1</sup></hi>: «le barbare ritorte».</ref>
+                            </p>
+                            <ptr type="priority" target="#AnnotPrio1"/>
+                            <ptr type="categories" target="#Libretto"/>
+                        </annot>
+                        <annot type="editorialComment" xml:id="annot_0003" plist="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/texts/adelsonLibretto.xml#note3-act1sc5">
+                            <title>Scena V inizia...</title>                    
+                            <p>
+                                <ref target="#NA1816">
+                                    <hi rend="bold">NA<sup>1816</sup></hi>: la Scena V inizia con un quartetto 
+                                    di Nelly, Fanny, Madama Rivers e Bonifacio 
+                                    (31 decasillabi, 12 ottonari).</ref>
+                            </p>
+                            <ptr type="priority" target="#AnnotPrio1"/>
+                            <ptr type="categories" target="#Libretto"/>
+                        </annot>
+                        <annot type="editorialComment" xml:id="annot_0004" plist="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/texts/adelsonLibretto.xml#note4-act1sc5">
+                            <title>Scena V continua...</title>                    
+                            <p>
+                                <ref target="#NA1816">
+                                    <hi rend="bold">NA<sup>1816</sup></hi>: la Scena V continua con un’aria di Madama Rivers (16 senari).</ref>
+                            </p>
+                            <ptr type="priority" target="#AnnotPrio1"/>
+                            <ptr type="categories" target="#Libretto"/>
+                        </annot>
+                        <annot type="editorialComment" xml:id="annot_0005" plist="xmldb:exist:///db/apps/edirom/adelson_edition_demo/content/texts/adelsonLibretto.xml#note5-act1sc5">
+                            <title>questa quartina</title>                    
+                            <p>
+                                <ref target="#NA1816">
+                                    <hi rend="bold">NA<sup>1816</sup></hi>: Bellini compose questa quartina nella prima versione della Romanza 
+                                    (Appendice 1, N. 5a, batt. 42-56) ma la eliminò nella seconda (N. 5).</ref>
+                            </p>
+                            <ptr type="priority" target="#AnnotPrio1"/>
+                            <ptr type="categories" target="#Libretto"/>
+                        </annot>
+                    </annot>
+                </notesStmt>
+                <classification>
+                    <classCode xml:id="ediromCategory"/>
+                    <classCode xml:id="ediromPriority"/>
+                    <termList classcode="#ediromCategory">
+                        <term classcode="ediromCategory" xml:id="Notentext">
+                            <name xml:lang="de">Notentext</name>
+                            <name xml:lang="en">musical text</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="HalsungBalkung">
+                            <name xml:lang="de">Halsung/Balkung</name>
+                            <name xml:lang="en">stem/beam</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="TaktartMetrum">
+                            <name xml:lang="de">Taktart/Metrum</name>
+                            <name xml:lang="en">time signature/metre</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Pausensetzung">
+                            <name xml:lang="de">Pausensetzung</name>
+                            <name xml:lang="en">rests</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Tondauer">
+                            <name xml:lang="de">Tondauer</name>
+                            <name xml:lang="en">sound duration</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Vortragsanweisung">
+                            <name xml:lang="de">Vortragsanweisung</name>
+                            <name xml:lang="en">expression mark</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Artikulation">
+                            <name xml:lang="de">Artikulation</name>
+                            <name xml:lang="en">articulation</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Dynamik">
+                            <name xml:lang="de">Dynamik</name>
+                            <name xml:lang="en">dynamics</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Pedalsetzung">
+                            <name xml:lang="de">Pedalsetzung</name>
+                            <name xml:lang="en">pedal</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Bogensetzung">
+                            <name xml:lang="de">Bogensetzung</name>
+                            <name xml:lang="en">slurs</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Beschreibung">
+                            <name xml:lang="de">Beschreibung</name>
+                            <name xml:lang="en">description</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Hinzufügung">
+                            <name xml:lang="de">Hinzufügung</name>
+                            <name xml:lang="en">addition</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="RasurTektur">
+                            <name xml:lang="de">Rasur/Tektur</name>
+                            <name xml:lang="en">rasure/pasting</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Streichung">
+                            <name xml:lang="de">Streichung</name>
+                            <name xml:lang="en">deletion</name>
+                        </term>
+                        <term classcode="ediromCategory" xml:id="Liedtext">
+                            <name xml:lang="de">Liedtext</name>
+                            <name xml:lang="en">song text</name>
+                        </term>
+                        <!-- New made up category (by Francesco) -->
+                        <term classcode="ediromCategory" xml:id="Libretto">
+                            <name xml:lang="de">Lbretto</name>
+                            <name xml:lang="en">libretto</name>
+                        </term>
+                    </termList>
+                    <termList classcode="#ediromPriority">
+                        <term classcode="#ediromPriority" xml:id="AnnotPrio1">
+                            <name xml:lang="de">1</name>
+                            <name xml:lang="en">1</name>
+                        </term>
+                        <term classcode="#ediromPriority" xml:id="AnnotPrio2">
+                            <name xml:lang="de">2</name>
+                            <name xml:lang="en">2</name>
+                        </term>
+                        <term classcode="#ediromPriority" xml:id="AnnotPrio3">
+                            <name xml:lang="de">3</name>
+                            <name xml:lang="en">3</name>
+                        </term>
+                    </termList>
+                    <termList>
+                        <term type="workGroup">vocal</term>
+                        <term type="genre">song</term>
+                    </termList>
+                </classification>
+                <expressionList>
+                    <expression label="Adelson e Salvini" xml:id="edirom_work_adelson_exp1"><title/></expression>
+                </expressionList>
+            </work>
+        </workDesc>
+    </meiHead>
+    <music/>
+</mei>
